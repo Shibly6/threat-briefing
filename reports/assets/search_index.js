@@ -1,5 +1,59 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-11-29_art-1",
+    "date": "2026-11-29",
+    "date_pretty": "29 Nov 2026",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "report_url": "2026-11-29/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "SoftwareOK-এর অফিসিয়াল ওয়েবসাইট থেকে ডাউনলোড করা Q-Dir এবং DesktopOK ইউটিলিটির ইনস্টলারগুলো হ্যাকারদের দ্বারা compromised হয়েছে। এই trojanized ইনস্টলারগুলো ব্যবহারকারীদের সিস্টেমে একটি Python-based Remote Access Trojan (",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "SoftwareOK"
+    ]
+  },
+  {
+    "id": "2026-11-29_art-2",
+    "date": "2026-11-29",
+    "date_pretty": "29 Nov 2026",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "report_url": "2026-11-29/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "College Board সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা AI-powered টুল ব্যবহার করে তাদের account registration এবং financial aid application সিস্টেমে অননুমোদিত প্রবেশাধিকার পেয়েছে। এই Vulnerability-",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "College Board"
+    ]
+  },
+  {
+    "id": "2026-11-29_art-3",
+    "date": "2026-11-29",
+    "date_pretty": "29 Nov 2026",
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "report_url": "2026-11-29/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "পপুলার পাসওয়ার্ড ম্যানেজার pCloud Pass একটি সাইবার আক্রমণের শিকার হয়েছে, যার ফলে ব্যবহারকারীদের ইমেইল অ্যাড্রেস এক্সপোজ হয়েছে এবং তাদের অ্যাকাউন্টে অননুমোদিত লগইন অ্যাটেম্পট চালানো হয়েছে। pCloud কর্তৃপক্ষ জানিয়েছে যে, তা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "pCloud"
+    ]
+  },
+  {
     "id": "2026-11-28_art-1",
     "date": "2026-11-28",
     "date_pretty": "28 Nov 2026",
