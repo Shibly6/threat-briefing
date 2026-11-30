@@ -1,5 +1,78 @@
 [
   {
+    "id": "2026-11-30_art-1",
+    "date": "2026-11-30",
+    "date_pretty": "30 Nov 2026",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "report_url": "2026-11-30/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "New Balance Japan একটি থার্ড-পার্টি Data Breach-এর শিকার হয়েছে, যা তাদের সার্ভিস প্রোভাইডার PLAID-এর KARTE প্ল্যাটফর্মের মাধ্যমে ঘটেছে। এই সাইবার আক্রমণের ফলে প্রায় ৩.৭৪ মিলিয়ন গ্রাহকের তথ্য ফাঁস হয়েছে, যার মধ্যে Custome",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "New Balance",
+      "PLAID"
+    ]
+  },
+  {
+    "id": "2026-11-30_art-2",
+    "date": "2026-11-30",
+    "date_pretty": "30 Nov 2026",
+    "title": "Defending against ARTEX with Microsoft Perception | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "report_url": "2026-11-30/index.html#art-2",
+    "source_name": "Microsoft Security Blog",
+    "category": "Threat Actor",
+    "summary_bn": "Microsoft সম্প্রতি ARTEX নামক একটি agentic AI ফ্রেমওয়ার্ক নিয়ে সতর্কতা জারি করেছে, যা Threat Actor-রা ক্ষতিকারক উদ্দেশ্যে ব্যবহার করছে। এই ফ্রেমওয়ার্কটি ব্যবহার করে আক্রমণকারীরা স্বয়ংক্রিয়ভাবে বিভিন্ন জটিল Cyber Attack প",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-11-30_art-3",
+    "date": "2026-11-30",
+    "date_pretty": "30 Nov 2026",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "source_url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "report_url": "2026-11-30/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Webz.io নতুন পাঁচটি self-service cyber API চালু করেছে, যা প্রতিষ্ঠানগুলোকে Dark Web-এ তাদের তথ্য ফাঁস, stolen session cookies, এবং compromised API keys শনাক্ত করতে সহায়তা করবে। এই টুলগুলো মূলত Infostealer malware দ্বারা ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Webz.io"
+    ]
+  },
+  {
+    "id": "2026-11-30_art-4",
+    "date": "2026-11-30",
+    "date_pretty": "30 Nov 2026",
+    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "report_url": "2026-11-30/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "২০২৬ সালের শুরুর দিকে মার্কিন Air Force-এর Cloud One প্ল্যাটফর্মে একটি সাইবার অনুপ্রবেশের ঘটনা ঘটে। যদিও হ্যাকাররা সিস্টেমটিতে প্রবেশ করতে সক্ষম হয়েছিল, তবে সংশ্লিষ্ট কর্তৃপক্ষ নিশ্চিত করেছে যে কোনো mission-critical বা c",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "United States Air Force"
+    ]
+  },
+  {
     "id": "2026-11-29_art-1",
     "date": "2026-11-29",
     "date_pretty": "29 Nov 2026",
