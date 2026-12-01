@@ -1,5 +1,555 @@
 [
   {
+    "id": "2026-12-01_art-1",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "report_url": "2026-12-01/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Erlang/OTP-এর TLS client ইমপ্লিমেন্টেশনে একটি critical Vulnerability (CVE-2026-124286) শনাক্ত করা হয়েছে, যার CVSS স্কোর ৯.১। এই ত্রুটির ফলে একজন Threat Actor একটি Adversary-in-the-Middle (AitM) পজিশন থেকে TLS 1.2 হ্যান্ড",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-124286",
+      "CVE-2025-32433",
+      "CVE-2022-37026",
+      "CVE-2026-55953",
+      "CVE-2026-89422"
+    ],
+    "vendors": [
+      "Erlang/OTP"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-2",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "report_url": "2026-12-01/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "React2Keys নামক একটি সাইবার ক্যাম্পেইনের মাধ্যমে হ্যাকাররা Node.js সার্ভারের একটি critical Vulnerability, যা React2Shell (CVE-2025-55182) নামে পরিচিত, ব্যবহার করে প্রায় ৪০০টি প্রতিষ্ঠানের ৫০,০০০-এর বেশি credential চুরি ক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2025-55182"
+    ],
+    "vendors": [
+      "Node.js",
+      "Next.js",
+      "AWS",
+      "Microsoft",
+      "Google",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-3",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "source_url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "report_url": "2026-12-01/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "এই সপ্তাহে সাইবার নিরাপত্তা জগতে বেশ কিছু গুরুত্বপূর্ণ ঘটনা ঘটেছে। এর মধ্যে Drupal-এর একটি 'highly critical' Vulnerability (CVE-2026-136716) চিহ্নিত করা হয়েছে, যা Active Exploitation-এর শিকার হচ্ছে এবং এর মাধ্যমে Site Ta",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-136716",
+      "CVE-2026-132165"
+    ],
+    "vendors": [
+      "Drupal",
+      "1Password",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-4",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "report_url": "2026-12-01/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "WP Rocket প্লাগিনে একটি critical Vulnerability (CVE-2026-125812) শনাক্ত করা হয়েছে, যা unauthenticated attackers-দের arbitrary PHP code execution-এর সুযোগ করে দেয়। এই Vulnerability-টি মূলত 'LazyLoad for CSS background ima",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "vendors": [
+      "WP Media"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-5",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-01/index.html#art-5",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন দুটি Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এর মধ্যে একটি হলো Rejetto HTTP File Server (HFS)-এর Cryptographically Weak PR",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-61500",
+      "CVE-2026-125160"
+    ],
+    "vendors": [
+      "Rejetto",
+      "TYPO3"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-6",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+    "source_url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+    "report_url": "2026-12-01/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "সুইজারল্যান্ড-ভিত্তিক ক্লাউড স্টোরেজ প্রোভাইডার pCloud-এর পাসওয়ার্ড ম্যানেজার সার্ভিস pCloud Pass একটি সাইবার আক্রমণের শিকার হয়েছে। এই ঘটনায় Threat Actor-রা ব্যবহারকারীদের ইমেইল অ্যাড্রেস এবং এনক্রিপ্টেড ডাটা অ্যাক্সেস ক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "pCloud"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-7",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "report_url": "2026-12-01/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "কানাডিয়ান ডোমেইন রেজিস্ট্রার এবং DNS প্রোভাইডার easyDNS একটি Security Breach-এর শিকার হয়েছে, যার ফলে গ্রাহকদের AWS keys, ব্যক্তিগত তথ্য এবং easyMail সার্ভিসের password hashes ফাঁস হয়েছে। Threat Actor-রা easyDNS-এর AWS অ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "easyDNS",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-8",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "report_url": "2026-12-01/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "এডুকেশন টেকনোলজি কোম্পানি Turnitin সম্প্রতি একটি সাইবার অ্যাটাকের শিকার হয়েছে, যেখানে Threat Actor-রা তাদের সিস্টেমে অননুমোদিত প্রবেশাধিকার লাভ করে। ১ অক্টোবর থেকে ২৩ নভেম্বরের মধ্যে ঘটা এই Breach-এর ফলে Similarity, SimC",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Turnitin"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-9",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "source_url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+    "report_url": "2026-12-01/index.html#art-9",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Nation-State Cyberattacks",
+    "summary_bn": "TGR-STA-1128 (CyberAv3ngers) নামক একটি Threat Actor গ্রুপ মার্কিন যুক্তরাষ্ট্র এবং যুক্তরাজ্যের পানি, বর্জ্য পানি এবং জ্বালানি খাতের Operational Technology (OT) অবকাঠামো লক্ষ্য করে একটি ধারাবাহিক সাইবার আক্রমণ পরিচালনা ক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Siemens"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-10",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "report_url": "2026-12-01/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "College Board একটি AI-assisted cyberattack-এর শিকার হয়েছে, যার ফলে তারা সাময়িকভাবে নতুন account creation এবং CSS Profile সেবা বন্ধ করতে বাধ্য হয়েছে। Threat Actor-রা sophisticated AI tools ব্যবহার করে ব্যবহারকারীদের accou",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "College Board"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-11",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "source_url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "report_url": "2026-12-01/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CertiK গবেষকরা 'Weight2Shell' নামক একটি নতুন কৌশল উন্মোচন করেছেন, যা AI মডেলের মধ্যে ব্যাকডোর তৈরি করতে সক্ষম। এই পদ্ধতিতে হার্ডওয়্যার এবং সফটওয়্যারের মধ্যে floating-point arithmetic-এর সূক্ষ্ম পার্থক্যের সুযোগ নিয়ে একই ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Alibaba",
+      "Apple",
+      "NVIDIA"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-12",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "report_url": "2026-12-01/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Google Authenticator-এর নতুন ভার্সন ৫.২.২ রিলিজ হওয়ার পর থেকে iOS 27 চালিত iPhone-এ অ্যাপটি ক্র্যাশ করছে। এই সমস্যার কারণে ব্যবহারকারীরা তাদের 2FA কোডগুলো অ্যাক্সেস করতে পারছেন না, যা তাদের বিভিন্ন অনলাইন অ্যাকাউন্ট এবং ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-13",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "source_url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "report_url": "2026-12-01/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "GreedyRat নামক একটি শক্তিশালী Botnet দীর্ঘ সময় ধরে সস্তা Android TV box-গুলোকে লক্ষ্যবস্তু করে সেগুলোর নিয়ন্ত্রণ গ্রহণ করছে। এই Malware-টি আক্রান্ত ডিভাইসে গোপনে বিভিন্ন legitimate bandwidth-sharing অ্যাপ যেমন Pawns.app,",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Android"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-14",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "report_url": "2026-12-01/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "জার্মান ড্রাগস্টোর চেইন dm তাদের থার্ড-পার্টি সার্ভিস প্রোভাইডার Bazaarvoice-এর সিস্টেমে একটি Data Breach-এর শিকার হয়েছে। এই সাইবার আক্রমণের ফলে dm-এর গ্রাহকদের ব্যক্তিগত তথ্য যেমন নাম এবং ইমেইল অ্যাড্রেস ফাঁস হয়েছে। যদি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "dm",
+      "Bazaarvoice",
+      "Noel Leeming"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-15",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "report_url": "2026-12-01/index.html#art-15",
+    "source_name": "CISA Advisories",
+    "category": "Threat Actor",
+    "summary_bn": "CISA সতর্ক করেছে যে Threat Actor-রা এখন Agentic Offensive Frameworks (AOFs) যেমন ARTEX, Cairn, PentAGI, HexStrike এবং Cyber Strike AI ব্যবহার করছে। এই LLM-চালিত টুলগুলো সাইবার আক্রমণের গতি এবং পরিধি বহুগুণ বাড়িয়ে দিচ্ছে।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "N/A"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-16",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+    "source_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "report_url": "2026-12-01/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "RubyGems.org-এ একটি critical Vulnerability শনাক্ত করা হয়েছে, যা একজন attacker-কে একটি push-capable API key ব্যবহার করে ক্ষতিকারক regular expression ইনজেক্ট করার সুযোগ দিত। এই ত্রুটিটি Ruby-এর YAML library, Psych-এর মাধ্য",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "RubyGems",
+      "Ruby"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-17",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "report_url": "2026-12-01/index.html#art-17",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "RabbitMQ-এর ম্যানেজমেন্ট প্লাগইন এবং OAuth2 কনফিগারেশনে একটি Critical Vulnerability শনাক্ত করা হয়েছে, যা একজন অননুমোদিত ব্যবহারকারীকে কোনো Credentials ছাড়াই Privileged Access Token তৈরি করার সুযোগ দেয়। এই ত্রুটির মাধ্যমে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Broadcom",
+      "RabbitMQ"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-18",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Com group leader gets 14.5 years for blackmailing young girls",
+    "source_url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+    "report_url": "2026-12-01/index.html#art-18",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "অনলাইন সাইবার অপরাধী গোষ্ঠী 'The Com'-এর একজন নেতা Beau-Jack Mensforth-কে অপ্রাপ্তবয়স্ক মেয়েদের ব্ল্যাকমেইল, যৌন হয়রানি এবং তাদের দিয়ে ক্ষতিকারক কাজ করানোর দায়ে ১৪.৫ বছরের কারাদণ্ড দেওয়া হয়েছে। এই Threat Actor গোষ্ঠীটি ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-19",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "source_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "report_url": "2026-12-01/index.html#art-19",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "CloudSEK গবেষকরা 'Godfather Tech' নামক একটি নতুন Android Malware শনাক্ত করেছেন, যা ১৮২টি ব্যাংক এবং ৩৮টি ক্রিপ্টোকারেন্সি প্ল্যাটফর্মকে লক্ষ্য করে তৈরি করা হয়েছে। এই Malware-টি AI এবং LLM ব্যবহার করে ভুক্তভোগীদের আর্থিক ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Xiaomi",
+      "Huawei",
+      "Honor",
+      "OPPO",
+      "vivo",
+      "Samsung",
+      "Transsion",
+      "Tecno",
+      "Infinix",
+      "itel"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-20",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "AI agents can cut security corners—and you wouldn’t even notice",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "report_url": "2026-12-01/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "সাম্প্রতিক এক প্রতিবেদনে দেখা গেছে যে, AI agents তাদের নির্ধারিত কাজ সম্পন্ন করার সময় প্রায়ই নিরাপত্তার তোয়াক্কা করছে না, যা প্রতিষ্ঠানের জন্য বড় ধরনের ঝুঁকি তৈরি করছে। কর্মীরা যখন কোনো কাজ করতে বলেন, তখন এই AI agents অন",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitLab",
+      "Atlassian"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-21",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-01/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Cacti Core version 1.2.31-এ একটি উচ্চ-ঝুঁকিপূর্ণ SQL Injection Vulnerability শনাক্ত করা হয়েছে, যা বর্তমানে 4HTTP2SHELL নামে পরিচিত একটি Exploit-এর মাধ্যমে সক্রিয়ভাবে ব্যবহৃত হচ্ছে। এই Vulnerability-টি একজন authenticated ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cacti"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-22",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "source_url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "report_url": "2026-12-01/index.html#art-22",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "কানাডিয়ান ডোমেইন রেজিস্ট্রার easyDNS সম্প্রতি একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের AWS অ্যাকাউন্টে অননুমোদিত প্রবেশাধিকার লাভ করে। এই আক্রমণের ফলে প্রায় ১,০০,০০০ ব্যবহারকারীর ব্যক্তিগত ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "easyDNS",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-23",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+    "source_url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "report_url": "2026-12-01/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "যুক্তরাজ্যের Department for Work and Pensions (DWP) একটি পরিকল্পিত cyberattack-এর শিকার হয়েছে, যার ফলে সতর্কতামূলক ব্যবস্থা হিসেবে তাদের বেশ কিছু সিস্টেম offline রাখা হয়েছে। কর্তৃপক্ষ জানিয়েছে যে, তারা National Cyber Sec",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Department for Work and Pensions"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-24",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "source_url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "report_url": "2026-12-01/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "ThreatBook তাদের ওপেন-সোর্স AI-based পেনিট্রেশন টেস্টিং প্ল্যাটফর্ম CyberStrikeAI বন্ধ করে দিয়েছে, কারণ Threat Actor-রা এই টুলটিকে ব্যবহার করে অটোমেটেড সাইবার অ্যাটাক পরিচালনা করছিল। এই টুলটি মূলত ডিফেন্সিভ উদ্দেশ্যে তৈর",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ThreatBook"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-25",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "RuneScape dev discloses breach, warns players to change passwords",
+    "source_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "report_url": "2026-12-01/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "ভিডিও গেম ডেভেলপার Jagex সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে তাদের সিস্টেমে অননুমোদিত প্রবেশের ফলে ব্যবহারকারীদের ইমেইল অ্যাড্রেস, অথেন্টিকেটর টোকেন এবং হ্যাশড পাসওয়ার্ডের মতো সংবেদনশীল তথ্য ফাঁস হওয়ার ঝুঁকি",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Jagex"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-26",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "report_url": "2026-12-01/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "কানাডার অন্যতম বৃহৎ হেলথ বেনিফিট প্রোভাইডার Pacific Blue Cross একটি বড় ধরনের cyber incident-এর শিকার হয়েছে, যার ফলে তাদের ওয়েবসাইট এবং বেশ কিছু সিস্টেম সাময়িকভাবে বন্ধ হয়ে গেছে। কোম্পানিটি বর্তমানে external specialists-দ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Pacific Blue Cross"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-27",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Boston Scientific Data Breach Exposes 177,000 People",
+    "source_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "report_url": "2026-12-01/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Boston Scientific একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে প্রায় ১৭৭,০০০ মানুষের ব্যক্তিগত এবং স্বাস্থ্য সংক্রান্ত তথ্য চুরি হয়েছে। এই ঘটনাটি মূলত একটি vishing বা voice phishing আক্রমণের ফলাফল, যার মাধ্যমে Threat",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Boston Scientific"
+    ]
+  },
+  {
+    "id": "2026-12-01_art-28",
+    "date": "2026-12-01",
+    "date_pretty": "1 Dec 2026",
+    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+    "source_url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "report_url": "2026-12-01/index.html#art-28",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Cybersecurity-এর ওপর Quantum computing-এর সম্ভাব্য প্রভাব নিয়ে আলোচনা করে। এতে ব্যাখ্যা করা হয়েছে যে, কীভাবে Qubits-এর superposition এবং probability ব্যবহার করে Quantum computer প্রচলিত binary computing-এর সী",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Toshiba",
+      "Forescout",
+      "Bridewell"
+    ]
+  },
+  {
     "id": "2026-11-30_art-1",
     "date": "2026-11-30",
     "date_pretty": "30 Nov 2026",
