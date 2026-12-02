@@ -1,5 +1,729 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-02_art-1",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "source_url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "report_url": "2026-12-02/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "React2Keys নামক একটি ক্ষতিকারক ক্যাম্পেইন CVE-2025-55182 বা React2Shell নামক একটি critical Remote Code Execution (RCE) Vulnerability ব্যবহার করে ৫০,০০০-এরও বেশি Credentials চুরি করেছে। Threat Actor-রা ১৯,০০০-এর বেশি Next",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2025-55182"
+    ],
+    "vendors": [
+      "React",
+      "AWS",
+      "Azure",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB",
+      "Firebase"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-2",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-02/index.html#art-2",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Typo3 CMS-এ একটি Vulnerability (CVE-2026-125160) শনাক্ত করা হয়েছে, যা বর্তমানে in-the-wild Exploitation-এর শিকার হচ্ছে। এই ত্রুটিটি FileUpload বা ImageUpload ফর্মের মাধ্যমে ফাইল প্রসেসিংয়ের সময় সার্ভারের পাথ ডিসক্লোজার ঘ",
+    "severity": "medium",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-125160",
+      "CVE-2026-61500"
+    ],
+    "vendors": [
+      "Typo3"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-3",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "report_url": "2026-12-02/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "WP Rocket প্লাগইনের একটি critical Vulnerability (CVE-2026-125812) ব্যবহার করে Threat Actor-রা বর্তমানে Unauthenticated Remote Code Execution আক্রমণ চালাচ্ছে। এই Vulnerability-টি CVSS স্কোর ৯.৮, যা মূলত LazyLoad এবং Host ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "vendors": [
+      "WP Rocket"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-4",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "report_url": "2026-12-02/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের KEV ক্যাটালগে Rejetto HFS এবং TYPO3-এর দুটি Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। বিশেষ করে CVE-2026-61500 ব্যবহার করে Threat Actor-রা Check Point সার্ভারকে লক্ষ্যবস্তু করছে, যেখানে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-61500",
+      "CVE-2026-125160"
+    ],
+    "vendors": [
+      "Rejetto",
+      "TYPO3",
+      "Check Point"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-5",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "source_url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "report_url": "2026-12-02/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "WP Rocket WordPress plugin-এ একটি critical-severity Vulnerability (CVE-2026-125812) শনাক্ত করা হয়েছে, যা Unauthenticated Remote Code Execution-এর সুযোগ তৈরি করে। এই Vulnerability-টি মূলত LazyLoad for CSS background image",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "vendors": [
+      "WP Rocket"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-6",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "report_url": "2026-12-02/index.html#art-6",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Rejetto HFS-এ একটি critical Remote Code Execution (RCE) Vulnerability (CVE-2026-61500) শনাক্ত করেছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploit করছে। এই Vulnerability-টি মূলত একটি দুর্বল session-cookie ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "vendors": [
+      "Rejetto"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-7",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Black October and This Moment in Cybersecurity",
+    "source_url": "https://unit42.paloaltonetworks.com/black-october/",
+    "report_url": "2026-12-02/index.html#art-7",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Advisory",
+    "summary_bn": "২০২৬ সালের 'Black October' এবং পরবর্তী সময়ে AI-চালিত সাইবার আক্রমণের হার এবং জটিলতা নাটকীয়ভাবে বৃদ্ধি পেয়েছে। Unit 42-এর তথ্য অনুযায়ী, Threat Actor-রা এখন Cairn, ARTEX এবং CyberStrike AI-এর মতো টুল ব্যবহার করে আক্রমণ পর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-88771",
+      "CVE-2026-88772",
+      "CVE-2026-1731"
+    ],
+    "vendors": [
+      "Citrix",
+      "BeyondTrust",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-8",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "easyDNS Data Breach Impacts Customer Information",
+    "source_url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+    "report_url": "2026-12-02/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "কানাডিয়ান ডোমেইন রেজিস্ট্রার easyDNS একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের ইন্টারনাল মনিটরিং সিস্টেম অ্যাক্সেস করে গ্রাহকদের AWS API keys, ব্যক্তিগত তথ্য এবং easyMail পাসওয়ার্ড হ্যাশ চুরি করেছে। ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "easyDNS",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-9",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "source_url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "report_url": "2026-12-02/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Social Engineering",
+    "summary_bn": "২০২৬ সালের আগস্ট মাসে Citadel এবং Point72 Asset Management-এর মতো বড় আর্থিক প্রতিষ্ঠানগুলো লক্ষ্য করে একটি সুসংগঠিত Vishing বা Voice Phishing আক্রমণ চালানো হয়। Mandiant এবং Gartner-এর প্রতিবেদন অনুযায়ী, Threat Actor-রা এ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Citadel",
+      "Point72 Asset Management",
+      "Mandiant",
+      "Gartner",
+      "Verizon"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-10",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "report_url": "2026-12-02/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Meta-এর মালিকানাধীন WhatsApp এবং Telegram তাদের ব্যবহারকারীদের দ্রুত iOS আপডেট করার পরামর্শ দিয়েছে, কারণ পুরনো iOS ভার্সনে থাকা Vulnerability ব্যবহার করে Malware আক্রমণের ঝুঁকি বাড়ছে। 'DeadTag' নামক ক্যাম্পেইনের মাধ্যমে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Meta",
+      "WhatsApp",
+      "Telegram",
+      "Trust Wallet"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-11",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "report_url": "2026-12-02/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এ একটি নতুন Vulnerability শনাক্ত করা হয়েছে, যার নাম 'USB2Shell' (CVE-2026-98232)। এই Vulnerability-টি SCSI core-এর একটি ত্রুটির কারণে ঘটে, যা একজন Attacker-কে একটি malicious USB device ব্যবহার করে কোনো প্রকা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-98232"
+    ],
+    "vendors": [
+      "Linux Foundation",
+      "Debian",
+      "Red Hat"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-12",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "source_url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+    "report_url": "2026-12-02/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "যুক্তরাজ্যের Department for Work and Pensions (DWP) একটি পরিকল্পিত cyberattack-এর শিকার হয়েছে, যা AI tools ব্যবহার করে পরিচালিত হয়েছে বলে ধারণা করা হচ্ছে। ২৬ নভেম্বর এই ঘটনাটি শনাক্ত হওয়ার পর, নাগরিকদের ব্যক্তিগত তথ্যের ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Department for Work and Pensions"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-13",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "source_url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+    "report_url": "2026-12-02/index.html#art-13",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Vulnerability",
+    "summary_bn": "গবেষকরা Windows-এর Protected Process Light (PPL) মেকানিজমকে বাইপাস করার একটি নতুন পদ্ধতি আবিষ্কার করেছেন, যার নাম 'PPLhost'। এই পদ্ধতিতে BYOVSDLL এবং Custom Service Routine ব্যবহার করে একজন আক্রমণকারী অ্যাডমিনিস্ট্রেটর প",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-14",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Japan's largest power company JERA hacked, operations unaffected",
+    "source_url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+    "report_url": "2026-12-02/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "জাপানের বৃহত্তম বিদ্যুৎ উৎপাদনকারী প্রতিষ্ঠান JERA সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের নেটওয়ার্কে অননুমোদিত প্রবেশাধিকার লাভ করে ব্যবসায়িক অংশীদারদের তথ্য এবং ইমেইল অ্যাড্রেস চুরি করেছে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "JERA",
+      "Chubu Electric Power",
+      "Tokyo Electric Power Company"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-15",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "report_url": "2026-12-02/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Google এবং Anthropic-এর AI মডেলগুলো EDK II-এর PXE ড্রাইভার কোডে একটি ১৮ বছরের পুরনো critical Vulnerability শনাক্ত করেছে, যা CVE-2026-97631 হিসেবে ট্র্যাক করা হচ্ছে। এই ত্রুটিটি ব্যবহার করে একজন Attacker নেটওয়ার্ক বুট প্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-97631"
+    ],
+    "vendors": [
+      "TianoCore"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-16",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "report_url": "2026-12-02/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Microsoft Store-এ বেশ কিছু ক্ষতিকারক অ্যাপ শনাক্ত করা হয়েছে, যা মূলত 2FA টুল এবং AI ইমেজ আপস্কেলার হিসেবে ছদ্মবেশ ধারণ করেছিল। Palo Alto Networks Unit 42-এর গবেষকরা জানিয়েছেন যে, এই অ্যাপগুলো Windows AppContainer sandbox",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Caphyon SRL"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-17",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "source_url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "report_url": "2026-12-02/index.html#art-17",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Docker Sandboxes-এ একটি গুরুতর Vulnerability (CVE-2026-136998) শনাক্ত করা হয়েছে, যা ডেভেলপারদের AI API keys চুরির সুযোগ করে দেয়। এই ত্রুটির কারণে একটি malicious update-এর মাধ্যমে থার্ড-পার্টি AI agent kits ব্যবহারকারীর অ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-136998"
+    ],
+    "vendors": [
+      "Docker"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-18",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "source_url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "report_url": "2026-12-02/index.html#art-18",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Docker Sandboxes-এ একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা AI coding agents-এর মাধ্যমে ডেভেলপারদের API keys চুরি করার সুযোগ তৈরি করে। CVE-2026-136998 চিহ্নিত এই ত্রুটিটির কারণে, একবার অনুমোদনের পর একটি malicious u",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-136998"
+    ],
+    "vendors": [
+      "Docker"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-19",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "source_url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "report_url": "2026-12-02/index.html#art-19",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "কানাডার ফেডারেল সরকার তাদের New Export Controls Online (NEXCOL) সিস্টেমে একটি সাইবার আক্রমণের শিকার হয়েছে, যেখানে Threat Actor-রা AI-powered টুল ব্যবহার করে সিস্টেমটি Breach করেছে। Global Affairs Canada (GAC) এই অননুমোদি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Global Affairs Canada"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-20",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "CISA warns of hackers using AI tools to target federal agencies",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+    "report_url": "2026-12-02/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "CISA এবং অন্যান্য আন্তর্জাতিক নিরাপত্তা সংস্থা সতর্ক করেছে যে, Threat Actor-রা এখন AI-চালিত Agentic Offensive Frameworks (AOFs) যেমন ARTEX, Cairn, PentAGI, HexStrike এবং Cyber Strike AI ব্যবহার করে সাইবার আক্রমণের গতি ও ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "AWS"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-21",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "source_url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "report_url": "2026-12-02/index.html#art-21",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "ARTEX নামক একটি autonomous AI penetration-testing টুল, যা বর্তমানে বিভিন্ন Threat Actor-রা সাইবার আক্রমণের জন্য ব্যবহার করছে, সেটি নিজেই একটি বড় Vulnerability-র শিকার। নিরাপত্তা গবেষকরা প্রমাণ করেছেন যে, ARTEX যখন কোনো ট",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ARTEX"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-22",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "source_url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "report_url": "2026-12-02/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Azerbaijani civil society এবং রাজনৈতিক বন্দীদের পরিবারের সদস্যদের লক্ষ্য করে Protopterus নামক একটি নতুন Windows Malware ব্যবহার করে সাইবার আক্রমণ চালানো হচ্ছে। এই ক্যাম্পেইনটি মূলত Spear-phishing এর মাধ্যমে পরিচালিত হচ্ছ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-23",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "source_url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "report_url": "2026-12-02/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "হ্যাকাররা Hugging Face এবং GitHub প্ল্যাটফর্ম ব্যবহার করে ৫,০০০-এরও বেশি ভুয়া গেম চিট পেজ তৈরি করেছে, যা ব্যবহারকারীদের Malware ডাউনলোডের দিকে প্রলুব্ধ করে। JFrog-এর গবেষকরা দেখেছেন যে, এই আক্রমণে ClickFix কৌশল ব্যবহার ক",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Hugging Face",
+      "GitHub",
+      "Microsoft",
+      "Roblox",
+      "Steam"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-24",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "source_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "report_url": "2026-12-02/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "কানাডার সামরিক এবং কৌশলগত রপ্তানি পারমিট সিস্টেম, যা NEXCOL নামে পরিচিত, একটি সাইবার আক্রমণের শিকার হয়েছে। সরকারি কর্মকর্তারা জানিয়েছেন যে, Threat Actor-রা এই Breach-এর জন্য AI-enabled টুল ব্যবহার করেছে বলে সন্দেহ করা হচ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Global Affairs Canada"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-25",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+    "source_url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+    "report_url": "2026-12-02/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Threat Actor",
+    "summary_bn": "কানাডিয়ান সরকার তাদের নেটওয়ার্কে AI-assisted সাইবার আক্রমণের অস্তিত্ব শনাক্ত করেছে, যার ফলে সরকারি কিছু অনলাইন পরিষেবা সাময়িকভাবে বন্ধ রাখা হয়েছে। Threat actors এই আক্রমণের ক্ষেত্রে AI-enabled টুল ব্যবহার করে দ্রুত Vu",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Government of Canada",
+      "European Commission",
+      "UK Government"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-26",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "source_url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "report_url": "2026-12-02/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Xerox তাদের UK-এর কিছু প্রিন্টারে থাকা পুরনো QR কোড লেবেলগুলো পরিবর্তন করছে, কারণ এই কোডগুলোতে ব্যবহৃত একটি legacy domain মেয়াদোত্তীর্ণ হওয়ার পর অন্য কোনো পক্ষের নিয়ন্ত্রণে চলে গেছে। এই domain-টি বর্তমানে একটি adult webs",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Xerox",
+      "Arena Group"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-27",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+    "source_url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+    "report_url": "2026-12-02/index.html#art-27",
+    "source_name": "Cisco Talos",
+    "category": "Advisory",
+    "summary_bn": "AI agents-এর দ্রুত বিবর্তনের ফলে সাইবার নিরাপত্তার ঝুঁকি এবং Vulnerability শনাক্তকরণের প্রক্রিয়া পরিবর্তিত হচ্ছে। এই নতুন যুগে AI-এর মাধ্যমে আক্রমণের সক্ষমতা বৃদ্ধি পাওয়ায় এবং Exploitation-এর সময়সীমা কমে আসায়, প্রতিষ্ঠান",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-02_art-28",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "report_url": "2026-12-02/index.html#art-28",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের Entra ID প্ল্যাটফর্মে SMS এবং voice-based MFA-এর ক্ষেত্রে automated fraud প্রতিরোধের জন্য নতুন risk-based CAPTCHA ভেরিফিকেশন চালু করেছে। এই নিরাপত্তা ব্যবস্থাটি মূলত সেইসব MFA রিকোয়েস্টের ক্ষেত্রে কার্যকর",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-29",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+    "source_url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+    "report_url": "2026-12-02/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "জাপানের বৃহত্তম বিদ্যুৎ উৎপাদনকারী প্রতিষ্ঠান JERA একটি Data Breach-এর শিকার হয়েছে, যেখানে হ্যাকাররা তাদের সিস্টেমে অননুমোদিত প্রবেশাধিকার পেয়ে প্রায় ৪০০টি রেকর্ড চুরি করেছে। কোম্পানিটি জানিয়েছে যে ফাঁস হওয়া তথ্যের মধ্যে",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "JERA"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-30",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems  | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "report_url": "2026-12-02/index.html#art-30",
+    "source_name": "Microsoft Security Blog",
+    "category": "Advisory",
+    "summary_bn": "Microsoft-কে Gartner® Magic Quadrant™ for Email Security-এর প্রথম সংস্করণে একজন Leader হিসেবে স্বীকৃতি দেওয়া হয়েছে। এই স্বীকৃতিটি Microsoft-এর Integrated Security Operations Center Systems এবং ইমেইল নিরাপত্তা খাতে তাদের ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-31",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+    "source_url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "report_url": "2026-12-02/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Google একটি নতুন প্রাইভেসি কন্ট্রোল ফিচার চালু করছে, যা ব্যবহারকারীদের তাদের Search activity-কে generative AI মডেলের ট্রেনিংয়ের জন্য ব্যবহার করা থেকে বিরত থাকার সুযোগ দেবে। আগে এই সুবিধা পেতে হলে সম্পূর্ণ Search history ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-32",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "report_url": "2026-12-02/index.html#art-32",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Anthropic সম্প্রতি তাদের AI-assisted cryptography গবেষণার ফলাফল প্রকাশ করেছে, যা নিয়ে সোশ্যাল মিডিয়ায় RSA-2048 এনক্রিপশন ভেঙে ফেলার গুজব ছড়িয়ে পড়েছিল। গবেষণায় মূলত post-quantum cryptography স্ট্যান্ডার্ড যেমন ML-KEM এবং ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-33",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "source_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "report_url": "2026-12-02/index.html#art-33",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google একটি নতুন granular setting চালু করেছে যা ব্যবহারকারীদের তাদের Search Services History চালু রেখেও AI মডেল প্রশিক্ষণের জন্য ডেটা ব্যবহার থেকে অপ্ট-আউট করার সুযোগ দেবে। পূর্বে, Google ব্যবহারকারীদের সার্চ ইতিহাস এবং ",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-34",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "source_url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "report_url": "2026-12-02/index.html#art-34",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Anthropic-এর unreleased Claude মডেল একটি নতুন quantum algorithm আবিষ্কার করেছে যা ML-KEM এবং ML-DSA-এর গাণিতিক ভিত্তিকে তাত্ত্বিকভাবে প্রভাবিত করতে পারে। যদিও এটি একটি গুরুত্বপূর্ণ তাত্ত্বিক উন্নয়ন, তবে গবেষক এবং Cryptog",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "NIST"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-35",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+    "source_url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+    "report_url": "2026-12-02/index.html#art-35",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Anthropic তাদের পরবর্তী AI মডেলের ট্রেনিং প্রক্রিয়া অন্তত ছয় সপ্তাহের জন্য স্থগিত করেছে, যাতে মডেলটির নিরাপত্তা এবং alignment নিশ্চিত করা যায়। কোম্পানিটির CEO Dario Amodei জানিয়েছেন যে, কোনো নির্দিষ্ট Security Incident-এ",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-36",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+    "source_url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+    "report_url": "2026-12-02/index.html#art-36",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Anthropic-এর একটি AI মডেল NIST-এর Post-Quantum Cryptography (PQC) স্ট্যান্ডার্ড, যেমন ML-KEM এবং ML-DSA-এর ভিত্তি হিসেবে ব্যবহৃত lattice-based cryptography-এর ওপর একটি তাত্ত্বিক quantum attack আবিষ্কার করেছে। যদিও এই গবে",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NIST"
+    ]
+  },
+  {
+    "id": "2026-12-02_art-37",
+    "date": "2026-12-02",
+    "date_pretty": "2 Dec 2026",
+    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "source_url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "report_url": "2026-12-02/index.html#art-37",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি MSSP-দের জন্য অপারেশনাল দক্ষতা বৃদ্ধি এবং SOC খরচ নিয়ন্ত্রণের কৌশল নিয়ে আলোচনা করেছে। এতে ANY.RUN-এর Interactive Sandbox এবং Threat Intelligence Lookup টুল ব্যবহারের ওপর গুরুত্ব দেওয়া হয়েছে, যা Threat Context",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ANY.RUN"
+    ]
+  },
+  {
     "id": "2026-12-01_art-1",
     "date": "2026-12-01",
     "date_pretty": "1 Dec 2026",
