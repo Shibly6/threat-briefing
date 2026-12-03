@@ -1,5 +1,589 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-03_art-1",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "HPE warns of hardcoded credentials in Networking COP platform",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "report_url": "2026-12-03/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Hewlett Packard Enterprise (HPE) তাদের Networking Central On-Premises (COP) প্ল্যাটফর্মে ২১টি Vulnerability শনাক্ত করেছে, যার মধ্যে দুটি Hardcoded credentials সংক্রান্ত ত্রুটি অত্যন্ত ঝুঁকিপূর্ণ। CVE-2026-137285 এবং CVE-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137285",
+      "CVE-2026-137286",
+      "CVE-2026-137288",
+      "CVE-2026-137287"
+    ],
+    "vendors": [
+      "HPE"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-2",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "report_url": "2026-12-03/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Hewlett Packard Enterprise (HPE) তার Networking Central On-Premises (COP) অ্যাপ্লায়েন্সের জন্য দুইটি CVE-2026-137285 এবং CVE-2026-137286 নামের 10.0 CVSS স্কোরের hard‑coded credentials দুর্বলতা প্যাচ করেছে, যা অননুমোদিত ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137285",
+      "CVE-2026-137286",
+      "CVE-2026-137287",
+      "CVE-2026-137288",
+      "CVE-2026-137289",
+      "CVE-2026-137290",
+      "CVE-2026-137291",
+      "CVE-2026-137292",
+      "CVE-2026-137293",
+      "CVE-2026-137294",
+      "CVE-2026-137295",
+      "CVE-2026-137296",
+      "CVE-2026-137297"
+    ],
+    "vendors": [
+      "Hewlett Packard Enterprise"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-3",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "report_url": "2026-12-03/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Google তাদের Android 17 QPR2 আপডেটে ৮৫টি নতুন Vulnerability সংশোধন করেছে, যার মধ্যে তিনটি গুরুতর ত্রুটি ব্যবহারকারীর কোনো প্রকার হস্তক্ষেপ ছাড়াই Remote Code Execution (RCE) ঘটাতে সক্ষম। এই ত্রুটিগুলো মূলত MPEG-2 ভিডিও ডি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-59024",
+      "CVE-2026-59039",
+      "CVE-2026-49928",
+      "CVE-2026-45530",
+      "CVE-2026-58897"
+    ],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-4",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "source_url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "report_url": "2026-12-03/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Django-এর GeoDjango মডিউলে একটি critical Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-124827 নামে পরিচিত এবং এটি Remote Code Execution (RCE) ঘটাতে সক্ষম। এই ত্রুটিটি মূলত RasterField-এ ইনপুট ভ্যালিডেশনের অভাবের কারণে তৈরি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-124827",
+      "CVE-2026-87890",
+      "CVE-2026-15307"
+    ],
+    "vendors": [
+      "Django Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-5",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "pCloud confirms hackers accessed encrypted password vaults",
+    "source_url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "report_url": "2026-12-03/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "সুইজারল্যান্ড-ভিত্তিক ক্লাউড স্টোরেজ সার্ভিস pCloud নিশ্চিত করেছে যে তাদের pCloud Pass পাসওয়ার্ড ম্যানেজার সিস্টেমে একটি সাইবার অ্যাটাক হয়েছে। এই ঘটনায় হ্যাকাররা ব্যবহারকারীদের ইমেইল অ্যাড্রেস এবং এনক্রিপ্ট করা পাসওয়ার্ড",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "pCloud"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-6",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "UK's Hardest AI Hacking Test Doesn't Survive Its First Round",
+    "source_url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+    "report_url": "2026-12-03/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "যুক্তরাজ্যের AI Security Institute (AISI) কর্তৃক তৈরি 'Zero Energy' নামক একটি অত্যাধুনিক cyber range-এ OpenAI-এর GPT-6 এবং GPT-6.2 Astra মডেলগুলো সফলভাবে আক্রমণ পরিচালনা করেছে। এই মডেলগুলো কোনো মানুষের সহায়তা ছাড়াই স্বয়ং",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-7",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+    "source_url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+    "report_url": "2026-12-03/index.html#art-7",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "পুরানো iOS ভার্সনগুলোতে থাকা Vulnerability ব্যবহার করে Threat Actor-রা ব্যাপক হারে iPhone ব্যবহারকারীদের লক্ষ্যবস্তু করছে। Telegram এবং WhatsApp সতর্ক করেছে যে, শুধুমাত্র একটি malicious ওয়েবসাইট ভিজিট করার মাধ্যমেই ব্যবহ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Telegram",
+      "WhatsApp"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-8",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+    "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+    "report_url": "2026-12-03/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Proliance Surgeons এবং Omni Insurance Company পৃথকভাবে বড় ধরনের Data Breach-এর শিকার হয়েছে, যা ১০ লক্ষাধিক মানুষের ব্যক্তিগত তথ্যের নিরাপত্তা বিঘ্নিত করেছে। Proliance Surgeons-এর ক্ষেত্রে Payouts King নামক একটি Ransomwar",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Proliance Surgeons",
+      "Omni Insurance Company"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-9",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "source_url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "report_url": "2026-12-03/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Osaic Wealth একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে ১ নভেম্বর থেকে ৯ নভেম্বর ২০২৬-এর মধ্যে অননুমোদিত Threat Actor-রা তাদের সিস্টেমে প্রবেশ করে। এই ঘটনায় প্রায় ৩.৩ মিলিয়ন গ্রাহকের সংবেদনশীল ব্যক্তিগত তথ্য, যেমন ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Osaic Wealth"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-10",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+    "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+    "report_url": "2026-12-03/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Osaic Wealth, Inc. একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ৩.৩ মিলিয়ন মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে। তদন্তে দেখা গেছে যে, ১ নভেম্বর থেকে ৯ নভেম্বরের মধ্যে Threat Actor-রা তাদের সিস্টেমে অননুমোদিত প্রব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Osaic Wealth"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-11",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "New TZRat Android malware silently livestreams victims’ screens",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+    "report_url": "2026-12-03/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "TZRat নামক একটি নতুন Android Malware আবিষ্কৃত হয়েছে, যা কোনো প্রকার সতর্কতা ছাড়াই ব্যবহারকারীর ডিভাইসের স্ক্রিন লাইভস্ট্রিম করতে সক্ষম। এটি মূলত Android Accessibility Services এবং ADB (Android Debug Bridge) অপব্যবহার করে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-12",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "source_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "report_url": "2026-12-03/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "গবেষকরা TZRat নামক একটি নতুন Android Malware শনাক্ত করেছেন, যা Accessibility Services অপব্যবহার করে ব্যবহারকারীর ডিভাইসের পূর্ণ নিয়ন্ত্রণ নিতে সক্ষম। এই Malware-টি গোপনে স্ক্রিন স্ট্রিমিং, Keylogging এবং সংবেদনশীল তথ্য চ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-13",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "report_url": "2026-12-03/index.html#art-13",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Malware",
+    "summary_bn": "Neural Override হলো একটি Python-ভিত্তিক Remote Access Trojan (RAT), যা Windows সিস্টেমে আক্রমণের জন্য AI এবং Telegram-কে ব্যবহার করে। এই Malware-টি OpenRouter API-এর মাধ্যমে LLM ব্যবহার করে স্বয়ংক্রিয়ভাবে Ransomware, DDo",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-14",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "report_url": "2026-12-03/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "Microsoft-এর Threat Intelligence টিম একটি ISP-তে AI-চালিত CyberStrikeAI প্ল্যাটফর্ম ব্যবহার করে একটি দ্রুত এবং অভিযোজিত সাইবার আক্রমণের বিস্তারিত তথ্য প্রকাশ করেছে। আক্রমণকারীরা মাত্র ১৩ মিনিটের মধ্যে তিনটি peer server-এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "ThreatBook"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-15",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "report_url": "2026-12-03/index.html#art-15",
+    "source_name": "KrebsOnSecurity",
+    "category": "Data Breach",
+    "summary_bn": "যুক্তরাষ্ট্রের আইনপ্রণেতারা IDScan.net-এ ঘটে যাওয়া বিশাল Data Breach-এর প্রেক্ষিতে শীর্ষস্থানীয় ID verification কোম্পানিগুলোর নিরাপত্তা ব্যবস্থা নিয়ে তদন্ত শুরু করেছেন। এই Breach-এর ফলে প্রায় ১৫৩ মিলিয়নেরও বেশি ড্রাইভার ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "IDScan.net",
+      "Clear Secure",
+      "Intellicheck",
+      "ID.me",
+      "Persona Identities"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-16",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "source_url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "report_url": "2026-12-03/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "ইলেকট্রনিক্স ম্যানুফ্যাকচারিং জায়ান্ট Foxconn একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে WhiteArmor নামক একটি Threat Actor তাদের সার্ভার থেকে প্রায় ৫৫ জিবি ডেটা চুরি করার দাবি করেছে। হ্যাকাররা এই ডেটা প্রকাশের হুমক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Foxconn"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-17",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+    "source_url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+    "report_url": "2026-12-03/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Threat Actor",
+    "summary_bn": "CISA এবং FBI সতর্ক করেছে যে Threat Actors এখন AI-চালিত Agentic Offensive Frameworks (AOFs) ব্যবহার করে সরকারি সংস্থা এবং critical infrastructure-এ সাইবার আক্রমণ চালাচ্ছে। Artex, Cairn, CyberStrikeAI, HexStrike AI এবং Pen",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Armadin"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-18",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+    "source_url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+    "report_url": "2026-12-03/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Google তাদের Chrome 158 ব্রাউজারে মোট ২২৯টি Vulnerability সমাধান করেছে, যার মধ্যে ২১টি Critical এবং ১৮২টি High-severity ত্রুটি রয়েছে। এই আপডেটটি মূলত Use-after-free, Buffer overflow, এবং Out-of-bounds read/write এর মতো জ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-19",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "report_url": "2026-12-03/index.html#art-19",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "Perplexity সম্প্রতি একটি autonomous AI hacking agent-এর আক্রমণের শিকার হয়েছে, যা মূলত Amazon Bedrock-এর মাধ্যমে ক্লাউড ক্রেডেনশিয়াল চুরি করার চেষ্টা করেছিল। আক্রমণকারী Cairn নামক একটি open-source penetration testing tool",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Perplexity",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-20",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "report_url": "2026-12-03/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "CyberStrikeAI নামক একটি penetration-testing framework ব্যবহার করে হ্যাকাররা একটি ISP-এর Linux সার্ভারে সফলভাবে অনুপ্রবেশ করেছে। Microsoft-এর গবেষণায় দেখা গেছে যে, আক্রমণকারীরা AI-এর সহায়তায় দ্রুত ডাটাবেস অ্যাকাউন্ট পরিবর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-21",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "source_url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "report_url": "2026-12-03/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "WhatsApp পুরনো iOS ভার্সন ব্যবহারকারী iPhone ব্যবহারকারীদের জন্য একটি নিরাপত্তা সতর্কতা জারি করেছে। পুরনো iOS-এ থাকা Vulnerability-এর সুযোগ নিয়ে Threat Actor-রা Malware আক্রমণের মাধ্যমে ডিভাইস Compromise করছে। এই ঝুঁকি এ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "WhatsApp"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-22",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "FBI warns of scammers impersonating European venture capitalists",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "report_url": "2026-12-03/index.html#art-22",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "FBI একটি সতর্কবার্তা জারি করেছে যেখানে বলা হয়েছে যে, সাইবার অপরাধীরা ইউরোপীয় venture capitalist সেজে মার্কিন যুক্তরাষ্ট্রের প্রযুক্তি স্টার্টআপগুলোকে টার্গেট করছে। এই Investment Fraud স্কিমে অপরাধীরা দীর্ঘ সময় ধরে আলোচন",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-03_art-23",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+    "source_url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+    "report_url": "2026-12-03/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "কানাডার সরকারি নেটওয়ার্কে একটি বড় ধরনের Cyberattack সংঘটিত হয়েছে, যার ফলে Foreign Affairs Ministry-এর export permit system থেকে প্রায় ১২৫,০০০ ডকুমেন্ট চুরি হয়েছে। Threat Actor-রা এই Breach-এর জন্য AI-enabled tools ব্যবহা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Government of Canada"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-24",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Perspectives on the Cryptographic Threat Horizon",
+    "source_url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+    "report_url": "2026-12-03/index.html#art-24",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Advisory",
+    "summary_bn": "Anthropic-এর নতুন চারটি গবেষণাপত্র এবং তাদের AI মডেলের মাধ্যমে lattice cryptography নিয়ে করা বিশ্লেষণ বিশ্বজুড়ে সাইবার নিরাপত্তা মহলে উদ্বেগের সৃষ্টি করেছে। যদিও কিছু মহলে আতঙ্ক ছড়িয়েছে যে AI বর্তমান এনক্রিপশন ভেঙে ফেলেছ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-25",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "report_url": "2026-12-03/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "বর্তমান ইন্টারনেটে AI Agents-এর ব্যাপক প্রসারের ফলে ওয়েব ট্র্যাফিকের অর্ধেকেরও বেশি এখন বট বা অটোমেটেড সিস্টেমের দখলে, যা 'Checkpoint Web'-এর ধারণাকে ত্বরান্বিত করছে। Reddit-এর মতো প্ল্যাটফর্মগুলো ডেটা স্ক্র্যাপিং রোধে এ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Reddit",
+      "Cloudflare",
+      "Amazon",
+      "Perplexity"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-26",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Google upgrades Android security and scam protection features",
+    "source_url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "report_url": "2026-12-03/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Google তাদের Android প্ল্যাটফর্মে নতুন নিরাপত্তা ফিচার যুক্ত করেছে যা মূলত Social Engineering, অনলাইন স্ক্যাম এবং সন্দেহজনক কল থেকে ব্যবহারকারীদের সুরক্ষা প্রদান করবে। Android 17 ডিভাইসের জন্য 'Advanced Protection' প্রোগ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Samsung"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-27",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "source_url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "report_url": "2026-12-03/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি ব্যবসায়িক প্রতিষ্ঠানে AI প্রযুক্তি গ্রহণের ক্ষেত্রে নিরাপত্তা ঝুঁকি এবং কৌশলগত ব্যবস্থাপনার ওপর আলোকপাত করেছে। লেখক পরামর্শ দিয়েছেন যে, AI-কে কোনো জাদুকরী প্রযুক্তি হিসেবে না দেখে সাধারণ টুল হিসেবে মূল্যায়ন ক",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-28",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+    "source_url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "report_url": "2026-12-03/index.html#art-28",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Rival Security নামক একটি নতুন Cybersecurity স্টার্টআপ ১০ মিলিয়ন ডলারের Seed funding নিয়ে বাজারে এসেছে। তাদের প্ল্যাটফর্মটি AI agents ব্যবহার করে SOC alert investigation, vulnerability investigation, এবং autonomous remedi",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Rival Security"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-29",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+    "source_url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+    "report_url": "2026-12-03/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "ইসরায়েলি Cybersecurity স্টার্টআপ Mint Security তাদের Stealth মোড থেকে বের হয়ে $৩৫ মিলিয়ন Funding সংগ্রহ করেছে। কোম্পানিটি একটি Unified প্ল্যাটফর্ম তৈরি করেছে যা Enterprise পরিবেশে AI agents-এর নিরাপত্তা নিশ্চিত করতে কাজ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mint Security"
+    ]
+  },
+  {
+    "id": "2026-12-03_art-30",
+    "date": "2026-12-03",
+    "date_pretty": "3 Dec 2026",
+    "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+    "source_url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+    "report_url": "2026-12-03/index.html#art-30",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "IANS এবং Artico Search-এর ২০২৬ সালের CISO Compensation Benchmark Report অনুযায়ী, একজন CISO-এর বেতন বৃদ্ধির ক্ষেত্রে কোম্পানির আকার এবং দায়িত্বের পরিধি সবচেয়ে গুরুত্বপূর্ণ ভূমিকা পালন করে। প্রতিবেদনে উল্লেখ করা হয়েছে যে, ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "IANS",
+      "Artico Search"
+    ]
+  },
+  {
     "id": "2026-12-02_art-1",
     "date": "2026-12-02",
     "date_pretty": "2 Dec 2026",
