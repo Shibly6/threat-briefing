@@ -1,5 +1,818 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-04_art-1",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "source_url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "report_url": "2026-12-04/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "React2Keys নামক একটি AI-চালিত ক্যাম্পেইন React2Shell Vulnerability (CVE-2025-55182) ব্যবহার করে বিশ্বব্যাপী ৪০০টিরও বেশি প্রতিষ্ঠানের Next.js সার্ভার থেকে ৫০,০০০-এর বেশি Credentials চুরি করেছে। Threat Actor-রা Certificat",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2025-55182",
+      "CVE-2026-25137",
+      "CVE-2026-63030",
+      "CVE-2026-60137"
+    ],
+    "vendors": [
+      "Next.js",
+      "Odoo",
+      "WordPress"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-2",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "report_url": "2026-12-04/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "vBulletin সফটওয়্যারে একটি critical Remote Code Execution (RCE) Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-137330 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-টি insecure PHP deserialization-এর কারণে তৈরি হয়েছে, যা একজন un",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137330",
+      "CVE-2026-137328",
+      "CVE-2026-137329",
+      "CVE-2025-48827",
+      "CVE-2026-61511"
+    ],
+    "vendors": [
+      "vBulletin"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-3",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+    "source_url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+    "report_url": "2026-12-04/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "HPE Networking তাদের Central On-Premises (COP) প্ল্যাটফর্মে ২১টি Vulnerability সমাধান করেছে, যার মধ্যে ১২টি Critical-severity ত্রুটি রয়েছে। এই Vulnerability গুলোর মধ্যে Hardcoded credentials, Privilege escalation, Comman",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137285",
+      "CVE-2026-137286",
+      "CVE-2026-137287",
+      "CVE-2026-137288",
+      "CVE-2026-137289",
+      "CVE-2026-137290",
+      "CVE-2026-137291",
+      "CVE-2026-137292",
+      "CVE-2026-137293",
+      "CVE-2026-137294",
+      "CVE-2026-137295",
+      "CVE-2026-137296"
+    ],
+    "vendors": [
+      "HPE"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-4",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "report_url": "2026-12-04/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "vBulletin সফটওয়্যারে একটি critical Vulnerability (CVE-2026-137330) শনাক্ত করা হয়েছে, যা vBulletin2Shell নামে পরিচিত। এটি একটি PHP object injection bug, যার মাধ্যমে একজন unauthenticated attacker কোনো প্রকার login ছাড়াই সর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137330",
+      "CVE-2026-137328",
+      "CVE-2026-137329"
+    ],
+    "vendors": [
+      "vBulletin"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-5",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "report_url": "2026-12-04/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "JetBrains তাদের TeamCity On-Premises ভার্সনে একটি critical Vulnerability শনাক্ত করেছে, যা CVE-2026-136858 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-এর মাধ্যমে একজন unauthenticated attacker কোনো প্রকার authentication ছাড়",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-136858",
+      "CVE-2026-63077"
+    ],
+    "vendors": [
+      "JetBrains"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-6",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "source_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "report_url": "2026-12-04/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CODESYS Control-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability (CVE-2026-127148) শনাক্ত করা হয়েছে, যা Industrial Controllers-এ কোনো প্রকার Password বা User interaction ছাড়াই Remote Code Execution-এর সুযোগ তৈরি করে। এই Out-of-bo",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-127148"
+    ],
+    "vendors": [
+      "CODESYS GmbH",
+      "Beckhoff",
+      "WAGO",
+      "Schneider Electric"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-7",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "report_url": "2026-12-04/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এর Netfilter connection tracking (conntrack) সাবসিস্টেমে একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability (CVE-2026-139281) শনাক্ত করা হয়েছে, যা প্রায় ২১ বছর ধরে বিদ্যমান। এই Zero-Day ত্রুটির মাধ্যমে একজন Remote attack",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-139281"
+    ],
+    "vendors": [
+      "Linux",
+      "Red Hat",
+      "Debian",
+      "Canonical"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-8",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "source_url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "report_url": "2026-12-04/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এর Netfilter connection tracking সাবসিস্টেমে একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability (CVE-2026-139281) শনাক্ত করা হয়েছে, যা ২১ বছর ধরে বিদ্যমান ছিল। এই Zero-Day ত্রুটিটি ব্যবহার করে একজন রিমোট অ্যাটাকার বিশেষভ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-139281"
+    ],
+    "vendors": [
+      "Linux",
+      "Red Hat",
+      "Debian",
+      "Ubuntu",
+      "AlmaLinux"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-9",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+    "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+    "report_url": "2026-12-04/index.html#art-9",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Django ফ্রেমওয়ার্কে একটি উচ্চ-ঝুঁকিপূর্ণ Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-124827 বা 'Django4Shell' নামে পরিচিত। এই Vulnerability-টি GeoDjango-এর RasterField কম্পোনেন্টে অপর্যাপ্ত ইনপুট ভ্যালিডেশনের কারণে ঘটে, ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-124827",
+      "CVE-2026-87890",
+      "CVE-2026-15307"
+    ],
+    "vendors": [
+      "Django"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-10",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "report_url": "2026-12-04/index.html#art-10",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন একটি Vulnerability যুক্ত করেছে, যা CVE-2026-87887 হিসেবে চিহ্নিত। এটি Acronis Backup-এর একটি Incorrect Authorization Vulnerability, যা Threat Actor-দের দ্বা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-11",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "source_url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "report_url": "2026-12-04/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Cato AI Labs কর্তৃক আবিষ্কৃত 'ReLeak' নামক তিনটি Zero-Click অ্যাটাক চেইন Microsoft 365 Copilot-এর Prompt Injection সুরক্ষা ব্যবস্থাকে বাইপাস করতে সক্ষম। এই Vulnerability-এর মাধ্যমে একজন Threat Actor কোনো প্রকার ইউজার ইন্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-12",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "source_url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+    "report_url": "2026-12-04/index.html#art-12",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Phishing",
+    "summary_bn": "কর্মচারীদের ব্যক্তিগত ইমেইল থেকে করপোরেট ইনবক্সে স্বয়ংক্রিয়ভাবে ইমেইল রিডাইরেক্ট বা 're-sending' করার প্রবণতা একটি বড় ধরনের নিরাপত্তা ঝুঁকি তৈরি করছে। এই পদ্ধতিতে ইমেইলগুলো কোনো 'forwarded' লেবেল ছাড়াই সরাসরি করপোরেট নেট",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-13",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "The Good Chocolate",
+    "source_url": "https://blog.talosintelligence.com/the-good-chocolate/",
+    "report_url": "2026-12-04/index.html#art-13",
+    "source_name": "Cisco Talos",
+    "category": "Threat Actor",
+    "summary_bn": "Cisco Talos-এর গবেষকরা UAT-10147 নামক একটি Threat Actor-এর কার্যক্রম বিশ্লেষণ করে দেখেছেন যে, তারা AI-assisted টুলস এবং LLM ব্যবহার করে দ্রুত exploit scripts তৈরি করছে। এই গ্রুপটি ৬,৫০,০০০-এর বেশি internet-facing সিস্টেম",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "WordPress",
+      "Esri",
+      "CyberPanel",
+      "cPanel"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-14",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "source_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "report_url": "2026-12-04/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "ইউরোপের হসপিটালিটি সেক্টরকে লক্ষ্য করে Lunex নামক একটি নতুন Malware-as-a-Service (MaaS) প্ল্যাটফর্ম সক্রিয় হয়েছে। Threat actors এখন MSI ইনস্টলারের পরিবর্তে অত্যন্ত obfuscated JScript ফাইল ব্যবহার করছে, যা PowerShell stag",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-15",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "source_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "report_url": "2026-12-04/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "ইরান-সংশ্লিষ্ট Threat Actor গ্রুপ TGR-STA-1128 (যা Cyber Av3ngers নামেও পরিচিত) যুক্তরাষ্ট্র এবং যুক্তরাজ্যের Critical Infrastructure-এর ওপর একটি সুসংগঠিত সাইবার ক্যাম্পেইন চালাচ্ছে। এই গ্রুপটি মূলত ইন্টারনেট-এক্সপোজড In",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Unit 42",
+      "Palo Alto Networks",
+      "DomainTools"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-16",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "source_url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "report_url": "2026-12-04/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "ClickFix একটি ক্রমবর্ধমান Threat হিসেবে আবির্ভূত হয়েছে, যেখানে Threat Actor-রা ব্যবহারকারীদের প্রতারিত করে ক্ষতিকারক PowerShell কমান্ড রান করায়। এই আক্রমণের প্রাথমিক ধাপ হিসেবে Malvertising এবং compromised ওয়েবসাইট ব্যবহ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Cloudflare",
+      "RustDesk"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-17",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+    "source_url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "report_url": "2026-12-04/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "যুক্তরাষ্ট্রের NSA, CISA এবং ONCD সহ বিভিন্ন সরকারি সংস্থা এবং আটটি বড় টেক কোম্পানি বর্তমানের প্রচলিত Cryptography-এর ওপর AI-এর সম্ভাব্য ঝুঁকি মোকাবিলায় Post-Quantum Cryptography (PQC) দ্রুত গ্রহণের আহ্বান জানিয়েছে। যদিও",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Cloudflare",
+      "Google",
+      "Microsoft",
+      "OpenAI",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-18",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+    "source_url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+    "report_url": "2026-12-04/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Espionage",
+    "summary_bn": "একটি চীনা-ভাষী Threat Actor গ্রুপ, যা Bronze Sandcastle নামে পরিচিত, গত দুই বছর ধরে ২৩টি দেশে একটি ব্যাপক Espionage ক্যাম্পেইন পরিচালনা করছে। এই গ্রুপটি Microsoft SharePoint, GitHub এবং Ably ব্যবহার করে তাদের Command-and",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "GitHub",
+      "Ably"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-19",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+    "report_url": "2026-12-04/index.html#art-19",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "বিশ্বখ্যাত ইলেকট্রনিক্স নির্মাতা প্রতিষ্ঠান Foxconn সম্প্রতি একটি সাইবার আক্রমণের শিকার হয়েছে, যেখানে WhiteArmor নামক একটি Threat Actor গ্রুপ তাদের সার্ভার থেকে প্রায় 55GB সংবেদনশীল ডেটা চুরির দাবি করেছে। হ্যাকাররা এই ডে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Foxconn"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-20",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "report_url": "2026-12-04/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Apple-এর App Store-এ ১৯টি ভুয়া Meta Ads Manager অ্যাপ শনাক্ত করা হয়েছে, যা মূলত Facebook অ্যাকাউন্ট থেকে session cookies চুরি করার জন্য ডিজাইন করা হয়েছিল। এই malicious অ্যাপগুলো ব্যবহারকারীকে একটি নিয়ন্ত্রিত ব্রাউজারের ম",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Meta"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-21",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "source_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "report_url": "2026-12-04/index.html#art-21",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "GitHub-এ থাকা কিছু ক্ষতিকারক MCP server ব্যবহার করে সাইবার অপরাধীরা Claude এবং Cursor-এর মতো AI coding agent ব্যবহারকারীদের লক্ষ্যবস্তু করছে। এই Malware-টি মূলত একটি Stealer এবং Clipboard hijacker হিসেবে কাজ করে, যা ব্যব",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Anthropic",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-22",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "report_url": "2026-12-04/index.html#art-22",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "DoorDash একটি ডেটা ব্রিচ শনাক্ত করেছে যেখানে Threat Actor-রা automated AI tools ব্যবহার করে কোম্পানির সিস্টেমে অননুমোদিত প্রবেশাধিকার লাভ করেছে। এই Vulnerability-এর মাধ্যমে ব্যবহারকারীদের নাম, ইমেইল, ফোন নম্বর এবং ডেলিভা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DoorDash"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-23",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "source_url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "report_url": "2026-12-04/index.html#art-23",
+    "source_name": "BleepingComputer",
+    "category": "Phishing",
+    "summary_bn": "একটি চলমান Phishing ক্যাম্পেইনের মাধ্যমে Threat Actor-রা Microsoft Entra ID এনভায়রনমেন্টে ৪ শতাধিক rogue ডিভাইস রেজিস্টার করেছে। আক্রমণকারীরা ভিকটিমদের একটি ডিভাইস সাইন-ইন কোড ব্যবহার করতে প্ররোচিত করে, যার ফলে তারা বৈধ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-24",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "source_url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+    "report_url": "2026-12-04/index.html#art-24",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Google তাদের Android 17 QPR2 আপডেটের মাধ্যমে মোট ৮৫টি Vulnerability সমাধান করেছে, যার মধ্যে একটি Critical-severity bug এবং ৮৪টি High-severity ত্রুটি রয়েছে। এই প্যাচগুলো মূলত Elevation of Privilege, Denial-of-Service (DoS",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-25",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "report_url": "2026-12-04/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "American Bar Association (ABA) তাদের ওয়েবসাইটটি AI-powered malicious activity-এর কারণে গত ২৪ নভেম্বর থেকে অফলাইনে রেখেছে। এই সাইবার আক্রমণের ফলে তাদের অনলাইন মেম্বারশিপ রিনিউয়াল প্রক্রিয়া ব্যাহত হয়েছে এবং তারা বর্তমানে r",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "American Bar Association"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-26",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "source_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "report_url": "2026-12-04/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "PyPI রিপোজিটরিতে একটি নতুন এবং জটিল 'DevGating' নামক ক্যাম্পেইন শনাক্ত করা হয়েছে, যেখানে আক্রমণকারীরা ভিকটিমের Python environment-এর ওপর ভিত্তি করে Malware ডিক্রিপ্ট করার কৌশল ব্যবহার করছে। এই আক্রমণে আটটি ক্ষতিকারক প্যা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Python Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-27",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "report_url": "2026-12-04/index.html#art-27",
+    "source_name": "Microsoft Security Blog",
+    "category": "Malware",
+    "summary_bn": "Microsoft Security গবেষকরা একটি নতুন Threat Actor ক্যাম্পেইন শনাক্ত করেছেন, যেখানে Linux সিস্টেমগুলোকে লক্ষ্য করে AI-assisted ফ্রেমওয়ার্ক ব্যবহার করা হচ্ছে। এই আক্রমণে একটি Python-based RAT এবং একটি native backdoor ব্যবহ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "SoftwareOK"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-28",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "source_url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "report_url": "2026-12-04/index.html#art-28",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "যুক্তরাজ্য সরকার Ransomware আক্রমণের ঝুঁকি মোকাবিলায় একটি নতুন আইন প্রণয়ন করতে যাচ্ছে, যার আওতায় পাবলিক সেক্টর এবং ক্রিটিক্যাল ন্যাশনাল ইনফ্রাস্ট্রাকচার প্রদানকারীদের জন্য Ransomware মুক্তিপণ প্রদান নিষিদ্ধ করা হয়েছে। এই",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-04_art-29",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "source_url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "report_url": "2026-12-04/index.html#art-29",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Vulnerability ম্যানেজমেন্টের ক্ষেত্রে Patching-এর দীর্ঘ বিলম্ব এবং এর ফলে সৃষ্ট ঝুঁকির ওপর আলোকপাত করে। Verizon এবং Google-এর তথ্য অনুযায়ী, Threat Actor-রা বর্তমানে Vulnerability Exploitation-কে আক্রমণের প্রধ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Verizon",
+      "Google",
+      "Anthropic",
+      "EdgeScan",
+      "Bain"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-30",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "source_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "report_url": "2026-12-04/index.html#art-30",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "NSA এবং অন্যান্য মার্কিন সরকারি সংস্থাগুলো Frontier AI মডেলের সাম্প্রতিক অগ্রগতির প্রেক্ষিতে দ্রুত Post-Quantum Cryptography-তে স্থানান্তরের জন্য জরুরি নির্দেশনা জারি করেছে। AI মডেলগুলো এমন কিছু গাণিতিক সমস্যার সমাধান কর",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Cloudflare",
+      "Google",
+      "Microsoft",
+      "OpenAI",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-31",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "source_url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "report_url": "2026-12-04/index.html#art-31",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধে MFA বা Multi-Factor Authentication-এর দুর্বলতাগুলো নিয়ে আলোচনা করা হয়েছে, যেখানে Threat Actor-রা AI ব্যবহার করে Phishing এবং Social Engineering আক্রমণের মাধ্যমে Account Takeover করছে। বিশেষ করে MFA Downgrade আ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Okta"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-32",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+    "source_url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+    "report_url": "2026-12-04/index.html#art-32",
+    "source_name": "Cisco Talos",
+    "category": "Threat Actor",
+    "summary_bn": "Cisco Talos সম্প্রতি UAT-10147 নামক একটি Threat Actor-এর উন্মুক্ত সার্ভার থেকে ৬,৩৬০টি ফাইল বিশ্লেষণ করেছে। এই Threat Actor মূলত AI-assisted টুল ব্যবহার করে বিশ্বব্যাপী ৬,৫০,০০০-এর বেশি internet-facing সিস্টেমের ওপর reco",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cisco",
+      "Esri",
+      "WordPress"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-33",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "source_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "report_url": "2026-12-04/index.html#art-33",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "Perplexity সম্প্রতি একটি স্বয়ংক্রিয় AI-চালিত Threat Actor-এর আক্রমণের শিকার হয়েছে, যেখানে একটি LLM-driven agent ক্লাউড এবং AI-সার্ভিস ক্রেডেনশিয়াল চুরির চেষ্টা করেছে। আক্রমণকারী SSRF, API probing, এবং privilege escalatio",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Perplexity",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-34",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+    "source_url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+    "report_url": "2026-12-04/index.html#art-34",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "Accenture একটি সাইবার নিরাপত্তা ঘটনার তদন্ত করছে, যেখানে INC Ransomware গ্রুপ তাদের সার্ভার থেকে ৩৫ জিবি ডেটা চুরির দাবি করেছে। Accenture জানিয়েছে যে, এই ঘটনাটি শুধুমাত্র একটি নির্দিষ্ট ক্লায়েন্টের সার্ভিস ডেলিভারি এনভা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Accenture"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-35",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "report_url": "2026-12-04/index.html#art-35",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Port of Rotterdam Authority সম্প্রতি একটি সাইবার অ্যাটাকের শিকার হয়েছে, যার ফলে তাদের কর্মীদের ব্যক্তিগত তথ্য যেমন নাম, জব টাইটেল, বিজনেস ফোন নম্বর এবং ইমেইল অ্যাড্রেস ফাঁস হয়েছে। কর্তৃপক্ষ জানিয়েছে যে, এই Data Breach-এর",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Port of Rotterdam Authority"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-36",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+    "report_url": "2026-12-04/index.html#art-36",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft নিশ্চিত করেছে যে অক্টোবর ২০২৬-এর পরবর্তী Windows আপডেটগুলো কিছু সিস্টেমে বুট ইস্যু তৈরি করছে। মূলত পুরনো PxHlpa64.sys ড্রাইভারের সাথে Virtualization-based security (VBS) ফিচারটি সক্রিয় থাকলে এই সমস্যা দেখা দিচ্",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Adobe",
+      "Roxio",
+      "Corel",
+      "Sonic"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-37",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "report_url": "2026-12-04/index.html#art-37",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর নভেম্বর ২০২৬ সিকিউরিটি আপডেট (KB5132061 এবং KB5132043) ইনস্টল করার পর Windows 11 24H2 ব্যবহারকারীরা Autodesk Desktop Connector-এ ক্লাউড সিঙ্ক সংক্রান্ত সমস্যার সম্মুখীন হচ্ছেন। এই ত্রুটির ফলে ক্লাউড থেকে ডাউ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Autodesk"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-38",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "What's new in Microsoft Security: December 2026 | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "report_url": "2026-12-04/index.html#art-38",
+    "source_name": "Microsoft Security Blog",
+    "category": "Advisory",
+    "summary_bn": "Microsoft-কে Gartner Magic Quadrant for Integrated Security Operations Center Systems-এ একজন Leader হিসেবে স্বীকৃতি দেওয়া হয়েছে। এই স্বীকৃতি Microsoft-এর Security প্ল্যাটফর্ম এবং SOC সক্ষমতার ক্ষেত্রে তাদের উদ্ভাবনী অবস্",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-39",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+    "source_url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+    "report_url": "2026-12-04/index.html#art-39",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Airbus-এর CSO Pascal Andrei-এর দৃষ্টিভঙ্গি তুলে ধরেছে, যেখানে তিনি সাইবার এবং ফিজিক্যাল সিকিউরিটির সমন্বিত রূপ নিয়ে আলোচনা করেছেন। তিনি ব্যাখ্যা করেছেন যে কীভাবে আধুনিক এভিয়েশন শিল্পে কানেক্টিভিটি বৃদ্ধির ফলে",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Airbus"
+    ]
+  },
+  {
+    "id": "2026-12-04_art-40",
+    "date": "2026-12-04",
+    "date_pretty": "4 Dec 2026",
+    "title": "Aikido Security's Valuation Climbs to $4B With $370M Funding Round",
+    "source_url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+    "report_url": "2026-12-04/index.html#art-40",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "বেলজিয়াম-ভিত্তিক Cybersecurity কোম্পানি Aikido Security তাদের Series C ফান্ডিং রাউন্ডে $৩৭০ মিলিয়ন সংগ্রহ করেছে, যার ফলে কোম্পানিটির বর্তমান Valuation $৪ বিলিয়ন ডলারে পৌঁছেছে। Aikido-এর প্ল্যাটফর্মটি AI agents ব্যবহার",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Aikido Security"
+    ]
+  },
+  {
     "id": "2026-12-03_art-1",
     "date": "2026-12-03",
     "date_pretty": "3 Dec 2026",
