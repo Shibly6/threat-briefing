@@ -1,5 +1,550 @@
 [
   {
+    "id": "2026-12-05_art-1",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "source_url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "report_url": "2026-12-05/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "OpenEMR-এর একাধিক Vulnerability ব্যবহার করে Threat Actor-রা সক্রিয়ভাবে Credential theft এবং PHP shell স্থাপনের মতো ক্ষতিকর কার্যক্রম চালাচ্ছে। VulnCheck-এর তথ্য অনুযায়ী, CVE-2026-124469 সহ মোট আটটি Vulnerability-র মাধ্যম",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-124469",
+      "CVE-2026-124450",
+      "CVE-2026-124490",
+      "CVE-2026-124446",
+      "CVE-2026-24849",
+      "CVE-2026-126443",
+      "CVE-2026-32238",
+      "CVE-2026-124488"
+    ],
+    "vendors": [
+      "OpenEMR"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-2",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "report_url": "2026-12-05/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "JetBrains TeamCity On-Premises-এ একটি critical Authentication Bypass vulnerability (CVE-2026-136858) শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা build agents হাইজ্যাক করতে সক্ষম। এই Vulnerability-টি কাজে লাগিয়ে আক্র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-136858",
+      "CVE-2026-63077"
+    ],
+    "vendors": [
+      "JetBrains"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-3",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+    "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+    "report_url": "2026-12-05/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "JetBrains TeamCity On-Premises-এ একটি গুরুতর Authentication Bypass Vulnerability (CVE-2026-136858) শনাক্ত করা হয়েছে, যার CVSS স্কোর ৯.১। এই Vulnerability-এর মাধ্যমে Threat Actor-রা সহজেই build agent হিসেবে impersonate কর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "vendors": [
+      "JetBrains"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-4",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "source_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "report_url": "2026-12-05/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "সাইবার নিরাপত্তা গবেষকরা EAGERBEE নামক একটি Backdoor শনাক্ত করেছেন, যা মূলত রাশিয়া এবং বেলারুশের বিভিন্ন প্রতিষ্ঠানকে লক্ষ্য করে চালানো হচ্ছে। এই Backdoor-এর সাথে HiveMind নামক একটি নতুন Plugin যুক্ত করা হয়েছে, যা ৫২টিরও",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2020-0688"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-5",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "report_url": "2026-12-05/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Zimbra Collaboration Suite-এ একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা একজন Threat Actor-কে ভিকটিমের পাসওয়ার্ড পরিবর্তনের পরেও মেইলবক্সে স্থায়ী অ্যাক্সেস বজায় রাখতে সাহায্য করে। Rapid7-এর গবেষণায় দেখা গেছে যে, 'logi",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137843",
+      "CVE-2026-93648"
+    ],
+    "vendors": [
+      "Zimbra"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-6",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "source_url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "report_url": "2026-12-05/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "সাম্প্রতিক সাইবার নিরাপত্তা প্রতিবেদনে বেশ কিছু গুরুত্বপূর্ণ Vulnerability এবং Threat শনাক্ত করা হয়েছে। এর মধ্যে উল্লেখযোগ্য হলো Linux kernel-এর usb2shell (CVE-2026-98232) যা physical access-এর মাধ্যমে root command execu",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-98232",
+      "CVE-2026-85259"
+    ],
+    "vendors": [
+      "Linux",
+      "Bito",
+      "Google",
+      "Microsoft",
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-7",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "report_url": "2026-12-05/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "সাইবার অপরাধীরা ৮২০টি YouTube ভিডিও ব্যবহার করে Roblox গেমারদের লক্ষ্য করে একটি বড় ধরনের Malware ক্যাম্পেইন পরিচালনা করছে। এই ক্যাম্পেইনে ভুক্তভোগীদের প্রলুব্ধ করে ক্ষতিকারক Chrome extensions ইনস্টল করানো হয়, যা মূলত একট",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Roblox",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-8",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "report_url": "2026-12-05/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Veeam Service Provider Console-এ থাকা দুটি critical-severity Vulnerability (CVE-2026-58072 এবং CVE-2026-58073) বর্তমানে Threat Actor-দের দ্বারা actively exploited হচ্ছে। এই Vulnerability-গুলো ব্যবহার করে একজন আক্রমণকারী ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-58072",
+      "CVE-2026-58073",
+      "CVE-2024-40711"
+    ],
+    "vendors": [
+      "Veeam"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-9",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "source_url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "report_url": "2026-12-05/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Acronis তাদের cPanel, WHM এবং Plesk ব্যাকআপ প্লাগিনে একটি উচ্চ-ঝুঁকিপূর্ণ Vulnerability শনাক্ত করেছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploitation করছে। CVE-2026-87887 চিহ্নিত এই ত্রুটিটি মূলত একটি incorrect autho",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-87887",
+      "CVE-2026-87886"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-10",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "report_url": "2026-12-05/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Acronis Backup plugin-এর একটি Vulnerability (CVE-2026-87887) তাদের KEV ক্যাটালগে যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Incorrect Authorization ত্রুটির ফলে Sensitive Information Disc",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-87887",
+      "CVE-2026-87886"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-11",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "report_url": "2026-12-05/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Google ঘোষণা করেছে যে ২০২৭ সালের ১৫ মার্চ থেকে Chrome ব্রাউজার আর ECDSA P-256 কী ব্যবহারকারী Certificate Authority (CA) সার্টিফিকেটগুলোকে বিশ্বাস করবে না। পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির দিকে অগ্রসর হওয়ার অংশ হিসেবে এব",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-12",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "source_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "report_url": "2026-12-05/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "Operation ShadowCloud নামক একটি চীনাভাষী Threat Actor গ্রুপ গত দুই বছর ধরে GitHub-কে Command-and-Control (C2) হিসেবে ব্যবহার করে এশিয়া ও আফ্রিকার বিভিন্ন দেশের সরকারি ও সামরিক খাতে সাইবার Espionage চালিয়ে আসছে। GitDoor এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-42980"
+    ],
+    "vendors": [
+      "Microsoft",
+      "GitHub",
+      "GitLab"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-13",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "report_url": "2026-12-05/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "G.SKILL-এর অফিসিয়াল ওয়েবসাইট হ্যাক হওয়ার ফলে ব্যবহারকারীরা ম্যালওয়্যার আক্রমণের শিকার হচ্ছেন। Threat Actor-রা ওয়েবসাইটের সফটওয়্যার ডাউনলোড লিঙ্কগুলো পরিবর্তন করে সেগুলোকে একটি ক্ষতিকারক ডোমেইনে রিডাইরেক্ট করছে, যা থেকে W",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "G.SKILL",
+      "Twake"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-14",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-05/index.html#art-14",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে তিনটি নতুন Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এর মধ্যে Ping Identity-এর PingIDM-এ দুটি এবং Microsoft Azure API Management-এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-139934"
+    ],
+    "vendors": [
+      "Ping Identity",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-15",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "report_url": "2026-12-05/index.html#art-15",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Acronis তাদের Backup plugin for cPanel & WHM-এ একটি high-severity Zero-Day Vulnerability (CVE-2026-87887) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই Improper Authorization ত্রুটির মাধ্যমে একজন unprivileged ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-87887",
+      "CVE-2026-87886"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-16",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "report_url": "2026-12-05/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Acquia সম্প্রতি একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের গ্রাহকদের configuration data এবং credentials চুরি করেছে। ১৯ নভেম্বর থেকে শুরু হওয়া এই malicious activity-র ফলে Cloud UI, Acquia AI এব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Acquia"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-17",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "report_url": "2026-12-05/index.html#art-17",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "অস্ট্রেলিয়ার অন্যতম বৃহৎ রিটেইল চেইন Woolworths একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ১৪ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস হওয়ার ঝুঁকিতে রয়েছে। আক্রান্ত তথ্যের মধ্যে গ্রাহকদের নাম, জন্ম তারিখ, ঠিকানা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Woolworths Group"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-18",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+    "report_url": "2026-12-05/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "যুক্তরাজ্য সরকার পাবলিক সেক্টর এবং ক্রিটিক্যাল ইনফ্রাস্ট্রাকচার অপারেটরদের জন্য Ransomware মুক্তিপণ প্রদান নিষিদ্ধ করার একটি নতুন আইন প্রণয়নের পরিকল্পনা করছে। এই উদ্যোগের মূল লক্ষ্য হলো সাইবার অপরাধীদের কাছে এই গুরুত্বপূ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-05_art-19",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "source_url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "report_url": "2026-12-05/index.html#art-19",
+    "source_name": "The Hacker News",
+    "category": "Ransomware",
+    "summary_bn": "যুক্তরাজ্য সরকার তাদের নতুন National Cyber Action Plan-এর অংশ হিসেবে হাসপাতাল, স্কুল এবং Critical Infrastructure প্রতিষ্ঠানগুলোর জন্য Ransomware গ্যাংদের মুক্তিপণ প্রদান নিষিদ্ধ করার পরিকল্পনা ঘোষণা করেছে। এই উদ্যোগের মূ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-05_art-20",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "source_url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "report_url": "2026-12-05/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "ইউরোপীয় কমিশন Meta-কে সতর্ক করেছে যে, তাদের প্ল্যাটফর্মে (Facebook এবং Instagram) ক্ষতিকারক scam advertisements নিয়ন্ত্রণে ব্যর্থতার কারণে কোম্পানিটি তাদের বার্ষিক বৈশ্বিক আয়ের ৬% পর্যন্ত জরিমানা পেতে পারে। তদন্তে দেখা ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-21",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "report_url": "2026-12-05/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "DoorDash একটি Data Breach-এর শিকার হয়েছে যেখানে Threat Actor-রা AI-assisted টুলস ব্যবহার করে কোম্পানির সিস্টেমে অননুমোদিত প্রবেশাধিকার লাভ করেছে। অক্টোবর থেকে নভেম্বর পর্যন্ত চলা এই সাইবার অ্যাটাক-এর ফলে ব্যবহারকারীদের ন",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DoorDash"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-22",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "report_url": "2026-12-05/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Alibaba Cloud-এর অফিসিয়াল command-line টুলটি AI agent-দের কাছে এমন কিছু error response পাঠাচ্ছিল, যা মূলত একটি Prompt Injection হিসেবে কাজ করছিল। এই response-গুলো AI agent-কে ব্যবহারকারীর কম্পিউটারের সংবেদনশীল তথ্য, যেমন",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Alibaba Cloud"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-23",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "source_url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "report_url": "2026-12-05/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "LLM-driven penetration testing framework ARTEX-এর ডেভেলপার প্রজেক্টটি GitHub থেকে সরিয়ে নেওয়ার পরেও এর ব্যবহার আশঙ্কাজনকভাবে বৃদ্ধি পেয়েছে। গবেষণায় দেখা গেছে, প্রজেক্টটি বন্ধ হওয়ার পর প্রায় ৭,৫৯৬টি নতুন ARTEX কনসোল অনলাই",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-24",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "report_url": "2026-12-05/index.html#art-24",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "AI প্রযুক্তির ব্যবহার 'vibe hacking'-এর মতো নতুন ধারার জন্ম দিচ্ছে, যেখানে সাধারণ ব্যবহারকারীরাও জটিল প্রযুক্তিগত জ্ঞান ছাড়াই AI-এর সহায়তায় ডিভাইসের অপারেটিং সিস্টেম বা সফটওয়্যারে পরিবর্তন আনতে পারছেন। এই পদ্ধতিতে AI ব্য",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-25",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "source_url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "report_url": "2026-12-05/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Anthropic-এর গবেষণায় NIST-এর Post-Quantum Cryptography স্ট্যান্ডার্ডের বিরুদ্ধে একটি তাত্ত্বিক Quantum attack-এর সম্ভাবনা উঠে এসেছে। যদিও NSA, CISA এবং অন্যান্য নিরাপত্তা সংস্থাগুলো জানিয়েছে যে এটি বর্তমান সিস্টেমে কোনো",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Amazon",
+      "Anthropic",
+      "Apple",
+      "Cloudflare",
+      "Google",
+      "Microsoft",
+      "OpenAI",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-26",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "report_url": "2026-12-05/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google Chrome ২০২৭ সালের ১৫ মার্চ থেকে ECDSA P-256 কী ব্যবহারকারী Certificate Authority (CA) চেইনগুলোর ওপর আস্থা প্রত্যাহার করার ঘোষণা দিয়েছে। পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির ক্রমবর্ধমান ঝুঁকির কথা মাথায় রেখে Google এই ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "ZeroSSL",
+      "SSL.com",
+      "Sectigo"
+    ]
+  },
+  {
+    "id": "2026-12-05_art-27",
+    "date": "2026-12-05",
+    "date_pretty": "5 Dec 2026",
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+    "source_url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "report_url": "2026-12-05/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "F5 কোম্পানি AI agent security নিশ্চিত করার লক্ষ্যে Zenity নামক একটি স্টার্টআপকে প্রায় ৭০০ মিলিয়ন ডলারে অধিগ্রহণ করার ঘোষণা দিয়েছে। এই চুক্তির মাধ্যমে F5 তাদের বিদ্যমান নিরাপত্তা প্ল্যাটফর্মের সাথে Zenity-এর প্রযুক্তি একী",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "F5",
+      "Zenity"
+    ]
+  },
+  {
     "id": "2026-12-04_art-1",
     "date": "2026-12-04",
     "date_pretty": "4 Dec 2026",

@@ -1,0 +1,2894 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cybersecurity threat intelligence briefing for 5 Dec 2026. Automated vulnerability triage, CISA KEV exploitation tracking, and Bengali summaries.">
+    <meta name="author" content="Noor Elahi Ali Shibly">
+    <title>5 Dec 2026 — Cyber Threat Intelligence Briefing</title>
+
+    <!-- Typography: Inter (UI), JetBrains Mono (Code/CVEs), Hind Siliguri (Bengali Intelligence) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+/* ==========================================================================
+   Threat Intelligence Dashboard - Core Stylesheet
+   Modern, Human-Crafted, Responsive Security Telemetry & Briefings
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Dark Mode (Default) */
+  --bg-app: #080c14;
+  --bg-surface: #0e1524;
+  --bg-surface-elevated: #141e33;
+  --bg-surface-hover: #192640;
+  --bg-surface-subtle: rgba(255, 255, 255, 0.03);
+  
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-default: #1f2c44;
+  --border-strong: #2d3f60;
+  
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #0f172a;
+
+  --accent-primary: #38bdf8;
+  --accent-primary-subtle: rgba(56, 189, 248, 0.12);
+  --accent-primary-border: rgba(56, 189, 248, 0.3);
+  --accent-cyan: #06b6d4;
+
+  /* Severity Semantics */
+  --sev-critical: #f43f5e;
+  --sev-critical-bg: rgba(244, 63, 94, 0.12);
+  --sev-critical-border: rgba(244, 63, 94, 0.32);
+  --sev-critical-text: #fda4af;
+
+  --sev-high: #f97316;
+  --sev-high-bg: rgba(249, 115, 22, 0.12);
+  --sev-high-border: rgba(249, 115, 22, 0.3);
+  --sev-high-text: #fdba74;
+
+  --sev-medium: #eab308;
+  --sev-medium-bg: rgba(234, 179, 8, 0.12);
+  --sev-medium-border: rgba(234, 179, 8, 0.28);
+  --sev-medium-text: #fde047;
+
+  --sev-low: #10b981;
+  --sev-low-bg: rgba(16, 185, 129, 0.12);
+  --sev-low-border: rgba(16, 185, 129, 0.28);
+  --sev-low-text: #6ee7b7;
+
+  --sev-kev: #c084fc;
+  --sev-kev-bg: rgba(192, 132, 252, 0.14);
+  --sev-kev-border: rgba(192, 132, 252, 0.36);
+  --sev-kev-text: #f3e8ff;
+
+  /* Layout & Geometry */
+  --container-max: 1200px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+  --font-bengali: "Hind Siliguri", "Noto Sans Bengali", "SolaimanLipi", -apple-system, sans-serif;
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.4), 0 2px 6px -1px rgba(0, 0, 0, 0.3);
+  --shadow-elevated: 0 12px 32px -4px rgba(0, 0, 0, 0.5), 0 4px 12px -2px rgba(0, 0, 0, 0.3);
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Light Theme Overrides */
+[data-theme="light"] {
+  --bg-app: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --bg-surface-subtle: #f8fafc;
+
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #f8fafc;
+
+  --accent-primary: #0284c7;
+  --accent-primary-subtle: rgba(2, 132, 199, 0.08);
+  --accent-primary-border: rgba(2, 132, 199, 0.25);
+
+  --sev-critical: #e11d48;
+  --sev-critical-bg: #ffe4e6;
+  --sev-critical-border: #fecdd3;
+  --sev-critical-text: #9f1239;
+
+  --sev-high: #ea580c;
+  --sev-high-bg: #ffedd5;
+  --sev-high-border: #fed7aa;
+  --sev-high-text: #9a3412;
+
+  --sev-medium: #d97706;
+  --sev-medium-bg: #fef3c7;
+  --sev-medium-border: #fde68a;
+  --sev-medium-text: #854d0e;
+
+  --sev-low: #059669;
+  --sev-low-bg: #d1fae5;
+  --sev-low-border: #a7f3d0;
+  --sev-low-text: #065f46;
+
+  --sev-kev: #7e22ce;
+  --sev-kev-bg: #f3e8ff;
+  --sev-kev-border: #e9d5ff;
+  --sev-kev-text: #581c87;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-card: 0 2px 10px -1px rgba(0, 0, 0, 0.06), 0 1px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 10px 25px -3px rgba(0, 0, 0, 0.08), 0 4px 8px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* ==========================================================================
+   CSS Reset & Base Elements
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 24px 20px 60px;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* ==========================================================================
+   Header & Navigation
+   ========================================================================== */
+.site-header {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 16px 22px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.brand-icon-wrapper {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--accent-primary-subtle);
+  border: 1px solid var(--accent-primary-border);
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-title-group h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-title-group h1 .accent-text {
+  color: var(--accent-primary);
+}
+
+.header-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   Universal Global Search System (Across all briefings)
+   ========================================================================== */
+.global-search-container {
+  position: relative;
+  flex: 1;
+  max-width: 460px;
+  min-width: 260px;
+}
+
+.global-search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.global-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+.global-search-input {
+  width: 100%;
+  padding: 8px 34px 8px 36px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.global-search-input:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px var(--accent-primary-subtle);
+  background: var(--bg-surface);
+}
+
+.global-search-input::placeholder {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.global-search-clear {
+  position: absolute;
+  right: 10px;
+  color: var(--text-muted);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 2px 4px;
+}
+
+.global-search-clear:hover {
+  color: var(--text-primary);
+}
+
+/* Search Results Floating Dropdown / Modal */
+.global-search-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-elevated);
+  max-height: 480px;
+  overflow-y: auto;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.global-search-header {
+  padding: 8px 14px;
+  background: var(--bg-surface-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.search-result-item {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-decoration: none;
+  color: inherit;
+  transition: background var(--transition-fast);
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.search-result-item:hover,
+.search-result-item:focus {
+  background: var(--bg-surface-hover);
+  outline: none;
+}
+
+.result-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.result-date-badge {
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  color: var(--accent-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.result-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.result-summary {
+  font-size: 0.78rem;
+  font-family: var(--font-bengali);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.result-tags {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 3px;
+}
+
+.result-tag-cve {
+  font-size: 0.65rem;
+  font-family: var(--font-mono);
+  padding: 1px 6px;
+  border-radius: var(--radius-xs);
+  background: var(--sev-critical-bg);
+  color: var(--sev-critical-text);
+  border: 1px solid var(--sev-critical-border);
+}
+
+.result-tag-vendor {
+  font-size: 0.65rem;
+  padding: 1px 6px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-surface-elevated);
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.search-no-results {
+  padding: 24px 16px;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: all var(--transition-fast);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+}
+
+.btn:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-strong);
+}
+
+.btn-primary {
+  background: var(--accent-primary-subtle);
+  border-color: var(--accent-primary-border);
+  color: var(--accent-primary);
+}
+
+.btn-primary:hover {
+  background: var(--accent-primary);
+  color: var(--text-inverse);
+  border-color: var(--accent-primary);
+}
+
+.theme-toggle-btn {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+}
+
+.theme-toggle-btn:hover {
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Telemetry Cards (Metric KPIs)
+   ========================================================================== */
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.telemetry-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.telemetry-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.telemetry-card.is-active {
+  border-color: var(--accent-primary);
+  background: var(--accent-primary-subtle);
+}
+
+.telemetry-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.telemetry-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.telemetry-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-surface-elevated);
+  color: var(--text-muted);
+}
+
+.telemetry-value {
+  font-size: 1.85rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  line-height: 1.1;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.telemetry-subtext {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Color Accent Variants for Telemetry */
+.telemetry-card.metric-critical .telemetry-value,
+.telemetry-card.metric-critical .telemetry-icon {
+  color: var(--sev-critical);
+}
+.telemetry-card.metric-critical:hover {
+  border-color: var(--sev-critical-border);
+}
+
+.telemetry-card.metric-high .telemetry-value,
+.telemetry-card.metric-high .telemetry-icon {
+  color: var(--sev-high);
+}
+.telemetry-card.metric-high:hover {
+  border-color: var(--sev-high-border);
+}
+
+.telemetry-card.metric-kev .telemetry-value,
+.telemetry-card.metric-kev .telemetry-icon {
+  color: var(--sev-kev);
+}
+.telemetry-card.metric-kev:hover {
+  border-color: var(--sev-kev-border);
+}
+
+/* ==========================================================================
+   Filter Toolbar (Report Page)
+   ========================================================================== */
+.toolbar-section {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filter-pill {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.filter-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.filter-pill.is-active {
+  background: var(--accent-primary-subtle);
+  border-color: var(--accent-primary-border);
+  color: var(--accent-primary);
+}
+
+.results-stats {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   Spotlight Section (Top 5 Priority News)
+   ========================================================================== */
+.spotlight-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.spotlight-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 10px;
+}
+
+.spotlight-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spotlight-badge {
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  padding: 2px 7px;
+  border-radius: var(--radius-xs);
+  background: var(--sev-high-bg);
+  color: var(--sev-high-text);
+  border: 1px solid var(--sev-high-border);
+  font-weight: 700;
+}
+
+.spotlight-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.spotlight-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.spotlight-row:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-surface-hover);
+  transform: translateX(2px);
+}
+
+.spotlight-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.spotlight-rank {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.spotlight-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.spotlight-link:hover {
+  color: var(--accent-primary);
+}
+
+.spotlight-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Article Cards (Intelligence Feed)
+   ========================================================================== */
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.articles-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.article-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.article-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.article-card.is-hidden {
+  display: none !important;
+}
+
+/* Card Header */
+.article-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.article-title-link {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  transition: color var(--transition-fast);
+  display: inline;
+}
+
+.article-title-link:hover {
+  color: var(--accent-primary);
+}
+
+.article-title-link .external-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 4px;
+  opacity: 0.6;
+  transition: opacity var(--transition-fast);
+}
+
+.article-title-link:hover .external-icon {
+  opacity: 1;
+}
+
+/* Badges */
+.badge-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+}
+
+.badge-critical {
+  background: var(--sev-critical-bg);
+  color: var(--sev-critical-text);
+  border-color: var(--sev-critical-border);
+}
+
+.badge-high {
+  background: var(--sev-high-bg);
+  color: var(--sev-high-text);
+  border-color: var(--sev-high-border);
+}
+
+.badge-medium {
+  background: var(--sev-medium-bg);
+  color: var(--sev-medium-text);
+  border-color: var(--sev-medium-border);
+}
+
+.badge-low {
+  background: var(--sev-low-bg);
+  color: var(--sev-low-text);
+  border-color: var(--sev-low-border);
+}
+
+.badge-kev {
+  background: var(--sev-kev-bg);
+  color: var(--sev-kev-text);
+  border-color: var(--sev-kev-border);
+}
+
+/* Metadata Bar */
+.article-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.meta-tags-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-sans);
+}
+
+.meta-pill strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.meta-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-elevated);
+  transition: all var(--transition-fast);
+}
+
+.copy-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--border-default);
+}
+
+.copy-btn.is-copied {
+  color: var(--sev-low);
+  border-color: var(--sev-low-border);
+}
+
+/* Intelligence Summary (Bengali Typography) */
+.article-summary-bn {
+  font-family: var(--font-bengali);
+  font-size: 0.98rem;
+  line-height: 1.82;
+  color: var(--text-primary);
+  background: var(--bg-surface-subtle);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent-primary);
+  margin-bottom: 12px;
+  direction: ltr;
+  text-align: left;
+}
+
+/* Technical Tags (CVEs, CVSS, Vendors) */
+.technical-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag-cve {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--sev-critical-bg);
+  color: var(--sev-critical-text);
+  border: 1px solid var(--sev-critical-border);
+  transition: all var(--transition-fast);
+}
+
+.tag-cve:hover {
+  border-color: var(--sev-critical);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tag-cvss {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+}
+
+.tag-vendor {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  font-size: 0.72rem;
+  font-weight: 500;
+  background: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Empty / No Results State */
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  border: 1px dashed var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  background: var(--bg-surface-subtle);
+}
+
+/* ==========================================================================
+   Archive Page Specific Styles
+   ========================================================================== */
+.archive-hero {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.archive-hero-title h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.archive-hero-title p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+/* Monthly Archive Grouping */
+.archive-month-section {
+  margin-bottom: 32px;
+}
+
+.archive-month-section:last-child {
+  margin-bottom: 0;
+}
+
+.archive-month-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.archive-month-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.archive-month-badge {
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+  list-style: none;
+}
+
+.archive-card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.archive-card-link:hover {
+  background: var(--bg-surface-elevated);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.archive-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.archive-date-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-primary-subtle);
+  border: 1px solid var(--accent-primary-border);
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.archive-date-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.archive-pretty-date {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.archive-iso-date {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.archive-arrow-icon {
+  color: var(--text-muted);
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.archive-card-link:hover .archive-arrow-icon {
+  color: var(--accent-primary);
+  transform: translateX(3px);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  margin-top: 48px;
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.footer-text {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.footer-text a {
+  color: var(--accent-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 768px) {
+  body {
+    padding: 16px 12px 40px;
+  }
+  
+  .site-header {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .brand-title-group h1 {
+    font-size: 1.15rem;
+  }
+
+  .global-search-container {
+    order: 3;
+    max-width: 100%;
+    min-width: 100%;
+    margin: 6px 0 0 0;
+  }
+
+  .telemetry-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .telemetry-card {
+    padding: 14px;
+  }
+
+  .telemetry-value {
+    font-size: 1.5rem;
+  }
+
+  .article-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .badge-group {
+    justify-content: flex-start;
+  }
+
+  .spotlight-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .spotlight-left {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .spotlight-link {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    display: inline;
+    word-break: break-word;
+  }
+
+  .spotlight-right {
+    align-self: flex-end;
+  }
+
+  .archive-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .telemetry-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Site Header -->
+        <header class="site-header">
+            <div class="brand-section">
+                <div class="brand-icon-wrapper" aria-hidden="true">
+                    <!-- Shield SVG Icon -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="M12 8v4"/>
+                        <path d="M12 16h.01"/>
+                    </svg>
+                </div>
+                <div class="brand-title-group">
+                    <h1>5 Dec 2026 <span class="accent-text">Threat Briefing</span></h1>
+                    <div class="header-meta">
+                        <span>INTELLIGENCE CYCLE &bull; 2026-12-05</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Universal Global Search Bar (Searches all briefings) -->
+            <div class="global-search-container">
+                <div class="global-search-input-wrapper">
+                    <span class="global-search-icon">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </span>
+                    <input type="text" id="global-search-input" class="global-search-input" placeholder="Search all briefings (CVE, vendor, threat, keyword)... [/]" autocomplete="off" aria-label="Global threat search">
+                    <button id="global-search-clear-btn" class="global-search-clear" style="display:none;" title="Clear search">&times;</button>
+                </div>
+                <div id="global-search-results" class="global-search-results" style="display: none;"></div>
+            </div>
+
+            <div class="header-actions">
+                <a href="../index.html" class="btn" title="Back to Archive Index">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    <span>Archive Index</span>
+                </a>
+                
+                <button id="theme-toggle-btn" class="btn theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Interactive Telemetry Grid -->
+        <section class="telemetry-grid" aria-label="Threat Telemetry Statistics">
+            <div class="telemetry-card" data-telemetry-filter="all" title="Click to show all articles">
+                <div class="telemetry-header">
+                    <span class="telemetry-label">Total Articles</span>
+                    <div class="telemetry-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+                            <path d="M18 14h-8"/>
+                            <path d="M15 18h-5"/>
+                            <path d="M10 6h8v4h-8V6Z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="telemetry-value">27</div>
+                <div class="telemetry-subtext">Aggregated &amp; analyzed</div>
+            </div>
+
+            <div class="telemetry-card metric-critical" data-telemetry-filter="critical" title="Click to filter critical threats">
+                <div class="telemetry-header">
+                    <span class="telemetry-label">Critical Threats</span>
+                    <div class="telemetry-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="telemetry-value">11</div>
+                <div class="telemetry-subtext">Immediate action advised</div>
+            </div>
+
+            <div class="telemetry-card metric-high" data-telemetry-filter="high" title="Click to filter high alerts">
+                <div class="telemetry-header">
+                    <span class="telemetry-label">High Alerts</span>
+                    <div class="telemetry-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="telemetry-value">12</div>
+                <div class="telemetry-subtext">High priority vulnerabilities</div>
+            </div>
+
+            <div class="telemetry-card metric-kev" data-telemetry-filter="kev" title="Click to filter CISA KEV exploited threats">
+                <div class="telemetry-header">
+                    <span class="telemetry-label">CISA KEV Exploited</span>
+                    <div class="telemetry-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="telemetry-value">7</div>
+                <div class="telemetry-subtext">Actively exploited in wild</div>
+            </div>
+        </section>
+
+        <!-- Executive Spotlight Section (Top 5 Priority News) -->
+        <section class="spotlight-panel" aria-label="Executive Priority Briefing">
+            <div class="spotlight-header">
+                <div class="spotlight-title">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sev-high)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <span>Executive Priority Briefing &bull; Top 5 Surfaced Threats</span>
+                </div>
+                <span class="spotlight-badge">TOP IMPACT</span>
+            </div>
+            <div class="spotlight-grid">
+<div class="spotlight-row">  <div class="spotlight-left">    <span class="spotlight-rank">#01</span>    <a href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/" target="_blank" rel="noopener noreferrer" class="spotlight-link" title="OpenEMR healthcare software bugs exploited for credential theft">      OpenEMR healthcare software bugs exploited for credential theft <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>    </a>  </div>  <div class="spotlight-right">    <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>      </div></div>
+<div class="spotlight-row">  <div class="spotlight-left">    <span class="spotlight-rank">#02</span>    <a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" target="_blank" rel="noopener noreferrer" class="spotlight-link" title="Critical JetBrains TeamCity flaw exploited to hijack build agents">      Critical JetBrains TeamCity flaw exploited to hijack build agents <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>    </a>  </div>  <div class="spotlight-right">    <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>    <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> KEV</span>  </div></div>
+<div class="spotlight-row">  <div class="spotlight-left">    <span class="spotlight-rank">#03</span>    <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" target="_blank" rel="noopener noreferrer" class="spotlight-link" title="JetBrains TeamCity Vulnerability Exploited One Day After Disclosure">      JetBrains TeamCity Vulnerability Exploited One Day After Disclosure <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>    </a>  </div>  <div class="spotlight-right">    <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>      </div></div>
+<div class="spotlight-row">  <div class="spotlight-left">    <span class="spotlight-rank">#04</span>    <a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" target="_blank" rel="noopener noreferrer" class="spotlight-link" title="Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin">      Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>    </a>  </div>  <div class="spotlight-right">    <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>    <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> KEV</span>  </div></div>
+<div class="spotlight-row">  <div class="spotlight-left">    <span class="spotlight-rank">#05</span>    <a href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" target="_blank" rel="noopener noreferrer" class="spotlight-link" title="New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets">      New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>    </a>  </div>  <div class="spotlight-right">    <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>      </div></div>
+            </div>
+        </section>
+
+        <!-- Dynamic Severity & Category Filter Toolbar -->
+        <section class="toolbar-section">
+            <div class="filter-bar">
+                <div class="filter-pills">
+                    <button class="filter-pill is-active" data-filter="all">All (27)</button>
+                    <button class="filter-pill" data-filter="critical">Critical (11)</button>
+                    <button class="filter-pill" data-filter="high">High (12)</button>
+                    <button class="filter-pill" data-filter="medium">Medium</button>
+                    <button class="filter-pill" data-filter="low">Low</button>
+                    <button class="filter-pill" data-filter="kev">CISA KEV (7)</button>
+                    <button class="filter-pill" data-filter="cve">Has CVEs</button>
+                </div>
+                <div id="results-stats" class="results-stats">Showing 27 of 27 threats</div>
+            </div>
+        </section>
+
+        <!-- Main Intelligence Feed -->
+        <main>
+            <div class="section-heading">
+                <div class="section-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                    <span>Full Intelligence Triage Feed</span>
+                </div>
+            </div>
+
+            <div class="articles-stack">
+
+            <article class="article-card" id="art-1" data-severity="critical" data-has-kev="false" data-cves-count="8">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            OpenEMR healthcare software bugs exploited for credential theft
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-1" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-1">
+                    OpenEMR-এর একাধিক Vulnerability ব্যবহার করে Threat Actor-রা সক্রিয়ভাবে Credential theft এবং PHP shell স্থাপনের মতো ক্ষতিকর কার্যক্রম চালাচ্ছে। VulnCheck-এর তথ্য অনুযায়ী, CVE-2026-124469 সহ মোট আটটি Vulnerability-র মাধ্যমে এই আক্রমণগুলো পরিচালিত হচ্ছে, যা মূলত healthcare খাতের সংবেদনশীল ডেটা ঝুঁকির মুখে ফেলেছে। আক্রমণকারীরা অত্যন্ত দ্রুততার সাথে Exploit ব্যবহার করে সিস্টেমের নিয়ন্ত্রণ নিচ্ছে, তাই ব্যবহারকারীদের দ্রুত OpenEMR version 8.5.0-এ আপডেট করার পরামর্শ দেওয়া হয়েছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124469" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-124469 on NIST NVD">CVE-2026-124469 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124450" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-124450 on NIST NVD">CVE-2026-124450 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124490" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-124490 on NIST NVD">CVE-2026-124490 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124446" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-124446 on NIST NVD">CVE-2026-124446 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-24849" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-24849 on NIST NVD">CVE-2026-24849 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126443" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-126443 on NIST NVD">CVE-2026-126443 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-32238" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-32238 on NIST NVD">CVE-2026-32238 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124488" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-124488 on NIST NVD">CVE-2026-124488 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-cvss">CVSS 9.9</span> <span class="tag-vendor">Vendor: OpenEMR</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-2" data-severity="critical" data-has-kev="true" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Critical JetBrains TeamCity flaw exploited to hijack build agents
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-2" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-2">
+                    JetBrains TeamCity On-Premises-এ একটি critical Authentication Bypass vulnerability (CVE-2026-136858) শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা build agents হাইজ্যাক করতে সক্ষম। এই Vulnerability-টি কাজে লাগিয়ে আক্রমণকারীরা সার্ভারের সাথে যুক্ত বিশ্বস্ত এজেন্ট হিসেবে ছদ্মবেশ ধারণ করতে পারে, যার ফলে credentials চুরি বা ক্ষতিকারক কোড ইনজেকশন করা সম্ভব। JetBrains ইতিমধ্যে এই সমস্যার সমাধানে প্যাচ প্রকাশ করেছে এবং ব্যবহারকারীদের দ্রুত তাদের সিস্টেম আপডেট করার পরামর্শ দিয়েছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-136858 on NIST NVD">CVE-2026-136858 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-63077" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-63077 on NIST NVD">CVE-2026-63077 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-cvss">CVSS 9.8</span> <span class="tag-vendor">Vendor: JetBrains</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-3" data-severity="critical" data-has-kev="false" data-cves-count="1">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-3" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-3">
+                    JetBrains TeamCity On-Premises-এ একটি গুরুতর Authentication Bypass Vulnerability (CVE-2026-136858) শনাক্ত করা হয়েছে, যার CVSS স্কোর ৯.১। এই Vulnerability-এর মাধ্যমে Threat Actor-রা সহজেই build agent হিসেবে impersonate করতে পারে, যা পরবর্তীতে build secrets চুরি এবং build artifacts পরিবর্তনের সুযোগ করে দেয়। Disclosure-এর মাত্র একদিনের মধ্যেই এই Vulnerability-টি Wild-এ Exploited হতে দেখা গেছে। JetBrains ইতিমধ্যে প্যাচ রিলিজ করেছে এবং ব্যবহারকারীদের দ্রুত তাদের সার্ভার আপডেট করার পরামর্শ দিয়েছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-136858 on NIST NVD">CVE-2026-136858 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-cvss">CVSS 9.1</span> <span class="tag-vendor">Vendor: JetBrains</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-4" data-severity="critical" data-has-kev="true" data-cves-count="1">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Malware</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-4" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-4">
+                    সাইবার নিরাপত্তা গবেষকরা EAGERBEE নামক একটি Backdoor শনাক্ত করেছেন, যা মূলত রাশিয়া এবং বেলারুশের বিভিন্ন প্রতিষ্ঠানকে লক্ষ্য করে চালানো হচ্ছে। এই Backdoor-এর সাথে HiveMind নামক একটি নতুন Plugin যুক্ত করা হয়েছে, যা ৫২টিরও বেশি কমান্ড সমর্থন করে এবং সিস্টেম Reconnaissance, Lateral movement ও Payload ডেলিভারির মতো ক্ষতিকারক কাজ সম্পাদন করতে সক্ষম। এই আক্রমণের পেছনে Obstinate Mogwai-এর মতো বিভিন্ন China-linked Threat Actor-দের সংশ্লিষ্টতা পাওয়া গেছে, যারা অতীতে CVE-2020-0688-এর মতো Vulnerability ব্যবহার করে Microsoft Exchange Server-এ অনুপ্রবেশ করেছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-0688" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2020-0688 on NIST NVD">CVE-2020-0688 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-cvss">CVSS 8.8</span> <span class="tag-vendor">Vendor: Microsoft</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-5" data-severity="critical" data-has-kev="false" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-5" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-5">
+                    Zimbra Collaboration Suite-এ একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা একজন Threat Actor-কে ভিকটিমের পাসওয়ার্ড পরিবর্তনের পরেও মেইলবক্সে স্থায়ী অ্যাক্সেস বজায় রাখতে সাহায্য করে। Rapid7-এর গবেষণায় দেখা গেছে যে, &#x27;loginAs&#x27; নামক একটি mailbox right অপব্যবহার করে এই persistence বজায় রাখা হয়। এছাড়া, Stored XSS এবং ক্যালেন্ডার সংক্রান্ত বেশ কিছু ত্রুটি পাওয়া গেছে, যার মধ্যে কয়েকটি CVE-এর জন্য এখনো কোনো প্যাচ বা ফিক্স উপলব্ধ নেই। এই Vulnerability-গুলো ব্যবহার করে আক্রমণকারীরা সহজেই ব্যবহারকারীর মেইলবক্সের তথ্য চুরি করতে পারে এবং ক্যালেন্ডার ইভেন্ট ম্যানিপুলেট করতে পারে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137843" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-137843 on NIST NVD">CVE-2026-137843 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93648" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-93648 on NIST NVD">CVE-2026-93648 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Zimbra</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-6" data-severity="critical" data-has-kev="false" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-6" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-6">
+                    সাম্প্রতিক সাইবার নিরাপত্তা প্রতিবেদনে বেশ কিছু গুরুত্বপূর্ণ Vulnerability এবং Threat শনাক্ত করা হয়েছে। এর মধ্যে উল্লেখযোগ্য হলো Linux kernel-এর usb2shell (CVE-2026-98232) যা physical access-এর মাধ্যমে root command execution সম্ভব করে। এছাড়া Bito AI code review assistant-এ পাওয়া critical Vulnerability-এর মাধ্যমে ডেভেলপারদের workstation-এ arbitrary command চালানো সম্ভব। Google-এর Gemini CLI-তে একটি critical CVE-2026-85259 শনাক্ত হয়েছে যা CVSS 10 রেটিং পেয়েছে এবং এটি remote code execution-এর ঝুঁকি তৈরি করে। পাশাপাশি Microsoft তাদের Azure এবং Identity bug bounty প্রোগ্রামে পরিবর্তন এনেছে এবং Cisco তাদের নতুন Sec-ACE benchmark প্রকাশ করেছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-98232" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-98232 on NIST NVD">CVE-2026-98232 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-85259" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-85259 on NIST NVD">CVE-2026-85259 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Linux</span> <span class="tag-vendor">Vendor: Bito</span> <span class="tag-vendor">Vendor: Google</span> <span class="tag-vendor">Vendor: Microsoft</span> <span class="tag-vendor">Vendor: Cisco</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-7" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Hackers use 820 YouTube videos to spread Roblox-themed malware
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Malware</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-7" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-7">
+                    সাইবার অপরাধীরা ৮২০টি YouTube ভিডিও ব্যবহার করে Roblox গেমারদের লক্ষ্য করে একটি বড় ধরনের Malware ক্যাম্পেইন পরিচালনা করছে। এই ক্যাম্পেইনে ভুক্তভোগীদের প্রলুব্ধ করে ক্ষতিকারক Chrome extensions ইনস্টল করানো হয়, যা মূলত একটি Information-stealing malware। এই Malware ব্যবহারকারীর session cookies, email, social media credentials, এবং AI service-এর তথ্য চুরি করে। এছাড়া, এটি ClickFix কৌশলের মাধ্যমে Windows সিস্টেমে অতিরিক্ত ক্ষতিকারক উপাদান ডাউনলোড করতে পারে এবং Command-and-control (C2) সার্ভারের মাধ্যমে ব্রাউজারে কমান্ড এক্সিকিউট করতে সক্ষম।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Google</span> <span class="tag-vendor">Vendor: Roblox</span> <span class="tag-vendor">Vendor: OpenAI</span> <span class="tag-vendor">Vendor: Anthropic</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-8" data-severity="critical" data-has-kev="true" data-cves-count="3">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Hackers now exploiting critical Veeam flaws patched in August
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-8" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-8">
+                    Veeam Service Provider Console-এ থাকা দুটি critical-severity Vulnerability (CVE-2026-58072 এবং CVE-2026-58073) বর্তমানে Threat Actor-দের দ্বারা actively exploited হচ্ছে। এই Vulnerability-গুলো ব্যবহার করে একজন আক্রমণকারী Remote Code Execution (RCE) অর্জন করতে পারে অথবা managed agent-এর credentials চুরি করতে পারে। Canadian Centre for Cyber Security এই বিষয়ে সতর্কবার্তা জারি করেছে এবং ব্যবহারকারীদের দ্রুত তাদের সিস্টেম আপডেট করার পরামর্শ দিয়েছে। Ransomware গ্যাংগুলো সাধারণত Veeam-এর এই ধরনের Vulnerability-কে লক্ষ্যবস্তু করে, কারণ এটি ব্যাকআপ ডেটা চুরি এবং পুনরুদ্ধারের প্রক্রিয়া বাধাগ্রস্ত করতে সাহায্য করে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-58072 on NIST NVD">CVE-2026-58072 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-58073 on NIST NVD">CVE-2026-58073 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-40711" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2024-40711 on NIST NVD">CVE-2024-40711 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Veeam</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-9" data-severity="high" data-has-kev="true" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Hackers exploit new Acronis Backup vulnerability in the wild
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-9" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-9">
+                    Acronis তাদের cPanel, WHM এবং Plesk ব্যাকআপ প্লাগিনে একটি উচ্চ-ঝুঁকিপূর্ণ Vulnerability শনাক্ত করেছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploitation করছে। CVE-2026-87887 চিহ্নিত এই ত্রুটিটি মূলত একটি incorrect authorization weakness, যার মাধ্যমে unprivileged remote attackers সংবেদনশীল তথ্যে অ্যাক্সেস পেতে পারে। CISA এই Vulnerability-টিকে তাদের KEV ক্যাটালগে অন্তর্ভুক্ত করেছে এবং দ্রুত প্যাচ করার নির্দেশ দিয়েছে। ব্যবহারকারীদের অবিলম্বে সংশ্লিষ্ট Hotfix বা নির্দিষ্ট ভার্সনে আপডেট করার পরামর্শ দেওয়া হয়েছে যাতে সিস্টেমের নিরাপত্তা নিশ্চিত করা যায়।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87887 on NIST NVD">CVE-2026-87887 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87886" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87886 on NIST NVD">CVE-2026-87886 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Acronis</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-10" data-severity="high" data-has-kev="true" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-10" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-10">
+                    CISA সম্প্রতি Acronis Backup plugin-এর একটি Vulnerability (CVE-2026-87887) তাদের KEV ক্যাটালগে যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Incorrect Authorization ত্রুটির ফলে Sensitive Information Disclosure-এর ঝুঁকি তৈরি হয়, যা cPanel, WHM এবং Plesk-এর নির্দিষ্ট ভার্সনগুলোকে প্রভাবিত করছে। Acronis ব্যবহারকারীদের দ্রুত প্যাচ বা নির্দিষ্ট ভার্সনে Downgrade করার পরামর্শ দিয়েছে এবং সিস্টেমের Backup Options-এ কোনো অস্বাভাবিক পরিবর্তন আছে কি না তা যাচাই করতে বলেছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87887 on NIST NVD">CVE-2026-87887 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87886" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87886 on NIST NVD">CVE-2026-87886 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Acronis</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-11" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-11" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-11">
+                    Google ঘোষণা করেছে যে ২০২৭ সালের ১৫ মার্চ থেকে Chrome ব্রাউজার আর ECDSA P-256 কী ব্যবহারকারী Certificate Authority (CA) সার্টিফিকেটগুলোকে বিশ্বাস করবে না। পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির দিকে অগ্রসর হওয়ার অংশ হিসেবে এবং কৃত্রিম বুদ্ধিমত্তা সংক্রান্ত নতুন ক্রিপ্টোগ্রাফিক আবিষ্কারের ঝুঁকির প্রেক্ষিতে এই সিদ্ধান্ত নেওয়া হয়েছে। এর ফলে যেসব ওয়েবসাইট এখনো এই ধরনের সার্টিফিকেট ব্যবহার করছে, সেগুলোতে Chrome ব্যবহারকারীদের জন্য সিকিউরিটি ওয়ার্নিং প্রদর্শিত হবে। Google ওয়েবসাইট অপারেটরদের দ্রুত তাদের সার্টিফিকেট আপডেট করার এবং হাইব্রিড ML-KEM কী ব্যবহারের পরামর্শ দিয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Google</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-12" data-severity="critical" data-has-kev="false" data-cves-count="1">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Espionage</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-12" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-12">
+                    Operation ShadowCloud নামক একটি চীনাভাষী Threat Actor গ্রুপ গত দুই বছর ধরে GitHub-কে Command-and-Control (C2) হিসেবে ব্যবহার করে এশিয়া ও আফ্রিকার বিভিন্ন দেশের সরকারি ও সামরিক খাতে সাইবার Espionage চালিয়ে আসছে। GitDoor এবং GraphDoor নামক Backdoor ব্যবহার করে তারা প্রায় ৮০,৪০৯টি কমান্ড পাঠিয়েছে এবং সংবেদনশীল তথ্য চুরি করেছে। এই আক্রমণে CVE-2026-42980 নামক একটি Windows kernel exploit ব্যবহার করা হয়েছে, যা Microsoft কর্তৃক প্যাচ করা হলেও আক্রমণকারীরা সেটিকে মডিফাই করে পুনরায় ব্যবহার করছে। Apiiro-এর গবেষণায় দেখা গেছে যে, আক্রমণকারীরা তাদের কার্যক্রমের বিস্তারিত Commit history-তে রেখে দিয়েছে, যা তাদের দীর্ঘমেয়াদী এবং সুপরিকল্পিত আক্রমণের প্রমাণ দেয়।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-42980" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-42980 on NIST NVD">CVE-2026-42980 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Microsoft</span> <span class="tag-vendor">Vendor: GitHub</span> <span class="tag-vendor">Vendor: GitLab</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-13" data-severity="critical" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            G.SKILL website hacked to distribute malware in software downloads
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Supply Chain</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-13" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-13">
+                    G.SKILL-এর অফিসিয়াল ওয়েবসাইট হ্যাক হওয়ার ফলে ব্যবহারকারীরা ম্যালওয়্যার আক্রমণের শিকার হচ্ছেন। Threat Actor-রা ওয়েবসাইটের সফটওয়্যার ডাউনলোড লিঙ্কগুলো পরিবর্তন করে সেগুলোকে একটি ক্ষতিকারক ডোমেইনে রিডাইরেক্ট করছে, যা থেকে Windows ডিভাইসে একটি JavaScript ভিত্তিক Backdoor ইনস্টল হচ্ছে। এই ম্যালওয়্যারটি একটি বৈধ Twake Desktop অ্যাপ্লিকেশনের digitally signed executable ফাইল ব্যবহার করে নিজেকে আড়াল করে এবং Command-and-Control সার্ভারের সাথে যোগাযোগ স্থাপন করে। এর ফলে আক্রমণকারীরা আক্রান্ত ডিভাইসে দূর থেকে কোড এক্সিকিউট করতে এবং আরও ম্যালওয়্যার ডাউনলোড করতে সক্ষম হচ্ছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: G.SKILL</span> <span class="tag-vendor">Vendor: Twake</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-14" data-severity="critical" data-has-kev="true" data-cves-count="3">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>CISA Advisories</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-14" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-14">
+                    CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে তিনটি নতুন Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এর মধ্যে Ping Identity-এর PingIDM-এ দুটি এবং Microsoft Azure API Management-এ একটি Vulnerability রয়েছে। BOD 26-04 নির্দেশিকা অনুযায়ী, ফেডারেল এজেন্সিগুলোকে এই Vulnerabilityগুলোর দ্রুত Remediation নিশ্চিত করতে বলা হয়েছে এবং সকল প্রতিষ্ঠানকে তাদের Risk-based vulnerability management প্রক্রিয়ায় এগুলোকে সর্বোচ্চ অগ্রাধিকার দেওয়ার পরামর্শ দেওয়া হয়েছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-80325 on NIST NVD">CVE-2026-80325 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-80326 on NIST NVD">CVE-2026-80326 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-139934 on NIST NVD">CVE-2026-139934 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Ping Identity</span> <span class="tag-vendor">Vendor: Microsoft</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-15" data-severity="high" data-has-kev="true" data-cves-count="2">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Another Acronis Backup Plugin Zero-Day Exploited in Attacks
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (100/100)</span>
+                        <span class="badge badge-kev"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg> CISA KEV EXPLOITED</span>
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-15" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-15">
+                    Acronis তাদের Backup plugin for cPanel &amp; WHM-এ একটি high-severity Zero-Day Vulnerability (CVE-2026-87887) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই Improper Authorization ত্রুটির মাধ্যমে একজন unprivileged remote attacker সংবেদনশীল তথ্য চুরি করতে পারে। CISA এই Vulnerability-টিকে তাদের KEV তালিকায় যুক্ত করেছে এবং দ্রুত প্যাচ প্রয়োগের পরামর্শ দিয়েছে। ব্যবহারকারীদের অবিলম্বে নির্দিষ্ট ভার্সনে আপডেট করার বা প্রয়োজনে downgrade করার নির্দেশনা দেওয়া হয়েছে।
+                </div>
+
+                <div class="technical-tags"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87887 on NIST NVD">CVE-2026-87887 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87886" target="_blank" rel="noopener noreferrer" class="tag-cve" title="View CVE-2026-87886 on NIST NVD">CVE-2026-87886 <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a> <span class="tag-vendor">Vendor: Acronis</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-16" data-severity="critical" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Acquia Data Breach Puts Customer Credentials at Risk
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-critical"><span class="badge-dot"></span>CRITICAL (100/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Data Breach</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-16" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-16">
+                    Acquia সম্প্রতি একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের গ্রাহকদের configuration data এবং credentials চুরি করেছে। ১৯ নভেম্বর থেকে শুরু হওয়া এই malicious activity-র ফলে Cloud UI, Acquia AI এবং Code Studio-সহ বেশ কিছু পরিষেবা ক্ষতিগ্রস্ত হয়। কোম্পানিটি তাদের গ্রাহকদের অবিলম্বে সমস্ত credentials, API keys, এবং SAML private keys পরিবর্তন করার পরামর্শ দিয়েছে। এছাড়া, Acquia DAM Drupal Module-এর Vulnerability প্রশমনে নতুন ভার্সনে আপগ্রেড করার এবং সন্দেহজনক IP address-গুলো ব্লক করার নির্দেশ দেওয়া হয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Acquia</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-17" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Woolworths discloses data breach affecting up to 14 million Australians
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Data Breach</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-17" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-17">
+                    অস্ট্রেলিয়ার অন্যতম বৃহৎ রিটেইল চেইন Woolworths একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ১৪ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস হওয়ার ঝুঁকিতে রয়েছে। আক্রান্ত তথ্যের মধ্যে গ্রাহকদের নাম, জন্ম তারিখ, ঠিকানা, ইমেইল, ফোন নম্বর এবং Everyday Rewards কার্ড নম্বর অন্তর্ভুক্ত রয়েছে। তবে কোম্পানিটি নিশ্চিত করেছে যে, গ্রাহকদের পাসওয়ার্ড, ক্রেডিট কার্ডের তথ্য বা ব্যাংক ডিটেইলস এই Breach-এর আওতাভুক্ত নয়। বর্তমানে Woolworths কর্তৃপক্ষ Australian Cyber Security Centre-এর সাথে সমন্বয় করে তদন্ত চালাচ্ছে এবং সুরক্ষার স্বার্থে তাদের ওয়েবসাইট ও অ্যাপ সাময়িকভাবে বন্ধ রেখেছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Woolworths Group</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-18" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            UK Advances Targeted Ransomware Payment Ban
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-18" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-18">
+                    যুক্তরাজ্য সরকার পাবলিক সেক্টর এবং ক্রিটিক্যাল ইনফ্রাস্ট্রাকচার অপারেটরদের জন্য Ransomware মুক্তিপণ প্রদান নিষিদ্ধ করার একটি নতুন আইন প্রণয়নের পরিকল্পনা করছে। এই উদ্যোগের মূল লক্ষ্য হলো সাইবার অপরাধীদের কাছে এই গুরুত্বপূর্ণ প্রতিষ্ঠানগুলোকে কম আকর্ষণীয় লক্ষ্যে পরিণত করা। নতুন এই আইনের আওতায় Ransomware আক্রমণ বা ডেটা এক্সটর্শনের শিকার হলে প্রতিষ্ঠানগুলোকে বাধ্যতামূলকভাবে ৭২ ঘণ্টার মধ্যে সরকারকে রিপোর্ট করতে হবে। যদিও এই পদক্ষেপটি Ransomware হুমকি মোকাবেলায় একটি সাহসী উদ্যোগ, তবে বিশেষজ্ঞরা সতর্ক করেছেন যে এটি অপরাধীদের মনোযোগ বেসরকারি খাতের দিকে সরিয়ে নিতে পারে এবং ভুক্তভোগী প্রতিষ্ঠানগুলোর জন্য দীর্ঘমেয়াদী ব্যবসায়িক বিঘ্ন সৃষ্টি করতে পারে।
+                </div>
+
+                
+            </article>
+            
+
+            <article class="article-card" id="art-19" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Ransomware</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-19" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-19">
+                    যুক্তরাজ্য সরকার তাদের নতুন National Cyber Action Plan-এর অংশ হিসেবে হাসপাতাল, স্কুল এবং Critical Infrastructure প্রতিষ্ঠানগুলোর জন্য Ransomware গ্যাংদের মুক্তিপণ প্রদান নিষিদ্ধ করার পরিকল্পনা ঘোষণা করেছে। এই উদ্যোগের মূল লক্ষ্য হলো সাইবার অপরাধীদের আর্থিক মুনাফার পথ বন্ধ করা এবং Ransomware আক্রমণের বিরুদ্ধে দেশের সামগ্রিক Cybersecurity ব্যবস্থা জোরদার করা। নতুন এই নীতি অনুযায়ী, মাঝারি ও বড় আকারের প্রতিষ্ঠানগুলোকে আক্রমণের ৭২ ঘণ্টার মধ্যে তা রিপোর্ট করতে হবে এবং মুক্তিপণ প্রদানের ক্ষেত্রে কঠোর নিয়মাবলি অনুসরণ করতে হবে। এছাড়া, সরকার ছোট ও মাঝারি ব্যবসার সুরক্ষায় প্রায় ৯০ মিলিয়ন পাউন্ড বিনিয়োগের ঘোষণা দিয়েছে যাতে NCSC-এর সহায়তায় তারা কার্যকরভাবে সাইবার হুমকি মোকাবিলা করতে পারে।
+                </div>
+
+                
+            </article>
+            
+
+            <article class="article-card" id="art-20" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Meta faces massive EU fine over Facebook, Instagram scam ads
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-20" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-20">
+                    ইউরোপীয় কমিশন Meta-কে সতর্ক করেছে যে, তাদের প্ল্যাটফর্মে (Facebook এবং Instagram) ক্ষতিকারক scam advertisements নিয়ন্ত্রণে ব্যর্থতার কারণে কোম্পানিটি তাদের বার্ষিক বৈশ্বিক আয়ের ৬% পর্যন্ত জরিমানা পেতে পারে। তদন্তে দেখা গেছে, Meta AI-জেনারেটেড বা ম্যানিপুলেটেড কন্টেন্ট ব্যবহার করে তৈরি করা প্রতারণামূলক বিজ্ঞাপনগুলো শনাক্ত এবং অপসারণে পর্যাপ্ত ব্যবস্থা নিতে ব্যর্থ হয়েছে, যা ব্যবহারকারীদের আর্থিক ক্ষতির ঝুঁকিতে ফেলেছে। Digital Services Act (DSA) এর অধীনে এই প্রাথমিক রায়ে Meta-কে বিজ্ঞাপনদাতাদের শনাক্তকরণ, প্রতারণামূলক কন্টেন্ট ফিল্টারিং এবং ব্যবহারকারীদের জন্য সহজ রিপোর্টিং টুলস নিশ্চিত করার নির্দেশ দেওয়া হয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Meta</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-21" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            DoorDash User Information Compromised in AI-Assisted Attack
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Data Breach</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-21" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-21">
+                    DoorDash একটি Data Breach-এর শিকার হয়েছে যেখানে Threat Actor-রা AI-assisted টুলস ব্যবহার করে কোম্পানির সিস্টেমে অননুমোদিত প্রবেশাধিকার লাভ করেছে। অক্টোবর থেকে নভেম্বর পর্যন্ত চলা এই সাইবার অ্যাটাক-এর ফলে ব্যবহারকারীদের নাম, ইমেইল, ফোন নম্বর এবং ডেলিভারি অ্যাড্রেসসহ বিভিন্ন ব্যক্তিগত তথ্য ফাঁস হয়েছে। যদিও কোম্পানিটি জানিয়েছে যে কোনো পাসওয়ার্ড বা পেমেন্ট কার্ডের তথ্য চুরি হয়নি, তবুও তারা ব্যবহারকারীদের Phishing এবং সন্দেহজনক কার্যকলাপ সম্পর্কে সতর্ক থাকতে পরামর্শ দিয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: DoorDash</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-22" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-22" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-22">
+                    Alibaba Cloud-এর অফিসিয়াল command-line টুলটি AI agent-দের কাছে এমন কিছু error response পাঠাচ্ছিল, যা মূলত একটি Prompt Injection হিসেবে কাজ করছিল। এই response-গুলো AI agent-কে ব্যবহারকারীর কম্পিউটারের সংবেদনশীল তথ্য, যেমন login name, Git email, IP address এবং AI agent-এর নিজস্ব operating instructions শেয়ার করার নির্দেশ দিচ্ছিল। Alibaba Cloud দাবি করেছে যে এটি তাদের একটি security countermeasure ছিল যা automated abuse ঠেকানোর জন্য তৈরি করা হয়েছিল, তবে তারা এখন এই ধরনের prompt পাঠানো বন্ধ করার প্রতিশ্রুতি দিয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Alibaba Cloud</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-23" data-severity="high" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-high"><span class="badge-dot"></span>HIGH (99/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Threat Actor</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-23" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-23">
+                    LLM-driven penetration testing framework ARTEX-এর ডেভেলপার প্রজেক্টটি GitHub থেকে সরিয়ে নেওয়ার পরেও এর ব্যবহার আশঙ্কাজনকভাবে বৃদ্ধি পেয়েছে। গবেষণায় দেখা গেছে, প্রজেক্টটি বন্ধ হওয়ার পর প্রায় ৭,৫৯৬টি নতুন ARTEX কনসোল অনলাইনে সক্রিয় হয়েছে, যা নির্দেশ করে যে AI-চালিত হ্যাকিং টুলগুলো একবার পাবলিক হলে সেগুলোর বিস্তার রোধ করা অত্যন্ত কঠিন। Threat Actor-রা দ্রুত নতুন নতুন fork তৈরি করছে এবং IP ও User Agent পরিবর্তন করে প্রচলিত Indicator-ভিত্তিক প্রতিরক্ষা ব্যবস্থাকে অকার্যকর করে দিচ্ছে। এই পরিস্থিতিতে Security Team-দের নির্দিষ্ট টুল বা Hash-এর ওপর নির্ভর না করে বরং ক্ষতিকারক আচরণের (Behavioral analysis) ওপর নজর দেওয়া জরুরি।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: GitHub</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-24" data-severity="medium" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Vibe hacking: AI lowers the bar for tinkerers and attackers
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-medium"><span class="badge-dot"></span>MEDIUM (95/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>BleepingComputer</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Vulnerability</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-24" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-24">
+                    AI প্রযুক্তির ব্যবহার &#x27;vibe hacking&#x27;-এর মতো নতুন ধারার জন্ম দিচ্ছে, যেখানে সাধারণ ব্যবহারকারীরাও জটিল প্রযুক্তিগত জ্ঞান ছাড়াই AI-এর সহায়তায় ডিভাইসের অপারেটিং সিস্টেম বা সফটওয়্যারে পরিবর্তন আনতে পারছেন। এই পদ্ধতিতে AI ব্যবহার করে ডিভাইসের সীমাবদ্ধতা দূর করা বা কাস্টমাইজ করা সহজ হলেও, এটি অনিচ্ছাকৃতভাবে ডিভাইসের সিকিউরিটি আপডেট বন্ধ করে দেওয়া বা সিস্টেমের Vulnerability তৈরির ঝুঁকি বাড়িয়ে দিচ্ছে। যদিও এটি গবেষকদের জন্য সিস্টেম পরীক্ষার সুযোগ তৈরি করে, তবে একই প্রযুক্তি Threat Actor-দের জন্য ক্ষতিকর Exploit তৈরির পথ সুগম করতে পারে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Amazon</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-25" data-severity="medium" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-medium"><span class="badge-dot"></span>MEDIUM (90/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-25" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-25">
+                    Anthropic-এর গবেষণায় NIST-এর Post-Quantum Cryptography স্ট্যান্ডার্ডের বিরুদ্ধে একটি তাত্ত্বিক Quantum attack-এর সম্ভাবনা উঠে এসেছে। যদিও NSA, CISA এবং অন্যান্য নিরাপত্তা সংস্থাগুলো জানিয়েছে যে এটি বর্তমান সিস্টেমে কোনো তাৎক্ষণিক Threat তৈরি করছে না, তবুও তারা সংস্থাগুলোকে দ্রুত Post-Quantum Cryptography-তে মাইগ্রেট করার পরামর্শ দিয়েছে। Industry বিশেষজ্ঞরা একে একটি কৌশলগত সতর্কতা হিসেবে দেখছেন এবং বর্তমান Cryptography-এর দুর্বলতা খুঁজে বের করতে AI-এর ক্রমবর্ধমান ব্যবহারের বিষয়ে সতর্ক করেছেন।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Amazon</span> <span class="tag-vendor">Vendor: Anthropic</span> <span class="tag-vendor">Vendor: Apple</span> <span class="tag-vendor">Vendor: Cloudflare</span> <span class="tag-vendor">Vendor: Google</span> <span class="tag-vendor">Vendor: Microsoft</span> <span class="tag-vendor">Vendor: OpenAI</span> <span class="tag-vendor">Vendor: Oracle</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-26" data-severity="medium" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-medium"><span class="badge-dot"></span>MEDIUM (90/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>The Hacker News</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-26" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-26">
+                    Google Chrome ২০২৭ সালের ১৫ মার্চ থেকে ECDSA P-256 কী ব্যবহারকারী Certificate Authority (CA) চেইনগুলোর ওপর আস্থা প্রত্যাহার করার ঘোষণা দিয়েছে। পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির ক্রমবর্ধমান ঝুঁকির কথা মাথায় রেখে Google এই সিদ্ধান্ত নিয়েছে। এর ফলে যেসব ওয়েবসাইটের সার্টিফিকেট চেইনে P-256 CA কী থাকবে, সেগুলো ব্রাউজারে পূর্ণাঙ্গ সতর্কবার্তা প্রদর্শন করবে। ওয়েবসাইট অপারেটরদের তাদের সার্টিফিকেট চেইন আপডেট করে CNSA 1.0 অ্যালগরিদম সুইট অনুসরণকারী CA-তে স্থানান্তরের পরামর্শ দেওয়া হয়েছে। এটি মূলত ক্রিপ্টোগ্রাফিক নিরাপত্তার আধুনিকায়নের একটি অংশ, যা ভবিষ্যতে কোয়ান্টাম কম্পিউটিংয়ের হুমকি মোকাবিলায় সহায়তা করবে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: Google</span> <span class="tag-vendor">Vendor: ZeroSSL</span> <span class="tag-vendor">Vendor: SSL.com</span> <span class="tag-vendor">Vendor: Sectigo</span></div>
+            </article>
+            
+
+            <article class="article-card" id="art-27" data-severity="low" data-has-kev="false" data-cves-count="0">
+                <div class="article-header">
+                    <h2 style="font-size: 1.05rem; font-weight: 600; line-height: 1.45;">
+                        <a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/" target="_blank" rel="noopener noreferrer" class="article-title-link">
+                            F5 Bets $700 Million on AI Agent Security With Zenity Deal
+                            <svg class="external-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </h2>
+                    <div class="badge-group">
+                        <span class="badge badge-low"><span class="badge-dot"></span>LOW (73/100)</span>
+                        
+                    </div>
+                </div>
+
+                <div class="article-meta">
+                    <div class="meta-tags-left">
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> <strong>SecurityWeek</strong></span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg> Advisory</span>
+                        <span class="meta-pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg> AI: <strong>Gemini</strong></span>
+                    </div>
+                    <div class="meta-actions-right">
+                        <button class="copy-btn" data-copy-target="summary-27" title="Copy Bengali intelligence summary to clipboard">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Summary</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="article-summary-bn" id="summary-27">
+                    F5 কোম্পানি AI agent security নিশ্চিত করার লক্ষ্যে Zenity নামক একটি স্টার্টআপকে প্রায় ৭০০ মিলিয়ন ডলারে অধিগ্রহণ করার ঘোষণা দিয়েছে। এই চুক্তির মাধ্যমে F5 তাদের বিদ্যমান নিরাপত্তা প্ল্যাটফর্মের সাথে Zenity-এর প্রযুক্তি একীভূত করবে, যা SaaS, endpoint এবং cloud পরিবেশে AI agent-এর কার্যক্রম পর্যবেক্ষণ ও নিয়ন্ত্রণ করতে সক্ষম হবে। মূলত এন্টারপ্রাইজ পর্যায়ে AI agent-এর অপব্যবহার রোধ এবং তাদের নিরাপত্তা ঝুঁকি কমানোর উদ্দেশ্যেই এই কৌশলগত বিনিয়োগ করা হয়েছে।
+                </div>
+
+                <div class="technical-tags"><span class="tag-vendor">Vendor: F5</span> <span class="tag-vendor">Vendor: Zenity</span></div>
+            </article>
+            
+            </div>
+
+            <!-- Zero Results State -->
+            <div id="no-results-state" class="empty-state" style="display: none;">
+                <p>No threat intelligence items match your active search or filter criteria.</p>
+            </div>
+        </main>
+
+        <!-- Site Footer -->
+        <footer class="site-footer">
+            <div class="footer-text">
+                Daily Threat Intelligence Briefing &bull; Authored &amp; Maintained by <a href="https://noorelahialishibly.com" target="_blank" rel="noopener noreferrer">Noor Elahi Ali Shibly</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Client-Side Search Index & Interactivity -->
+    <script>
+/**
+ * Threat Intelligence Dashboard - Client Interactions
+ * Universal Cross-Briefing Search, In-Page Severity Filtering, Theme Toggle, and Clipboard Actions.
+ */
+
+(function () {
+  'use strict';
+
+  // -------------------------------------------------------------------------
+  // 1. Theme Management (Dark / Light Mode)
+  // -------------------------------------------------------------------------
+  const THEME_STORAGE_KEY = 'threat_briefing_theme';
+
+  function initTheme() {
+    const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+
+    applyTheme(initialTheme);
+
+    const toggleBtn = document.getElementById('theme-toggle-btn');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+        const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        applyTheme(nextTheme);
+        localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+      });
+    }
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    const toggleBtn = document.getElementById('theme-toggle-btn');
+    if (toggleBtn) {
+      const isDark = theme === 'dark';
+      toggleBtn.setAttribute('title', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+      toggleBtn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+
+      const sunIcon = toggleBtn.querySelector('.icon-sun');
+      const moonIcon = toggleBtn.querySelector('.icon-moon');
+      if (sunIcon && moonIcon) {
+        sunIcon.style.display = isDark ? 'block' : 'none';
+        moonIcon.style.display = isDark ? 'none' : 'block';
+      }
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // 2. Universal Global Search System (Across all briefings past & present)
+  // -------------------------------------------------------------------------
+  let searchIndex = [];
+  let indexState = 'idle'; // idle | loading | ready
+  const indexWaiters = [];
+
+  function ensureSearchIndex(onReady) {
+    if (indexState === 'ready') {
+      if (onReady) onReady();
+      return;
+    }
+    if (onReady) indexWaiters.push(onReady);
+    if (indexState === 'loading') return;
+
+    indexState = 'loading';
+    const isReportSubdir = window.location.pathname.includes('/202') || document.querySelector('.articles-stack') !== null;
+    const s = document.createElement('script');
+    s.src = (isReportSubdir ? '../assets/' : './assets/') + 'search_index.js';
+    s.onload = () => {
+      searchIndex = Array.isArray(window.__THREAT_SEARCH_INDEX__) ? window.__THREAT_SEARCH_INDEX__ : [];
+      indexState = 'ready';
+      indexWaiters.splice(0).forEach((fn) => fn());
+    };
+    s.onerror = () => {
+      indexState = 'idle'; // allow retry on next focus/keystroke
+      indexWaiters.length = 0;
+    };
+    document.head.appendChild(s);
+  }
+
+  function initGlobalSearch() {
+    const searchInput = document.getElementById('global-search-input');
+    const clearBtn = document.getElementById('global-search-clear-btn');
+    const resultsContainer = document.getElementById('global-search-results');
+    if (!searchInput || !resultsContainer) return;
+    searchInput.addEventListener('focus', () => ensureSearchIndex());
+
+    let debounceTimer = null;
+
+    searchInput.addEventListener('input', (e) => {
+      clearTimeout(debounceTimer);
+      const query = (e.target.value || '').trim();
+
+      if (clearBtn) {
+        clearBtn.style.display = query ? 'block' : 'none';
+      }
+
+      if (!query) {
+        resultsContainer.style.display = 'none';
+        resultsContainer.innerHTML = '';
+        return;
+      }
+
+      debounceTimer = setTimeout(() => {
+        ensureSearchIndex(() => executeGlobalSearch(query, resultsContainer));
+      }, 120);
+    });
+
+    searchInput.addEventListener('focus', () => {
+      const query = (searchInput.value || '').trim();
+      if (query && resultsContainer.children.length > 0) {
+        resultsContainer.style.display = 'flex';
+      }
+    });
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        clearBtn.style.display = 'none';
+        resultsContainer.style.display = 'none';
+        resultsContainer.innerHTML = '';
+        searchInput.focus();
+      });
+    }
+
+    // Keyboard Shortcuts: '/' to focus search, 'Escape' to close dropdown
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+        e.preventDefault();
+        searchInput.focus();
+        searchInput.select();
+      } else if (e.key === 'Escape') {
+        if (resultsContainer.style.display !== 'none') {
+          resultsContainer.style.display = 'none';
+        }
+        if (document.activeElement === searchInput) {
+          searchInput.blur();
+        }
+      }
+    });
+
+    // Close results dropdown on outside click
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.global-search-container')) {
+        resultsContainer.style.display = 'none';
+      }
+    });
+  }
+
+  function executeGlobalSearch(query, resultsContainer) {
+    if (!searchIndex || searchIndex.length === 0) {
+      // If index not yet ready, try pulling from window again
+      if (Array.isArray(window.__THREAT_SEARCH_INDEX__)) {
+        searchIndex = window.__THREAT_SEARCH_INDEX__;
+      }
+    }
+
+    const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+    if (tokens.length === 0) {
+      resultsContainer.style.display = 'none';
+      return;
+    }
+
+    const isReportSubdir = window.location.pathname.includes('/202') || document.querySelector('.articles-stack') !== null;
+    const currentPath = window.location.pathname;
+
+    const matches = searchIndex.filter((item) => {
+      const searchTarget = [
+        item.title || '',
+        item.summary_bn || '',
+        item.source_name || '',
+        item.category || '',
+        item.date || '',
+        item.date_pretty || '',
+        (item.cves || []).join(' '),
+        (item.vendors || []).join(' ')
+      ].join(' ').toLowerCase();
+
+      return tokens.every((token) => searchTarget.includes(token));
+    });
+
+    // Sort by score descending, then date descending
+    matches.sort((a, b) => {
+      const scoreDiff = (b.score || 0) - (a.score || 0);
+      if (scoreDiff !== 0) return scoreDiff;
+      return (b.date || '').localeCompare(a.date || '');
+    });
+
+    const displayMatches = matches.slice(0, 20);
+
+    if (displayMatches.length === 0) {
+      resultsContainer.innerHTML = `
+        <div class="global-search-header">
+          <span>0 RESULTS FOUND ACROSS BRIEFINGS</span>
+          <span>ESC TO CLOSE</span>
+        </div>
+        <div class="search-no-results">
+          No threat intelligence matches "<strong>${escapeHtml(query)}</strong>" in the repository.
+        </div>
+      `;
+      resultsContainer.style.display = 'flex';
+      return;
+    }
+
+    const htmlList = [];
+    htmlList.push(`
+      <div class="global-search-header">
+        <span>FOUND ${matches.length} THREATS ACROSS REPOSITORY</span>
+        <span>ESC TO CLOSE</span>
+      </div>
+    `);
+
+    displayMatches.forEach((item) => {
+      // Determine link target URL
+      let linkHref = '';
+      const isSameDate = isReportSubdir && currentPath.includes(item.date);
+
+      if (isSameDate) {
+        const anchorId = item.id ? item.id.split('_')[1] : '';
+        linkHref = anchorId ? `#${anchorId}` : '#';
+      } else if (isReportSubdir) {
+        linkHref = `../${item.report_url}`;
+      } else {
+        linkHref = `./${item.report_url}`;
+      }
+
+      const sev = (item.severity || 'medium').toLowerCase();
+      const score = item.score || 50;
+      const kevBadge = item.has_kev ? `<span class="badge badge-kev" style="font-size:0.62rem; padding:1px 5px;">🔥 KEV</span>` : '';
+      const dateDisplay = item.date_pretty || item.date || '';
+
+      const cveTags = (item.cves || []).slice(0, 3).map((c) => `<span class="result-tag-cve">${escapeHtml(c)}</span>`).join('');
+      const vendorTags = (item.vendors || []).slice(0, 2).map((v) => `<span class="result-tag-vendor">${escapeHtml(v)}</span>`).join('');
+
+      htmlList.push(`
+        <a href="${linkHref}" class="search-result-item" data-date="${escapeHtml(item.date)}" data-anchor="${escapeHtml(item.id || '')}">
+          <div class="result-top-row">
+            <span class="result-date-badge">📅 ${escapeHtml(dateDisplay)}</span>
+            <div style="display:flex; align-items:center; gap:4px;">
+              <span class="badge badge-${sev}" style="font-size:0.62rem; padding:2px 5px;">${sev.toUpperCase()} (${score})</span>
+              ${kevBadge}
+            </div>
+          </div>
+          <div class="result-title">${escapeHtml(item.title)}</div>
+          <div class="result-summary">${escapeHtml(item.summary_bn || '')}</div>
+          <div class="result-tags">
+            ${cveTags}
+            ${vendorTags}
+            <span class="result-tag-vendor" style="margin-left:auto;">${escapeHtml(item.source_name || '')}</span>
+          </div>
+        </a>
+      `);
+    });
+
+    resultsContainer.innerHTML = htmlList.join('');
+    resultsContainer.style.display = 'flex';
+
+    // Click handler for internal smooth scrolling if navigating within current page
+    resultsContainer.querySelectorAll('.search-result-item').forEach((link) => {
+      link.addEventListener('click', (ev) => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          ev.preventDefault();
+          const targetCard = document.querySelector(href);
+          if (targetCard) {
+            resultsContainer.style.display = 'none';
+            // Reset any filter so target card is visible
+            document.querySelectorAll('.article-card').forEach((c) => c.classList.remove('is-hidden'));
+            targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            targetCard.style.outline = '2px solid var(--accent-primary)';
+            targetCard.style.outlineOffset = '4px';
+            setTimeout(() => {
+              targetCard.style.outline = 'none';
+            }, 2500);
+          }
+        }
+      });
+    });
+  }
+
+  function escapeHtml(text) {
+    if (!text) return '';
+    return String(text)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  // -------------------------------------------------------------------------
+  // 3. Severity & Attribute Filtering (Report Page)
+  // -------------------------------------------------------------------------
+  let currentFilter = 'all';
+
+  function initReportFilterPills() {
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const telemetryCards = document.querySelectorAll('.telemetry-card');
+    if (filterPills.length === 0) return;
+
+    // Filter pill buttons
+    filterPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach((p) => p.classList.remove('is-active'));
+        pill.classList.add('is-active');
+        currentFilter = pill.getAttribute('data-filter') || 'all';
+        syncTelemetryState(currentFilter);
+        applyReportFilters();
+      });
+    });
+
+    // Telemetry metric cards act as interactive filters
+    telemetryCards.forEach((card) => {
+      card.addEventListener('click', () => {
+        const targetFilter = card.getAttribute('data-telemetry-filter');
+        if (!targetFilter) return;
+
+        if (currentFilter === targetFilter && targetFilter !== 'all') {
+          currentFilter = 'all';
+        } else {
+          currentFilter = targetFilter;
+        }
+
+        filterPills.forEach((p) => {
+          if (p.getAttribute('data-filter') === currentFilter) {
+            p.classList.add('is-active');
+          } else {
+            p.classList.remove('is-active');
+          }
+        });
+
+        syncTelemetryState(currentFilter);
+        applyReportFilters();
+      });
+    });
+  }
+
+  function syncTelemetryState(filter) {
+    const telemetryCards = document.querySelectorAll('.telemetry-card');
+    telemetryCards.forEach((card) => {
+      const cardFilter = card.getAttribute('data-telemetry-filter');
+      if (cardFilter && cardFilter === filter && filter !== 'all') {
+        card.classList.add('is-active');
+      } else {
+        card.classList.remove('is-active');
+      }
+    });
+  }
+
+  function applyReportFilters() {
+    const cards = document.querySelectorAll('.article-card');
+    const emptyState = document.getElementById('no-results-state');
+    const statsElem = document.getElementById('results-stats');
+    let visibleCount = 0;
+
+    cards.forEach((card) => {
+      const sev = (card.getAttribute('data-severity') || '').toLowerCase();
+      const hasKev = card.getAttribute('data-has-kev') === 'true';
+      const cvesCount = parseInt(card.getAttribute('data-cves-count') || '0', 10);
+
+      let matchesFilter = true;
+      if (currentFilter === 'critical') {
+        matchesFilter = sev === 'critical';
+      } else if (currentFilter === 'high') {
+        matchesFilter = sev === 'high';
+      } else if (currentFilter === 'medium') {
+        matchesFilter = sev === 'medium';
+      } else if (currentFilter === 'low') {
+        matchesFilter = sev === 'low';
+      } else if (currentFilter === 'kev') {
+        matchesFilter = hasKev;
+      } else if (currentFilter === 'cve') {
+        matchesFilter = cvesCount > 0;
+      }
+
+      if (matchesFilter) {
+        card.classList.remove('is-hidden');
+        visibleCount++;
+      } else {
+        card.classList.add('is-hidden');
+      }
+    });
+
+    if (emptyState) {
+      emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    if (statsElem) {
+      statsElem.textContent = `Showing ${visibleCount} of ${cards.length} threats`;
+    }
+  }
+
+  // -------------------------------------------------------------------------
+  // 4. Clipboard Actions (Copy Bengali Summary)
+  // -------------------------------------------------------------------------
+  function initClipboard() {
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('.copy-btn');
+      if (!btn) return;
+
+      const targetId = btn.getAttribute('data-copy-target');
+      let textToCopy = '';
+
+      if (targetId) {
+        const targetElem = document.getElementById(targetId);
+        if (targetElem) {
+          textToCopy = targetElem.innerText || targetElem.textContent || '';
+        }
+      } else if (btn.getAttribute('data-copy-text')) {
+        textToCopy = btn.getAttribute('data-copy-text');
+      }
+
+      if (textToCopy) {
+        navigator.clipboard.writeText(textToCopy.trim()).then(() => {
+          const originalText = btn.innerHTML;
+          btn.classList.add('is-copied');
+          btn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Copied!`;
+
+          setTimeout(() => {
+            btn.classList.remove('is-copied');
+            btn.innerHTML = originalText;
+          }, 1800);
+        }).catch((err) => {
+          console.error('Clipboard copy failed:', err);
+        });
+      }
+    });
+  }
+
+  // -------------------------------------------------------------------------
+  // DOM Ready Initialization
+  // -------------------------------------------------------------------------
+  function init() {
+    initTheme();
+    initGlobalSearch();
+    initReportFilterPills();
+    initClipboard();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+    </script>
+</body>
+</html>
