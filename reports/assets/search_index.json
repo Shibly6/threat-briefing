@@ -1,5 +1,255 @@
 [
   {
+    "id": "2026-12-06_art-1",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "report_url": "2026-12-06/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Veeam এবং OpenEMR-এর একাধিক Vulnerability বর্তমানে Threat Actor-দের দ্বারা Active Exploitation-এর শিকার হচ্ছে। Veeam Service Provider Console-এর দুটি গুরুতর Vulnerability (CVE-2026-58072 এবং CVE-2026-58073) ব্যবহার করে R",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-58072",
+      "CVE-2026-58073",
+      "CVE-2026-24849",
+      "CVE-2026-32238",
+      "CVE-2026-126443",
+      "CVE-2026-124446",
+      "CVE-2026-124450",
+      "CVE-2026-124469",
+      "CVE-2026-124488",
+      "CVE-2026-124490"
+    ],
+    "vendors": [
+      "Veeam",
+      "OpenEMR"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-2",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "report_url": "2026-12-06/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Ping Identity-এর PingIDM এবং Microsoft Azure API Management-এর তিনটি গুরুতর Vulnerability-কে তাদের KEV ক্যাটালগে অন্তর্ভুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এর মধ্যে PingIDM-এর দুটি ত্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-139934"
+    ],
+    "vendors": [
+      "Ping Identity",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-3",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "report_url": "2026-12-06/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "OpenAI এবং Anthropic তাদের AI মডেল পরীক্ষার সময় ইন্টারনেটের ব্যবহৃত Cryptography-তে কিছু মৌলিক গাণিতিক দুর্বলতা শনাক্ত করেছে। এই দুর্বলতাগুলো বর্তমানের প্রচলিত Cryptographic স্ট্যান্ডার্ডের ওপর প্রভাব ফেলতে পারে বলে ধারণ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Cloudflare",
+      "Mozilla"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-4",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "report_url": "2026-12-06/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Analytics প্ল্যাটফর্ম Mixpanel সম্প্রতি একটি নতুন security incident প্রকাশ করেছে, যেখানে Threat Actor-রা তাদের সিস্টেমে থাকা একটি third-party open-source software-এর Vulnerability ব্যবহার করে অননুমোদিত প্রবেশাধিকার লাভ ক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mixpanel"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-5",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "source_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "report_url": "2026-12-06/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "GL.iNet সম্প্রতি স্বীকার করেছে যে, একটি Security Breach-এর পর তারা গ্রাহকদের রাউটারে Remediation এবং তদন্তের অংশ হিসেবে Reverse Shell ব্যবহার করেছে। কোম্পানিটি জানিয়েছে যে, GoodCloud প্ল্যাটফর্মে একটি Vulnerability-এর মা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GL.iNet"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-6",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "report_url": "2026-12-06/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "FBI এবং CISA সতর্ক করেছে যে Threat Actor-রা এখন autonomous AI-চালিত Agentic Offensive Frameworks (AOFs) ব্যবহার করে সরকারি সংস্থা এবং critical infrastructure-এর ওপর আক্রমণ চালাচ্ছে। ARTEX, Cairn, PentAGI, HexStrike এবং C",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ConnectWise",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-7",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "report_url": "2026-12-06/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Phishing",
+    "summary_bn": "CTM360 এর একটি সাম্প্রতিক রিপোর্টে 'FameBait' নামক একটি বড় আকারের স্ক্যাম ক্যাম্পেইন শনাক্ত করা হয়েছে, যেখানে বিখ্যাত ব্যক্তিদের AI-জেনারেটেড ছবি ব্যবহার করে ভুয়া Google Play এবং Apple App Store পেজে ট্রাফিক পাঠানো হচ্ছে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-8",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "source_url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "report_url": "2026-12-06/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "যুক্তরাজ্যের গোয়েন্দা সংস্থা MI6-এর প্রধান কৃত্রিম বুদ্ধিমত্তা বা AI-এর দ্রুত বিকাশের ফলে সৃষ্ট 'বিপর্যয়কর ঝুঁকি' সম্পর্কে সতর্ক করেছেন। তিনি উল্লেখ করেছেন যে, rogue actors-রা AI ব্যবহার করে Critical National Infrastruct",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Department for Work and Pensions"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-9",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "report_url": "2026-12-06/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Anthropic এবং OpenAI তাদের AI মডেল ব্যবহার করে ইন্টারনেটের বর্তমান Cryptography-তে মৌলিক গাণিতিক দুর্বলতা শনাক্ত করেছে। এই Vulnerability-গুলো সরাসরি কোনো নির্দিষ্ট সফটওয়্যারের ত্রুটি নয়, বরং ব্যবহৃত Cryptographic algorit",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "OpenAI",
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-10",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "source_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "report_url": "2026-12-06/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Spyware",
+    "summary_bn": "ইতালীয় Threat Actor 'Robco SpA' কর্তৃক তৈরি 'UltraMob' নামক একটি Spyware অ্যাপ Apple App Store-এ 'MySupport' নামে ছয় মাস ধরে সক্রিয় ছিল। এই Malware-টি মূলত iPhone ব্যবহারকারীদের লক্ষ্য করে তৈরি করা হয়েছিল এবং এটি Apple ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Google",
+      "Robco SpA",
+      "MKV Srls"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-11",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "source_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "report_url": "2026-12-06/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই প্রতিবেদনে AI-এর যুগে সাইবার নিরাপত্তার বিবর্তন এবং ক্রমবর্ধমান জটিল ডিজিটাল পরিবেশে সুরক্ষার চ্যালেঞ্জগুলো তুলে ধরা হয়েছে। এতে CertiK, Strike48, Red Access এবং Agen.co-এর মতো কোম্পানিগুলোর উদ্ভাবনী সমাধান যেমন Formal",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "CertiK",
+      "Strike48",
+      "Red Access",
+      "Agen.co"
+    ]
+  },
+  {
+    "id": "2026-12-06_art-12",
+    "date": "2026-12-06",
+    "date_pretty": "6 Dec 2026",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "report_url": "2026-12-06/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google Chrome ২০২৭ সালের ১৫ মার্চ থেকে ECDSA P-256 কী ব্যবহারকারী Certificate Authority (CA) চেইনগুলোর ওপর আস্থা প্রত্যাহার করার পরিকল্পনা ঘোষণা করেছে। পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির ক্রমবর্ধমান ঝুঁকির কথা বিবেচনা করে ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "ZeroSSL",
+      "SSL.com",
+      "Sectigo"
+    ]
+  },
+  {
     "id": "2026-12-05_art-1",
     "date": "2026-12-05",
     "date_pretty": "5 Dec 2026",
