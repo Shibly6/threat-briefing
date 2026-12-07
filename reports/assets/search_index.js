@@ -1,5 +1,95 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-07_art-1",
+    "date": "2026-12-07",
+    "date_pretty": "7 Dec 2026",
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "report_url": "2026-12-07/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Principal Financial Group একটি সাইবার আক্রমণের শিকার হয়েছে, যার ফলে কোম্পানিটি সুরক্ষামূলক ব্যবস্থা হিসেবে তাদের সমস্ত সিস্টেম অফলাইন করতে বাধ্য হয়েছে। ২ ডিসেম্বর তাদের প্রযুক্তিগত পরিবেশে সন্দেহজনক কার্যকলাপ শনাক্ত হওয়া",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Principal Financial Group"
+    ]
+  },
+  {
+    "id": "2026-12-07_art-2",
+    "date": "2026-12-07",
+    "date_pretty": "7 Dec 2026",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "source_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "report_url": "2026-12-07/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "অস্ট্রেলিয়ান হেলথকেয়ার কোম্পানি Monash IVF Group একটি সাইবার আক্রমণের শিকার হয়েছে, যেখানে Threat Actor-রা তাদের নেটওয়ার্কের একটি Vulnerability এবং Social Engineering ব্যবহার করে রোগীদের সংবেদনশীল স্বাস্থ্য ও ব্যক্তিগ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Monash IVF Group"
+    ]
+  },
+  {
+    "id": "2026-12-07_art-3",
+    "date": "2026-12-07",
+    "date_pretty": "7 Dec 2026",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "report_url": "2026-12-07/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Liberty Mutual একটি Data Breach-এর শিকার হয়েছে, যা মূলত তাদের একটি third-party vendor-এর মাধ্যমে সংঘটিত হয়েছে। Redwire নামক একটি Threat Actor গ্রুপ দাবি করেছে যে তারা প্রায় ১৬৫,০০০ গ্রাহকের ব্যক্তিগত তথ্য এবং ২৫৭,০০০-এর ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Liberty Mutual"
+    ]
+  },
+  {
+    "id": "2026-12-07_art-4",
+    "date": "2026-12-07",
+    "date_pretty": "7 Dec 2026",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "report_url": "2026-12-07/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "FBI একটি সতর্কবার্তা জারি করেছে যেখানে উল্লেখ করা হয়েছে যে Threat Actor-রা ARTEX-এর মতো AI-powered ফ্রেমওয়ার্ক ব্যবহার করে অত্যন্ত দ্রুতগতিতে এবং স্বয়ংক্রিয়ভাবে সাইবার আক্রমণ চালাচ্ছে। এই আক্রমণগুলো সরকারি সংস্থা এবং গুর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ConnectWise"
+    ]
+  },
+  {
+    "id": "2026-12-07_art-5",
+    "date": "2026-12-07",
+    "date_pretty": "7 Dec 2026",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "report_url": "2026-12-07/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "NebuSec গবেষকরা ArtexPot নামক একটি ওপেন-সোর্স honeypot তৈরি করেছেন, যা ARTEX AI pentesting framework-এর Vulnerability ব্যবহার করে আক্রমণকারীদের পাল্টা আক্রমণ (hack back) করতে সক্ষম। ARTEX version 0.3.15-এ থাকা তিনটি গুরু",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ARTEX"
+    ]
+  },
+  {
     "id": "2026-12-06_art-1",
     "date": "2026-12-06",
     "date_pretty": "6 Dec 2026",
