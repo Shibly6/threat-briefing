@@ -1,5 +1,595 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-08_art-1",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "source_url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "report_url": "2026-12-08/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "TeamViewer তাদের Remote, Tensor এবং ONE সফটওয়্যারে একটি critical vulnerability chain শনাক্ত করেছে, যা CVE-2026-125690 হিসেবে ট্র্যাক করা হয়েছে। এই Vulnerability-টি unauthenticated Threat Actor-দের কোনো প্রকার User intera",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "vendors": [
+      "TeamViewer"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-2",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "report_url": "2026-12-08/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "TeamViewer একটি critical Vulnerability (CVE-2026-125690) শনাক্ত করেছে, যার CVSS স্কোর ১০.০। এই Vulnerability-টি সফলভাবে Exploit করতে পারলে একজন Attacker নেটওয়ার্কের মাধ্যমে আক্রান্ত ডিভাইসে Remote Code Execution করতে সক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "vendors": [
+      "TeamViewer"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-3",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+    "report_url": "2026-12-08/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Ping Identity-এর PingIDM প্ল্যাটফর্মে দুটি critical-severity Vulnerability (CVE-2026-80325 এবং CVE-2026-80326) শনাক্ত করা হয়েছে, যা বর্তমানে Threat actors সক্রিয়ভাবে Exploitation করছে। এই Vulnerability-গুলোর মাধ্যমে একজন",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-80325",
+      "CVE-2026-80326"
+    ],
+    "vendors": [
+      "Ping Identity"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-4",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-08/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Microsoft Azure API Management (APIM) এর একটি Vulnerability (CVE-2026-139934) সম্পর্কে সতর্ক করেছে, যা Threat Actor-রা API credentials চুরির জন্য ব্যবহার করছে। এই Exploit-এর মাধ্যমে আক্রমণকারীরা প্রশাসনিক অ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139934",
+      "CVE-2026-145693"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-5",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "source_url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "report_url": "2026-12-08/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Microsoft Azure API Management-এ একটি critical Vulnerability (CVE-2026-139934) তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে যুক্ত করেছে। এই Vulnerability-টি একটি incorrect authorization ত্রুটির কার",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-6",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "report_url": "2026-12-08/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apache তাদের Submarine প্ল্যাটফর্মে একটি critical Vulnerability (CVE-2026-129817) শনাক্ত করেছে, যার CVSS স্কোর ৯.৮। এই Improper Authentication ত্রুটিটি API access restrictions বাইপাস করার সুযোগ দেয়, যা দিয়ে Threat Actor-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-129817",
+      "CVE-2026-119618",
+      "CVE-2026-90436",
+      "CVE-2026-129448"
+    ],
+    "vendors": [
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-7",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "source_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "report_url": "2026-12-08/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Exchange Server-এ একটি critical Zero-Day vulnerability (CVE-2026-145693) শনাক্ত করা হয়েছে, যা বর্তমানে active exploitation-এর শিকার। এই Spoofing vulnerability-এর মাধ্যমে একজন unauthenticated attacker Outlook on",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Anthropic",
+      "OpenAI",
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-8",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "report_url": "2026-12-08/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Exchange Server-এর Outlook Web Access-এ একটি নতুন Zero-Day Vulnerability (CVE-2026-145693) শনাক্ত করা হয়েছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই XSS ত্রুটির মাধ্যমে আক্রমণকারীরা ভিকটিমের ওয়েবমেইল সেশনে ক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-9",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "report_url": "2026-12-08/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি Exchange Server-এ একটি critical-severity Zero-Day Vulnerability শনাক্ত করেছে, যা CVE-2026-145693 হিসেবে ট্র্যাক করা হচ্ছে। এই Spoofing Vulnerability-টি মূলত Cross-Site Scripting (XSS) আক্রমণের মাধ্যমে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-10",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "source_url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "report_url": "2026-12-08/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft একটি নতুন Zero-Day Vulnerability শনাক্ত করেছে যা CVE-2026-145693 হিসেবে ট্র্যাক করা হচ্ছে এবং এটি বর্তমানে in the wild সক্রিয়ভাবে Exploited হচ্ছে। এই Vulnerability-টি Exchange Server-এর মাধ্যমে একটি specially c",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-11",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "report_url": "2026-12-08/index.html#art-11",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন একটি Vulnerability যুক্ত করেছে, যা CVE-2026-145693 হিসেবে চিহ্নিত। এটি Microsoft Exchange Server-এর একটি Cross-site Scripting (XSS) Vulnerability, যা বর্তমা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-12",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "report_url": "2026-12-08/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "NHN Cloud সম্প্রতি তাদের ইনফ্রাস্ট্রাকচারে একটি বড় ধরনের নিরাপত্তা লঙ্ঘনের কথা স্বীকার করেছে, যেখানে হ্যাকাররা NVIDIA GPU ড্রাইভারের Vulnerability ব্যবহার করে তাদের হাইপারভাইজারে অননুমোদিত প্রবেশাধিকার লাভ করেছে। এই আক্র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-47503",
+      "CVE-2026-47496",
+      "CVE-2026-47597",
+      "CVE-2026-47591",
+      "CVE-2026-47501"
+    ],
+    "vendors": [
+      "NVIDIA",
+      "NHN Cloud"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-13",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "report_url": "2026-12-08/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "একজন অজ্ঞাত Threat Actor একটি LLM-assisted workflow ব্যবহার করে Apereo CAS সার্ভারে সফলভাবে আক্রমণ চালিয়েছে। এই 'human guided agentic attack'-এর মাধ্যমে আক্রমণকারী একটি SpEL injection Vulnerability কাজে লাগিয়ে Remote Cod",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "vendors": [
+      "Apereo",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-14",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "source_url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "report_url": "2026-12-08/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "বর্তমান সময়ে AI-driven Threat Actor-রা তাদের কৌশল পরিবর্তন করে প্রচলিত single-stage detection সিস্টেমকে সহজেই ফাঁকি দিচ্ছে। এই নিবন্ধে আলোচনা করা হয়েছে যে, শুধুমাত্র atomic indicator বা file hash-এর ওপর ভিত্তি করে তৈরি ক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Corelight"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-15",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "source_url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "report_url": "2026-12-08/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "পোল্যান্ডের প্রধানমন্ত্রী ডোনাল্ড টাস্ক জানিয়েছেন যে, NSO Group-এর তৈরি Pegasus spyware ব্যবহার করে সংগৃহীত ব্যক্তিগত তথ্যে কোম্পানিটির পূর্ণ নিয়ন্ত্রণ ছিল। পূর্ববর্তী সরকার রাজনৈতিক প্রতিপক্ষ এবং সাধারণ নাগরিকদের ওপর নজ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NSO Group"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-16",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "source_url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "report_url": "2026-12-08/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "LG Energy Solution-এ একটি সাইবার আক্রমণের ফলে তাদের বিশ্বব্যাপী উৎপাদন কার্যক্রম সাময়িকভাবে স্থগিত করা হয়েছে। ৬ ডিসেম্বর ২০২৬-এ এই ঘটনাটি শনাক্ত হওয়ার পর, কোম্পানিটি ক্ষতির বিস্তার রোধ করতে তাদের নেটওয়ার্ক সিস্টেমগুলো প্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LG Energy Solution"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-17",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "report_url": "2026-12-08/index.html#art-17",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "HashiCorp-এর GitHub অ্যাকাউন্টে একটি বড় ধরনের Security Breach হয়েছে, যেখানে Threat Actor দুটি bot অ্যাকাউন্ট ব্যবহার করে ১২টি repository-তে malicious GitHub Actions workflow রান করেছে। এর ফলে Vault, Packer এবং Terraform-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp",
+      "IBM"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-18",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "report_url": "2026-12-08/index.html#art-18",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Threat actors GitHub-এ শত শত ভুয়া রিপোজিটরি তৈরি করে জনপ্রিয় Windows অ্যাপ্লিকেশনের ছদ্মবেশে ইনফোস্টিলার Malware ছড়াচ্ছে। এই ক্যাম্পেইনে ClickFix কৌশল ব্যবহার করা হচ্ছে, যেখানে ব্যবহারকারীদের প্রলুব্ধ করে ক্ষতিকারক Power",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Adobe",
+      "Autodesk",
+      "Docker",
+      "VMware",
+      "Epic Games",
+      "Bitdefender",
+      "Avast",
+      "Kaspersky",
+      "Proton",
+      "Bitwarden",
+      "LastPass",
+      "OpenVPN",
+      "ASUS"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-19",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "source_url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "report_url": "2026-12-08/index.html#art-19",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "GTA VI গেমটির ব্যাপক জনপ্রিয়তাকে কাজে লাগিয়ে সাইবার অপরাধীরা বিভিন্ন ধরনের Malware এবং Phishing ক্যাম্পেইন চালাচ্ছে। অপরাধীরা fake cloud gaming প্ল্যাটফর্ম, cryptocurrency স্ক্যাম এবং fake PC installer তৈরি করেছে যা ব্যব",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-20",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "source_url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "report_url": "2026-12-08/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "DoorDash-এ একটি বড় ধরনের Data Breach সংঘটিত হয়েছে, যেখানে 'The Cabal' নামক একটি Ransomware গ্রুপ AI টুলস ব্যবহার করে সিস্টেমের Vulnerability কাজে লাগিয়ে প্রায় ২৭৪ মিলিয়ন ইমেইল অ্যাড্রেস চুরি করেছে। হ্যাকাররা গ্রাহকদের না",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DoorDash"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-21",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "source_url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+    "report_url": "2026-12-08/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Houston-based NRG Energy সম্প্রতি SEC-এর কাছে একটি Data Breach-এর কথা স্বীকার করেছে, যেখানে হ্যাকাররা তাদের গ্রাহকদের ব্যক্তিগত তথ্য চুরি করেছে। যদিও কোম্পানিটি জানিয়েছে যে তাদের power generation facilities বা পরিষেবা প্",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NRG Energy",
+      "Direct Energy"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-22",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "source_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "report_url": "2026-12-08/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "Patchwork নামক একটি Threat Actor গ্রুপ পাকিস্তান, চীন এবং শ্রীলঙ্কার বিভিন্ন সরকারি ও টেলিকম সংস্থাকে লক্ষ্য করে একটি সুসংগঠিত Cyber Espionage ক্যাম্পেইন পরিচালনা করছে। এই আক্রমণে Spear-phishing এর মাধ্যমে ক্ষতিকারক RAR ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Zong",
+      "China Mobile"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-23",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+    "source_url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+    "report_url": "2026-12-08/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "OpenAI এবং Anthropic সম্প্রতি P-256 elliptic curve ক্রিপ্টোগ্রাফিক অ্যালগরিদমে গাণিতিক দুর্বলতা শনাক্ত করেছে, যা বর্তমানের বহুল ব্যবহৃত এনক্রিপশন পদ্ধতির নিরাপত্তার জন্য একটি বড় ঝুঁকি তৈরি করেছে। এই আবিষ্কারের প্রেক্ষিতে",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Microsoft",
+      "Mozilla",
+      "Cloudflare",
+      "Let's Encrypt"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-24",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "source_url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "report_url": "2026-12-08/index.html#art-24",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Mixpanel একটি সাইবার আক্রমণের শিকার হয়েছে যেখানে Threat Actor তাদের সিস্টেমের একটি media upload endpoint-এর Vulnerability ব্যবহার করে অননুমোদিত প্রবেশের চেষ্টা করেছে। এই ঘটনার প্রেক্ষিতে Mixpanel তাদের সমস্ত customer এবং",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mixpanel"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-25",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "source_url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "report_url": "2026-12-08/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "AARP তাদের অনলাইন সিস্টেমগুলো সাময়িকভাবে বন্ধ করে দিয়েছে, যা মূলত AI-এর দ্রুত পরিবর্তনের সাথে তাল মিলিয়ে নিরাপত্তা ব্যবস্থা জোরদার করার একটি সতর্কতামূলক পদক্ষেপ। এই বিঘ্নের ফলে ব্যবহারকারীরা তাদের অ্যাকাউন্ট লগইন, মেম্বা",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "AARP"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-26",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "report_url": "2026-12-08/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "NRG Energy সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে অননুমোদিত তৃতীয় পক্ষ গ্রাহকদের ব্যক্তিগত তথ্য যেমন নাম, ঠিকানা এবং জন্ম তারিখ সংগ্রহ করেছে। কোম্পানিটি জানিয়েছে যে তাদের পাওয়ার প্ল্যান্ট বা আর্থিক তথ্যের কোনো ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NRG Energy"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-27",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+    "source_url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+    "report_url": "2026-12-08/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "US Department of Justice (DOJ) একটি নতুন গাইডলাইন প্রকাশ করেছে যা AI-সম্পর্কিত অপরাধের ক্ষেত্রে কোম্পানিগুলোর নিরাপত্তা ব্যবস্থা এবং oversight mechanisms মূল্যায়নের নির্দেশিকা প্রদান করে। এই গাইডলাইন অনুযায়ী, প্রসিকিউটর",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "US Department of Justice"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-28",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+    "source_url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+    "report_url": "2026-12-08/index.html#art-28",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Advisory",
+    "summary_bn": "Palo Alto Networks-এর দুটি নতুন AI security research প্রজেক্ট, Logit-Gap Steering এবং AdvJudge-Zero, NeurIPS 2026 কনফারেন্সে গৃহীত হয়েছে। এই গবেষণাগুলো মূলত LLM-এর safety alignment এবং AI system-এর robustness যাচাই করার ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-08_art-29",
+    "date": "2026-12-08",
+    "date_pretty": "8 Dec 2026",
+    "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "source_url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+    "report_url": "2026-12-08/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Cybersecurity startup Method Security সম্প্রতি তাদের Series B ফান্ডিং রাউন্ডে $140 মিলিয়ন সংগ্রহ করেছে, যার ফলে কোম্পানিটির বর্তমান valuation $1.4 বিলিয়ন হয়েছে। Method মূলত AI models এবং autonomous agents ব্যবহার করে একট",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Method Security"
+    ]
+  },
+  {
     "id": "2026-12-07_art-1",
     "date": "2026-12-07",
     "date_pretty": "7 Dec 2026",
