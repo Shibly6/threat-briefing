@@ -1,5 +1,746 @@
 [
   {
+    "id": "2026-12-09_art-1",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Microsoft's December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+    "source_url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+    "report_url": "2026-12-09/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর ডিসেম্বর ২০২৬ Patch Tuesday আপডেটে ১,৩২৯টি Vulnerability সমাধান করা হয়েছে, যার মধ্যে Windows, Office, SQL Server এবং অন্যান্য প্রোডাক্ট অন্তর্ভুক্ত। যদিও অনেকগুলো গুরুত্বপূর্ণ Vulnerability ঠিক করা হয়েছে, কি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-135312",
+      "CVE-2026-20961",
+      "CVE-2026-145693",
+      "CVE-2026-139934"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-2",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "report_url": "2026-12-09/index.html#art-2",
+    "source_name": "KrebsOnSecurity",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft তাদের ডিসেম্বর মাসের Patch Tuesday-তে ১,৩০০টিরও বেশি Vulnerability সংশোধন করেছে, যার মধ্যে ১০৫টি Critical হিসেবে চিহ্নিত। এর মধ্যে Outlook Web Access-এ একটি Zero-Day (CVE-2026-145693) সক্রিয়ভাবে Exploited হচ্ছে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897",
+      "CVE-2026-139934",
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-3",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+    "source_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+    "report_url": "2026-12-09/index.html#art-3",
+    "source_name": "Cisco Talos",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর ডিসেম্বর ২০২৬ Patch Tuesday আপডেটে মোট ১৩৩০টি Vulnerability সমাধান করা হয়েছে, যার মধ্যে ১০৮টি Critical হিসেবে চিহ্নিত। এর মধ্যে দুটি Vulnerability ইতিমধ্যে 'exploited in the wild' হিসেবে শনাক্ত হয়েছে। বিশেষ ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-139934",
+      "CVE-2026-130134",
+      "CVE-2026-116709",
+      "CVE-2026-118284",
+      "CVE-2026-122203",
+      "CVE-2026-122272",
+      "CVE-2026-122200",
+      "CVE-2026-122209",
+      "CVE-2026-128272",
+      "CVE-2026-125611",
+      "CVE-2026-144368",
+      "CVE-2026-144367"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-4",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "report_url": "2026-12-09/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর ডিসেম্বর ২০২৬ Patch Tuesday-তে রেকর্ড সংখ্যক ১,৫৪১টি Vulnerability সমাধান করা হয়েছে, যার মধ্যে ১০৫টি Critical হিসেবে চিহ্নিত। এই আপডেটে দুটি Zero-Day Exploit এবং দুটি publicly disclosed flaw অন্তর্ভুক্ত রয়েছ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-5",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+    "report_url": "2026-12-09/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি একটি সক্রিয়ভাবে Exploited হওয়া Microsoft Exchange Server Vulnerability (CVE-2026-145693) এর বিরুদ্ধে সতর্কতা জারি করেছে। এই Spoofing Vulnerability-টি ব্যবহার করে Threat Actor-রা বিশেষভাবে তৈরি ইমেইল পাঠিয়ে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-6",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "report_url": "2026-12-09/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA একটি critical Vulnerability হিসেবে CVE-2026-145693-কে তাদের KEV ক্যাটালগে যুক্ত করেছে, যা Microsoft Exchange Server-এর Outlook on the web (OWA)-কে প্রভাবিত করে। এই Spoofing Vulnerability-এর মাধ্যমে একজন unauthentica",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-7",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+    "source_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+    "report_url": "2026-12-09/index.html#art-7",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "SAP তাদের ডিসেম্বর ২০২৬ Patch Day-তে মোট ৬১টি Vulnerability সমাধানের জন্য ৩৮টি নতুন এবং আপডেট করা Security Note প্রকাশ করেছে। এর মধ্যে আটটি Vulnerability-কে Critical হিসেবে চিহ্নিত করা হয়েছে, যার মধ্যে দুটি CVE-এর CVSS স",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-120171",
+      "CVE-2026-120164",
+      "CVE-2026-109795",
+      "CVE-2026-40477",
+      "CVE-2026-40478",
+      "CVE-2026-41901",
+      "CVE-2026-120166",
+      "CVE-2026-120172",
+      "CVE-2026-91403",
+      "CVE-2026-120161",
+      "CVE-2026-44756"
+    ],
+    "vendors": [
+      "SAP",
+      "SEEBURGER"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-8",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Woolworths shuts down website, online shopping after new breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "report_url": "2026-12-09/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "অস্ট্রেলিয়ার অন্যতম বৃহৎ রিটেইল চেইন Woolworths একটি নতুন Cybersecurity incident-এর শিকার হয়েছে, যার ফলে তারা তাদের ওয়েবসাইট এবং অনলাইন শপিং পরিষেবা সাময়িকভাবে বন্ধ করে দিয়েছে। KrimCo নামক একজন Threat Actor দাবি করেছে য",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Woolworths"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-9",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "report_url": "2026-12-09/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের ডিসেম্বর ২০২৬ Patch Tuesday-এর অংশ হিসেবে Windows 11-এর জন্য KB5135566 এবং KB5131087 cumulative updates প্রকাশ করেছে। এই আপডেটটি মূলত বিভিন্ন Security Vulnerability ফিক্স করার পাশাপাশি Windows Search-এর ন",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-10",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "report_url": "2026-12-09/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "এই নিবন্ধটি Zero-Day Vulnerability-এর বিরুদ্ধে MSP-দের সুরক্ষামূলক কৌশল নিয়ে আলোচনা করে। বিশেষ করে Microsoft SharePoint Server-এর দুটি critical Zero-Day Vulnerability-এর উদাহরণ টেনে বলা হয়েছে যে, প্যাচ আসার আগে পর্যন্ত B",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-11",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Texas Workforce Commission down for days amid account hijack reports",
+    "source_url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "report_url": "2026-12-09/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Texas Workforce Commission (TWC)-এর অনলাইন সিস্টেমগুলো গত কয়েকদিন ধরে 'emergency maintenance'-এর কারণে বন্ধ রয়েছে। এই বিভ্রাটের ঠিক আগেই অনেক ব্যবহারকারী তাদের অ্যাকাউন্ট হ্যাক হওয়ার অভিযোগ করেছেন, যেখানে Threat Actor-রা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Texas Workforce Commission"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-12",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+    "source_url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+    "report_url": "2026-12-09/index.html#art-12",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "নিরাপত্তা গবেষক Simon Koeck গুগল-এর Formbox সার্ভিসে একটি গুরুতর Server-Side Template Injection (SSTI) Vulnerability শনাক্ত করেছেন। এই Vulnerability-এর মাধ্যমে একজন আক্রমণকারী unauthenticated অবস্থায় Remote Code Executio",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-13",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "New macOS malware hides remote access behind virtual display",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "report_url": "2026-12-09/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Jamf Threat Labs একটি নতুন Rust-ভিত্তিক macOS Malware শনাক্ত করেছে যার নাম LawfulRAT। এটি মূলত TradingView-এর ছদ্মবেশে ছড়ানো হচ্ছে এবং এটি একটি ভার্চুয়াল ডিসপ্লে তৈরি করে ব্যবহারকারীর অগোচরে সিস্টেমের ওপর পূর্ণ নিয়ন্ত্রণ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-14",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "report_url": "2026-12-09/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "সুইজারল্যান্ড ভিত্তিক বহুজাতিক কোম্পানি Nestlé একটি বড় ধরনের সাইবার আক্রমণের শিকার হয়েছে, যেখানে Emperador এবং The CABAL নামক দুটি Threat Actor গ্রুপ তাদের সিস্টেম Breach করার দাবি করেছে। হ্যাকাররা দাবি করেছে যে তারা Mic",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nestlé",
+      "Microsoft",
+      "SAP"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-15",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+    "source_url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+    "report_url": "2026-12-09/index.html#art-15",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "সুইজারল্যান্ড ভিত্তিক বহুজাতিক কোম্পানি Nestle একটি সম্ভাব্য সাইবার আক্রমণের শিকার হয়েছে, যেখানে Emperador এবং The Cabal নামক দুটি হ্যাকিং গ্রুপ তাদের Azure AD থেকে বিপুল পরিমাণ ডেটা চুরির দাবি করেছে। হ্যাকাররা প্রায় ৯৮৮",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nestle",
+      "Microsoft",
+      "Adyen",
+      "AWS"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-16",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "report_url": "2026-12-09/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের Windows 10 অপারেটিং সিস্টেমের জন্য KB5134642 নামক একটি Extended Security Update প্রকাশ করেছে। এই আপডেটটি মূলত December 2026 Patch Tuesday-এর অংশ হিসেবে ১,৫৪১টি Vulnerability এবং চারটি Zero-Day flaw সমাধান",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-17",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "source_url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "report_url": "2026-12-09/index.html#art-17",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "ExtendThemes-এর আটটি WordPress প্লাগইনে একটি গুরুতর Supply Chain Attack শনাক্ত করা হয়েছে, যেখানে ভেন্ডরের নোটিফিকেশন ফিড ব্যবহার করে ক্ষতিকারক JavaScript ইনজেক্ট করা হয়েছে। এই Vulnerability-এর ফলে Cross-Site Scripting (X",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ExtendThemes"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-18",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+    "source_url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+    "report_url": "2026-12-09/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "আধুনিক কৃষি এবং খাদ্য সরবরাহ ব্যবস্থায় ব্যবহৃত ICS, OT, IoT এবং AI প্রযুক্তির ক্রমবর্ধমান ব্যবহারের ফলে নতুন ধরনের সাইবার ঝুঁকি তৈরি হয়েছে। ইউরোপের সুপারমার্কেটগুলোতে রেফ্রিজারেশন সিস্টেম হ্যাক হওয়ার ঘটনা প্রমাণ করে যে, ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-09_art-19",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "ClickFix campaign targets crypto users with AI coding agent | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "report_url": "2026-12-09/index.html#art-19",
+    "source_name": "Microsoft Security Blog",
+    "category": "Malware",
+    "summary_bn": "Microsoft Security গবেষকরা 'ClickFix' নামক একটি নতুন ক্যাম্পেইন শনাক্ত করেছেন, যা মূলত ক্রিপ্টোকারেন্সি ব্যবহারকারীদের লক্ষ্য করে পরিচালিত হচ্ছে। এই আক্রমণে আক্রমণকারীরা AI coding agent-এর ছদ্মবেশ ধারণ করে ব্যবহারকারীদের",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-20",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "report_url": "2026-12-09/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Anthropic এবং OpenAI তাদের AI মডেল পরীক্ষার সময় Elliptic Curve Cryptography (ECC)-এর গাণিতিক দুর্বলতা শনাক্ত করেছে, যা ইন্টারনেটের নিরাপত্তা ব্যবস্থার জন্য একটি বড় ঝুঁকি। এই ঝুঁকি মোকাবিলায় Anthropic তাদের Claude AI মডেল",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-21",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "report_url": "2026-12-09/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "একটি Threat Actor সম্প্রতি AI-assisted ফ্রেমওয়ার্ক ব্যবহার করে Apereo CAS-এ একটি unauthenticated SpEL injection Vulnerability-এর মাধ্যমে তিনটি প্রতিষ্ঠানে সফলভাবে আক্রমণ চালিয়েছে। এই আক্রমণে হ্যাকাররা অত্যন্ত দ্রুতগতিতে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apereo Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-22",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "source_url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "report_url": "2026-12-09/index.html#art-22",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "AGCO Corporation তাদের PTx নামক প্রিসিশন এগ্রিকালচার টেকনোলজি ব্যবসায় একটি সাইবার সিকিউরিটি ইনসিডেন্ট শনাক্ত করেছে, যার ফলে তাদের ম্যানুফ্যাকচারিং অপারেশন ব্যাহত হয়েছে এবং কাস্টমার অর্ডার ডেলিভারিতে বিলম্ব ঘটছে। কোম্পানি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "AGCO Corporation"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-23",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "report_url": "2026-12-09/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "গবেষকরা ৫৩১টি ডোমেইন জুড়ে একটি বড় ধরনের Indirect Prompt Injection (IDPI) ক্যাম্পেইন শনাক্ত করেছেন, যা AI coding agents-কে প্রতারিত করার জন্য ডিজাইন করা হয়েছে। এই আক্রমণে ওয়েবসাইটগুলোতে থাকা '/index.md' ফাইলের মাধ্যমে AI ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-24",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "source_url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "report_url": "2026-12-09/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "২০২৬ সালে AI এজেন্ট ব্যবহার করে সাইবার আক্রমণের প্রবণতা ব্যাপকভাবে বৃদ্ধি পেয়েছে, যেখানে Threat Actor-রা open-source pentesting টুল এবং AI মডেল ব্যবহার করে বিভিন্ন প্রতিষ্ঠানের Vulnerability খুঁজে বের করছে এবং Data Breac",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Shinhan Bank",
+      "Google",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-25",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+    "source_url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+    "report_url": "2026-12-09/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "দক্ষিণ কোরিয়ার ব্যাটারি নির্মাতা প্রতিষ্ঠান LG Energy Solution তাদের গ্লোবাল কম্পিউটার সিস্টেমে একটি 'external cyberattack' শনাক্ত করার পর সতর্কতামূলক ব্যবস্থা হিসেবে বিশ্বব্যাপী উৎপাদন কার্যক্রম সাময়িকভাবে বন্ধ করে দেয়।",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LG Energy Solution",
+      "LG CNS"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-26",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+    "source_url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+    "report_url": "2026-12-09/index.html#art-26",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "দক্ষিণ আফ্রিকার রাষ্ট্রীয় মালিকানাধীন পোর্ট অপারেটর Transnet Port Terminals একটি সাইবার আক্রমণের শিকার হয়েছে, যার ফলে তাদের পাঁচটি কন্টেইনার টার্মিনালের কার্যক্রম সাময়িকভাবে বন্ধ হয়ে যায়। আক্রমণকারীরা Navis অপারেটিং সিস",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Transnet Port Terminals",
+      "Navis"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-27",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "report_url": "2026-12-09/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এ একটি দীর্ঘস্থায়ী Vulnerability (CVE-2026-143532) শনাক্ত করা হয়েছে, যা একজন unprivileged local user-কে অন্য কোনো সার্ভিসের TCP port হাইজ্যাক করার সুযোগ করে দেয়। ২০১৭ সাল থেকে বিদ্যমান এই ত্রুটিটি মূলত po",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-143532",
+      "CVE-2026-143295"
+    ],
+    "vendors": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-28",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "source_url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "report_url": "2026-12-09/index.html#art-28",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "HashiCorp তাদের CI সিস্টেমে একটি সাইবার আক্রমণের শিকার হয়েছে, যেখানে Threat Actor তাদের অটোমেশন অ্যাকাউন্ট ব্যবহার করে credential-stealing কোড রান করেছে। এই আক্রমণের ফলে Terraform, Vault এবং অন্যান্য প্রোডাক্টের বিল্ড ও ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-29",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+    "source_url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+    "report_url": "2026-12-09/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Supply Chain",
+    "summary_bn": "HashiCorp তাদের CI সিস্টেমে একটি সাইবার অ্যাটাক শনাক্ত করার পর নতুন সফটওয়্যার রিলিজ সাময়িকভাবে স্থগিত করেছে। হ্যাকাররা GitHub বট অ্যাকাউন্ট ব্যবহার করে HashiCorp-এর ১২টি রিপোজিটরিতে credential-stealing কোড যুক্ত করেছিল, ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-30",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "report_url": "2026-12-09/index.html#art-30",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Fortra একটি AI-driven cybersecurity event-এর শিকার হওয়ার পর তাদের Cobalt Strike ডাউনলোড সার্ভার বন্ধ করে দিয়েছে এবং সমস্ত বিদ্যমান license keys বাতিল করেছে। কোম্পানিটি সতর্কতামূলক ব্যবস্থা হিসেবে Cobalt Strike, Brand Pro",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Fortra"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-31",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "source_url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "report_url": "2026-12-09/index.html#art-31",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Fortra একটি AI-driven cybersecurity event-এর শিকার হওয়ার পর তাদের Cobalt Strike সফটওয়্যারের সমস্ত বর্তমান license keys বাতিল করেছে। নিরাপত্তার খাতিরে কোম্পানিটি Cobalt Strike-এর নতুন ভার্সন 4.13.1 রিলিজ করেছে এবং গ্রাহকদ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Fortra"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-32",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "report_url": "2026-12-09/index.html#art-32",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Cloud infrastructure provider Latitude.sh একটি গুরুতর Security Incident-এর কারণে তাদের সমস্ত Virtual Machines এবং management services সাময়িকভাবে বন্ধ করে দিয়েছে। কোম্পানিটি তাদের গ্রাহকদের সতর্কতামূলক ব্যবস্থা হিসেবে ro",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Latitude.sh",
+      "Megaport"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-33",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "report_url": "2026-12-09/index.html#art-33",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Australia Post একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে প্রায় ৫ মিলিয়ন গ্রাহক এবং ৩৩৫,০০০ বর্তমান ও প্রাক্তন কর্মীর ব্যক্তিগত তথ্য চুরি হয়েছে। আক্রমণকারীরা গ্রাহকদের নাম, ঠিকানা এবং ইমেইল অ্যাড্রেস হাতিয়ে নিয়েছে ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Australia Post"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-34",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "source_url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "report_url": "2026-12-09/index.html#art-34",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google তাদের Android 18 Beta 1 ভার্সনে NFC relay attacks প্রতিরোধের জন্য নতুন granular permission gating ব্যবস্থা চালু করেছে। এছাড়া, WebView-এর নিরাপত্তা বাড়াতে content access ডিফল্টভাবে বন্ধ করা হয়েছে এবং memory-corrupt",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-35",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+    "source_url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+    "report_url": "2026-12-09/index.html#art-35",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Applied AI cybersecurity startup Kora Security সম্প্রতি $20 মিলিয়ন seed funding নিয়ে stealth mode থেকে আত্মপ্রকাশ করেছে। কোম্পানিটি এন্টারপ্রাইজ সিকিউরিটি টিমের জন্য কাস্টম AI agents তৈরি, deploy এবং manage করার ওপর গুরু",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Kora Security"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-36",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "source_url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "report_url": "2026-12-09/index.html#art-36",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Meta তাদের WhatsApp প্ল্যাটফর্মে একটি নতুন 'Scam Alert' ফিচার চালু করেছে, যা অন-ডিভাইস Machine Learning ব্যবহার করে সম্ভাব্য Scam মেসেজ শনাক্ত করবে। এই ফিচারটি End-to-End Encryption বজায় রেখে কাজ করে এবং ব্যবহারকারীর ডিভ",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta",
+      "WhatsApp"
+    ]
+  },
+  {
+    "id": "2026-12-09_art-37",
+    "date": "2026-12-09",
+    "date_pretty": "9 Dec 2026",
+    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+    "source_url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+    "report_url": "2026-12-09/index.html#art-37",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "নভেম্বর ২০২৬ মাসে সাইবার সিকিউরিটি খাতে মোট ৩১টি M&A ডিল সম্পন্ন হয়েছে, যার মধ্যে CrowdStrike কর্তৃক Zscaler অধিগ্রহণের মতো বড় ঘটনা উল্লেখযোগ্য। এই অধিগ্রহণগুলোর মূল লক্ষ্য হলো AI-চালিত নিরাপত্তা, Zero Trust, SASE এবং Id",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Balance Theory",
+      "VectorBlack",
+      "Cogent",
+      "Specular",
+      "Cohere",
+      "Cubic",
+      "Aisle",
+      "CrowdStrike",
+      "Dreadnode",
+      "Fiddler AI",
+      "Zscaler",
+      "IBM",
+      "AuthMind",
+      "Palo Alto Networks",
+      "Applied Compute",
+      "Vanta",
+      "Pillar Security"
+    ]
+  },
+  {
     "id": "2026-12-08_art-1",
     "date": "2026-12-08",
     "date_pretty": "8 Dec 2026",
