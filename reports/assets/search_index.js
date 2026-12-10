@@ -1,5 +1,756 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-10_art-1",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "source_url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "report_url": "2026-12-10/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Ivanti, SAP এবং WatchGuard তাদের এন্টারপ্রাইজ সফটওয়্যার এবং ফায়ারওয়ালের জন্য বেশ কিছু Critical Vulnerability প্যাচ করেছে। এর মধ্যে তিনটি Vulnerability-এর CVSS স্কোর ১০.০, যা কোনো প্রকার Authentication ছাড়াই Remote Code E",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-126124",
+      "CVE-2026-141275",
+      "CVE-2026-142393",
+      "CVE-2026-120171",
+      "CVE-2026-120164",
+      "CVE-2026-142511"
+    ],
+    "vendors": [
+      "Ivanti",
+      "SAP",
+      "WatchGuard"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-2",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "report_url": "2026-12-10/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Ivanti তাদের IT Service Management (ITSM) প্ল্যাটফর্মে একটি critical severity-র Vulnerability (CVE-2026-126124) শনাক্ত করেছে, যা unauthenticated Threat Actor-দের Remote Code Execution (RCE) করার সুযোগ দেয়। deserializatio",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-126124",
+      "CVE-2026-126125",
+      "CVE-2026-126126",
+      "CVE-2026-126127",
+      "CVE-2026-12744",
+      "CVE-2026-12745",
+      "CVE-2026-111357",
+      "CVE-2026-118527"
+    ],
+    "vendors": [
+      "Ivanti"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-3",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+    "source_url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+    "report_url": "2026-12-10/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Ivanti ITSM-এ একটি সর্বোচ্চ severity-র insecure deserialization Vulnerability (CVE-2026-126124) শনাক্ত হওয়ার একদিন পরেই হ্যাকাররা এটি Exploitation করার চেষ্টা করেছে। Previdian-এর honeypot নেটওয়ার্কে ধরা পড়া এই হামলায় Pow",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-126124",
+      "CVE-2026-12744",
+      "CVE-2026-12745"
+    ],
+    "vendors": [
+      "Ivanti"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-4",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "source_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "report_url": "2026-12-10/index.html#art-4",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি CVE-2026-142748 নামক একটি critical Remote Code Execution Vulnerability শনাক্ত করেছে, যা NemesIIS নামে পরিচিত। এই Vulnerability-টি .NET Framework-এর বিভিন্ন ভার্সনে বিদ্যমান এবং এটি Microsoft IIS-এর মাধ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-5",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "report_url": "2026-12-10/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft IIS এবং ASP.NET-এ NemesIIS (CVE-2026-142748) নামক একটি critical Remote Code Execution Vulnerability শনাক্ত করা হয়েছে। এই Zero-click flaw-এর মাধ্যমে একজন unauthenticated attacker কোনো প্রকার user interaction ছাড়",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Citrix",
+      "Symantec"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-6",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "source_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "report_url": "2026-12-10/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর classic ASP.NET ফ্রেমওয়ার্কে একটি critical Vulnerability (CVE-2026-142748) শনাক্ত করা হয়েছে, যা NemesIIS নামে পরিচিত। এই ত্রুটিটি ব্যবহার করে একজন আক্রমণকারী কোনো প্রকার Authentication ছাড়াই একটি মাত্র HTTP ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-7",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Microsoft 'NemesIIS' Vulnerability Exploited Within Hours of Disclosure",
+    "source_url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+    "report_url": "2026-12-10/index.html#art-7",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর .NET Framework-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability শনাক্ত করা হয়েছে, যা 'NemesIIS' নামে পরিচিত এবং CVE-2026-142748 হিসেবে ট্র্যাক করা হচ্ছে। এটি একটি Code Injection ত্রুটি যা unauthenticated attacker-কে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-8",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "report_url": "2026-12-10/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর classic ASP.NET-এ একটি critical Vulnerability (CVE-2026-142748) শনাক্ত করা হয়েছে, যা NemesIIS নামে পরিচিত। এটি একটি unauthenticated Remote Code Execution ত্রুটি, যার CVSS score ৯.৮। এই Vulnerability-টি .NET ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-9",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+    "source_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+    "report_url": "2026-12-10/index.html#art-9",
+    "source_name": "Cisco Talos",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft ৮ ডিসেম্বর ২০২৬-এ দুটি গুরুত্বপূর্ণ Vulnerability প্রকাশ করেছে, যার মধ্যে NemesIIS (CVE-2026-142748) একটি critical pre-authentication Remote Code Execution (RCE) flaw যা ASP.NET-এ বিদ্যমান। এছাড়া IIS2Bleed (CVE",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-10",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-10/index.html#art-10",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন ছয়টি Vulnerability যুক্ত করেছে, যা বর্তমানে Threat Actor-দের দ্বারা সক্রিয়ভাবে Exploit করা হচ্ছে। এই Vulnerability-গুলোর মধ্যে Meta, Linux Kernel, Cisco, Mi",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-23871",
+      "CVE-2026-52910",
+      "CVE-2026-131530",
+      "CVE-2026-142748",
+      "CVE-2026-144435",
+      "CVE-2026-145717"
+    ],
+    "vendors": [
+      "Meta Platforms",
+      "Linux",
+      "Cisco",
+      "Microsoft",
+      "F5"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-11",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "report_url": "2026-12-10/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "GNU C Library (glibc)-এর একটি দীর্ঘস্থায়ী Vulnerability (CVE-2026-136270) শনাক্ত করা হয়েছে, যা ২০০০ সাল থেকে বিদ্যমান। এই ত্রুটিটি OUTPUT_CHARSET environment variable-এর ভুল ব্যবস্থাপনার কারণে ঘটে, যা একজন local attack",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "vendors": [
+      "Ubuntu",
+      "Debian",
+      "GNU"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-12",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "source_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "report_url": "2026-12-10/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Windows-এর http.sys ড্রাইভারের একটি গুরুতর Vulnerability, যা IIS2Bleed (CVE-2026-145705) নামে পরিচিত, unauthenticated attackers-দের server memory থেকে sensitive data যেমন ASP.NET machineKey চুরি করার সুযোগ দেয়।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-13",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "source_url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "report_url": "2026-12-10/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর HTTP.sys ড্রাইভারের একটি গুরুতর Vulnerability, যা IIS2Bleed নামে পরিচিত, সার্ভারের মেমরি থেকে সংবেদনশীল তথ্য যেমন ASP.NET cryptographic keys ফাঁস করতে পারে। CVE-2026-145705 হিসেবে চিহ্নিত এই ত্রুটিটি HTTP/2 ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-14",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "source_url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "report_url": "2026-12-10/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Social Engineering",
+    "summary_bn": "২০২৬ সালে AI-এর সহায়তায় পরিচালিত Social Engineering আক্রমণগুলো সাইবার নিরাপত্তার ক্ষেত্রে নতুন চ্যালেঞ্জ তৈরি করেছে। Threat Actor-রা এখন আর কেবল সফটওয়্যার Vulnerability-এর ওপর নির্ভর না করে, বরং Phishing, Vishing এবং Dee",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Verizon",
+      "Specops"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-15",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "source_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "report_url": "2026-12-10/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "Caspian Raven নামক একটি Russian state-aligned Threat Actor গ্রুপ মধ্য এশিয়া এবং ককেশাস অঞ্চলের এনার্জি, ডিফেন্স এবং সরকারি সংস্থাকে লক্ষ্য করে একটি Cyber Espionage ক্যাম্পেইন চালাচ্ছে। এই গ্রুপটি প্রাথমিক অ্যাক্সেস পাওয়া",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-16",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "source_url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "report_url": "2026-12-10/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "গবেষকরা Google-এর gVisor স্যান্ডবক্সের চারটি Vulnerability চেইন করে একটি Container Sandbox থেকে বের হয়ে হোস্ট মেশিনে root প্রিভিলেজ পাওয়ার পদ্ধতি আবিষ্কার করেছেন। এই Vulnerability-গুলো systrap এবং DirectFS কম্পোনেন্টে বি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-17",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "source_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "report_url": "2026-12-10/index.html#art-17",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Struvite নামক একটি Threat Actor গ্রুপ TURNTAG নামক একটি নতুন Malware ব্যবহার করে ইন্টারনেটে উন্মুক্ত Rockwell Automation-এর PLC ডিভাইসগুলোকে লক্ষ্যবস্তু করছে। এই Malware-টি কোনো Vulnerability exploit না করেই সরাসরি Indus",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Rockwell Automation",
+      "Allen-Bradley"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-18",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "report_url": "2026-12-10/index.html#art-18",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft ২০২৬ সালের শেষভাগে তাদের বিভিন্ন প্রোডাক্টে ১,৩২৯টি Vulnerability ফিক্স করেছে, যার মধ্যে দুটি Zero-Day Vulnerability বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Vulnerability গুলোর মধ্যে Privilege Escalation",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139934",
+      "CVE-2026-145693",
+      "CVE-2026-135312",
+      "CVE-2026-20961"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-19",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+    "source_url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+    "report_url": "2026-12-10/index.html#art-19",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "২০২৬ সালের শেষ Patch Tuesday-তে Siemens এবং Schneider Electric সহ বেশ কয়েকটি বড় ইন্ডাস্ট্রিয়াল কন্ট্রোল সিস্টেম (ICS) ভেন্ডর তাদের পণ্যে বিদ্যমান একাধিক Vulnerability সমাধানের জন্য নতুন Advisory প্রকাশ করেছে। Siemens তাদ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Siemens",
+      "Schneider Electric",
+      "ABB",
+      "Phoenix Contact",
+      "Hitachi Energy",
+      "Cefaly",
+      "Metz Connect",
+      "Wago",
+      "Wiesemann & Theis",
+      "Harman",
+      "Mettler Toledo",
+      "Lenze"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-20",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+    "source_url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+    "report_url": "2026-12-10/index.html#art-20",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Threat Actor",
+    "summary_bn": "হেলথকেয়ার সেক্টরে Threat Actors এখন Agentic AI ব্যবহার করে অত্যন্ত দ্রুতগতিতে অ্যাটাক সারফেস বিশ্লেষণ করছে এবং Vulnerability খুঁজে বের করছে। এই প্রযুক্তি ব্যবহার করে তারা বড় পরিসরে Social Engineering, অটোমেটেড ডেটা এক্সফ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-10_art-21",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "report_url": "2026-12-10/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "HashiCorp তাদের HCP Terraform ক্লাউড এনভায়রনমেন্টে অননুমোদিত অ্যাক্সেস শনাক্ত করার পর পরিষেবাগুলো সাময়িকভাবে স্থগিত করেছে। এই Security Breach-এর তদন্ত চলছে এবং কোম্পানিটি নিশ্চিত করেছে যে তাদের self-managed বা on-premi",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp",
+      "IBM"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-22",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "source_url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "report_url": "2026-12-10/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "ExtendThemes-এর আটটি WordPress প্লাগইনে একটি গুরুতর Supply Chain Attack শনাক্ত করা হয়েছে, যেখানে Threat Actor-রা রিমোট নোটিফিকেশন ফিড পয়েজনিংয়ের মাধ্যমে ক্ষতিকারক JavaScript কোড ইনজেক্ট করছে। এই Vulnerability-এর ফলে wp-a",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ExtendThemes"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-23",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "source_url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+    "report_url": "2026-12-10/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "ডিসেম্বর ২০২৬ Patch Tuesday উপলক্ষে Adobe, Arista, Fortra, Ivanti, Nvidia এবং WatchGuard তাদের সফটওয়্যারে বিদ্যমান একাধিক Vulnerability সমাধানের জন্য Security Advisory প্রকাশ করেছে। এর মধ্যে Adobe-এর ColdFusion, Ivanti-এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Adobe",
+      "Arista",
+      "Fortra",
+      "Ivanti",
+      "Nvidia",
+      "WatchGuard"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-24",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "source_url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "report_url": "2026-12-10/index.html#art-24",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "Emperador নামক একটি নতুন Ransomware গ্রুপ SystemKiller নামক একটি শক্তিশালী টুল ব্যবহার করছে, যা Microsoft-signed kernel driver ব্যবহার করে বিভিন্ন Security products নিষ্ক্রিয় করে দেয়। এই BYOVD (Bring Your Own Vulnerable ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "CrowdStrike",
+      "SentinelOne",
+      "Sophos",
+      "ESET",
+      "Kaspersky",
+      "McAfee",
+      "Trend Micro",
+      "Bitdefender"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-25",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "source_url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "report_url": "2026-12-10/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "ClickFix ক্যাম্পেইনটি মূলত ক্রিপ্টোকারেন্সি ব্যবহারকারীদের লক্ষ্য করে একটি নতুন ধরনের সাইবার আক্রমণ চালাচ্ছে, যেখানে ভুক্তভোগীদের একটি ভুয়া CAPTCHA-এর মাধ্যমে PowerShell কমান্ড রান করতে প্ররোচিত করা হয়। এই আক্রমণের মাধ্য",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "Brave",
+      "Opera"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-26",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "source_url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+    "report_url": "2026-12-10/index.html#art-26",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Google এবং Mozilla তাদের ব্রাউজার এবং ইমেইল ক্লায়েন্টের জন্য গুরুত্বপূর্ণ সিকিউরিটি আপডেট প্রকাশ করেছে। Chrome 159 এবং Firefox 162-এ মোট ৩৮৭টি Vulnerability সমাধান করা হয়েছে, যার মধ্যে Use-after-free, Buffer overflow, ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Mozilla"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-27",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "report_url": "2026-12-10/index.html#art-27",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "ক্লাউড ইনফ্রাস্ট্রাকচার প্রোভাইডার Latitude.sh একটি সাইবার আক্রমণের শিকার হয়েছে, যার ফলে তাদের ম্যানেজমেন্ট প্ল্যাটফর্ম এবং ভার্চুয়াল মেশিনগুলো ক্ষতিগ্রস্ত হয়েছে। আক্রমণকারীরা কোম্পানির ব্যাক-অফিস ডেটাবেস অ্যাক্সেস করে ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Latitude.sh",
+      "Megaport"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-28",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Australia Post Data Breach Impacts 5.3 Million People",
+    "source_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+    "report_url": "2026-12-10/index.html#art-28",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Australia Post একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ৫.৩ মিলিয়ন গ্রাহক এবং কর্মীর ব্যক্তিগত তথ্য ফাঁস হয়েছে। এই ঘটনায় Threat Actor-রা গ্রাহকদের নাম, ঠিকানা এবং ইমেইল অ্যাড্রেসসহ কর্মীদের বেতন এবং জন্ম ত",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Australia Post"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-29",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "source_url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "report_url": "2026-12-10/index.html#art-29",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "২০২৭ সালের AI-চালিত Penetration Testing-এর প্রবণতা বিশ্লেষণ করে দেখা যায় যে, প্রথাগত বার্ষিক নিরাপত্তা পরীক্ষার পরিবর্তে Continuous Testing এবং Exploitability-ভিত্তিক ঝুঁকি মূল্যায়নের গুরুত্ব বাড়ছে। AI-এর মাধ্যমে দ্রুত V",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "VMware",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-30",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "PSIRT | FortiGuard Labs",
+    "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+    "report_url": "2026-12-10/index.html#art-30",
+    "source_name": "Fortinet PSIRT Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "Fortinet-এর সিস্টেমে একটি Weak Password Recovery Mechanism (CWE-640) Vulnerability শনাক্ত করা হয়েছে। এই ত্রুটির ফলে একজন unauthenticated attacker কোনো প্রকার authentication ছাড়াই ব্যবহারকারীর অ্যাকাউন্টে unauthorized acc",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-31",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "report_url": "2026-12-10/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি Windows 11-এ একটি গুরুতর boot issue সমাধান করেছে, যা মূলত PxHlpa64.sys ড্রাইভারের পুরনো ভার্সনের সাথে Virtualization-Based Security (VBS) ফিচার সক্রিয় থাকার কারণে ঘটেছিল। এই সমস্যার ফলে সিস্টেম boot lo",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Adobe",
+      "Roxio",
+      "Corel",
+      "Sonic"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-32",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "source_url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+    "report_url": "2026-12-10/index.html#art-32",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "জার্মান রিইন্স্যুরেন্স জায়ান্ট Munich Re এবং এর সহযোগী প্রতিষ্ঠান ERGO ও MEAG সম্প্রতি একটি সাইবার আক্রমণের শিকার হয়েছে। সতর্কতামূলক ব্যবস্থা হিসেবে কোম্পানিটি তাদের সমস্ত ইন্টারনেট-ফেসিং সিস্টেম অফলাইনে নিয়ে যায়, যার ফল",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Munich Re Group",
+      "ERGO",
+      "MEAG"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-33",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+    "source_url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+    "report_url": "2026-12-10/index.html#art-33",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "সাইবার সিকিউরিটি কোম্পানি Fortra তাদের Cobalt Strike সফটওয়্যারের সমস্ত বিদ্যমান লাইসেন্স কি (license keys) বাতিল করেছে। একটি রহস্যময় 'AI-driven cybersecurity event'-এর কারণে কোম্পানিটি এই পদক্ষেপ নিয়েছে। যদিও Fortra দাব",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Fortra"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-34",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "source_url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "report_url": "2026-12-10/index.html#art-34",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Anthropic তাদের Claude AI মডেলের ব্যবহারের ওপর নতুন বিধিনিষেধ আরোপ করেছে, যাতে এই মডেল ব্যবহার করে প্রচলিত Cryptography বা এনক্রিপশন অ্যালগরিদম ভাঙার কোনো নতুন পদ্ধতি তৈরি করা না যায়। সাম্প্রতিক গবেষণায় দেখা গেছে যে, Ant",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-10_art-35",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "The Hidden Cost of Bias in Cybersecurity",
+    "source_url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+    "report_url": "2026-12-10/index.html#art-35",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি সাইবার সিকিউরিটি প্রোগ্রামে 'media bias' বা পক্ষপাতিত্বের নেতিবাচক প্রভাব নিয়ে আলোচনা করে। লেখক যুক্তি দিয়েছেন যে, সিকিউরিটি অপারেশন এবং রিস্ক ম্যানেজমেন্টের ক্ষেত্রে সঠিক ও নিরপেক্ষ তথ্যের অভাব একটি বড় ঝুঁকি",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-10_art-36",
+    "date": "2026-12-10",
+    "date_pretty": "10 Dec 2026",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+    "report_url": "2026-12-10/index.html#art-36",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft অক্টোবর ২০২৬-এর Windows updates-এর পর থেকে SQL Server-এ উদ্ভূত পারফরম্যান্স এবং স্ট্যাবিলিটি সংক্রান্ত সমস্যা সমাধান করেছে। এই সমস্যাটি মূলত OLE DB providers ব্যবহার করে external databases-এর সাথে সংযুক্ত SQL S",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Oracle",
+      "PostgreSQL"
+    ]
+  },
+  {
     "id": "2026-12-09_art-1",
     "date": "2026-12-09",
     "date_pretty": "9 Dec 2026",
