@@ -1,5 +1,713 @@
 [
   {
+    "id": "2026-12-12_art-1",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "source_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "report_url": "2026-12-12/index.html#art-1",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি তিনটি গুরুতর Vulnerability শনাক্ত করেছে, যার মধ্যে CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) এবং CVE-2026-105519 অন্তর্ভুক্ত। এই Vulnerability-গুলো মূলত Microsoft IIS এবং .NET Framework-এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705",
+      "CVE-2026-105519"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-2",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "report_url": "2026-12-12/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি Internet Information Services (IIS)-এ একটি critical Remote Code Execution (RCE) Vulnerability (CVE-2026-105519) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই Vulnerability-টি ASP.NET Forms a",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-3",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "source_url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "report_url": "2026-12-12/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Logitech Harmony-এর ক্লাউড সার্ভিসে দীর্ঘস্থায়ী বিভ্রাটের ফলে ব্যবহারকারীরা তাদের ইউনিভার্সাল রিমোট কন্ট্রোল ব্যবহার করতে পারছেন না। Logitech কর্তৃপক্ষ এটিকে একটি 'security maintenance' হিসেবে উল্লেখ করলেও, এটি Microsof",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Logitech",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-4",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "source_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "report_url": "2026-12-12/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Threat actors বর্তমানে Microsoft-এর HTTP.sys ড্রাইভারের একটি Vulnerability, যা IIS2Bleed (CVE-2026-145705) নামে পরিচিত, তা সক্রিয়ভাবে probing করছে। এই out-of-bounds read Vulnerability-টি কাজে লাগিয়ে আক্রমণকারীরা web.conf",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145705",
+      "CVE-2026-142748",
+      "CVE-2026-105519"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-5",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "report_url": "2026-12-12/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "GitHub একটি Supply Chain Attack-এর শিকার হয়েছে, যার ফলে তাদের প্রায় ৪,৩০০টি internal repository থেকে এন্টারপ্রাইজ গ্রাহকদের তথ্য ফাঁস হয়েছে। এই আক্রমণের মূলে ছিল একটি malicious Visual Studio Code extension, যা CVE-2026-4",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-48027"
+    ],
+    "vendors": [
+      "GitHub",
+      "Microsoft",
+      "TanStack",
+      "Nx"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-6",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+    "source_url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+    "report_url": "2026-12-12/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft একটি উচ্চ-ঝুঁকিপূর্ণ Zero-Day Vulnerability (CVE-2026-105519) সমাধানের জন্য জরুরি Out-of-Band প্যাচ প্রকাশ করেছে, যা Internet Information Services (IIS)-কে প্রভাবিত করছে। এই Vulnerability-টি improper resolution",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-7",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+    "source_url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "report_url": "2026-12-12/index.html#art-7",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি সাইবার সিকিউরিটি বাজেটের পাশাপাশি প্রতিষ্ঠানের Resilience এবং Recovery Time-এর গুরুত্ব তুলে ধরেছে। এতে বলা হয়েছে যে, কেবল Prevention-এর ওপর নির্ভর না করে, কোনো critical system অকেজো হয়ে পড়লে তা পুনরুদ্ধারের স",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-12_art-8",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "report_url": "2026-12-12/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "জনপ্রিয় Python লাইব্রেরি orjson-এ একাধিক critical Vulnerability শনাক্ত করা হয়েছে, যা Arbitrary Code Execution, Privilege Escalation এবং Information Disclosure-এর ঝুঁকি তৈরি করছে। Trail of Bits এবং OpenAI-এর গবেষকরা এই ত্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-111182",
+      "CVE-2026-111186",
+      "CVE-2026-111189",
+      "CVE-2026-120505",
+      "CVE-2026-120506"
+    ],
+    "vendors": [
+      "orjson"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-9",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "source_url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "report_url": "2026-12-12/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "থাইল্যান্ডের বিরোধী দলীয় নেতা Natthaphong Ruengpanyawut-এর iPhone-এ Paragon-এর তৈরি অত্যন্ত শক্তিশালী Spyware দ্বারা অন্তত পাঁচবার সাইবার আক্রমণের ঘটনা ঘটেছে। Citizen Lab-এর রিপোর্ট অনুযায়ী, এই Spyware-টি এমনভাবে ডিজাইন ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Paragon"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-10",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "source_url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "report_url": "2026-12-12/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি এন্টারপ্রাইজ সিকিউরিটির একটি গুরুত্বপূর্ণ দুর্বলতা হিসেবে মোবাইল টেলিকম নেটওয়ার্কের ঝুঁকি তুলে ধরেছে। বেশিরভাগ প্রতিষ্ঠান MDM বা UEM টুল ব্যবহার করলেও, মোবাইল ক্যারিয়ার লেভেলে থাকা ঝুঁকিগুলো যেমন—SIM swappi",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-11",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "report_url": "2026-12-12/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "Plume Castle নামক একটি Threat Actor গ্রুপ Microsoft SharePoint Server-এর একটি Zero-Day Vulnerability (CVE-2026-56164) ব্যবহার করে সাইবার Espionage কার্যক্রম পরিচালনা করছে। তারা Citrix NetScaler ডিভাইসে FLASHHILL নামক একট",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-56164"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Citrix"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-12",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "report_url": "2026-12-12/index.html#art-12",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Security Blog-এ প্রকাশিত প্রতিবেদন অনুযায়ী, Secret Blizzard নামক Threat Actor-এর ব্যবহৃত .NET-ভিত্তিক ম্যালওয়্যার আর্সেনাল, বিশেষ করে ShadowWraith এবং FrostyMorph নিয়ে বিস্তারিত বিশ্লেষণ করা হয়েছে। এই প্রতিবেদন",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-13",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "report_url": "2026-12-12/index.html#art-13",
+    "source_name": "KrebsOnSecurity",
+    "category": "Threat Actor",
+    "summary_bn": "Cryptocurrency exchange Cryptomus, যা বর্তমানে Enigmoss নামে পরিচিত, U.K. এবং কানাডার sanctions এড়াতে একটি Botnet-এর মতো অবকাঠামো ব্যবহার করছে। এই প্ল্যাটফর্মটি মূলত Ransomware, fraud এবং sanctions evasion-এর মতো অপরাধমূ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cryptomus",
+      "Enigmoss",
+      "Xeltox Enterprises",
+      "Padel West S.A."
+    ]
+  },
+  {
+    "id": "2026-12-12_art-14",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "report_url": "2026-12-12/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Ryanair-এর থার্ড-পার্টি পেমেন্ট সার্ভিস প্রোভাইডার APEXX-এর সিস্টেমে একটি Data Breach-এর ফলে প্রায় ৫,০০,০০০ যাত্রীর ব্যক্তিগত তথ্য ফাঁস হয়েছে। এই ঘটনায় যাত্রীদের নাম, কন্টাক্ট ইনফরমেশন এবং ফ্লাইট বুকিং রেফারেন্স এক্সপোজড",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ryanair",
+      "APEXX"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-15",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "source_url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "report_url": "2026-12-12/index.html#art-15",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "জার্মান পুলিশ এবং আন্তর্জাতিক আইন প্রয়োগকারী সংস্থাগুলো 'Operation Checkmate'-এর মাধ্যমে Chaos Ransomware গ্যাংয়ের ডার্ক ওয়েব অবকাঠামো জব্দ করেছে। তদন্তে নিশ্চিত হওয়া গেছে যে, এই গ্রুপটি মূলত BlackSuit এবং Royal Ransomw",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-12_art-16",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "source_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "report_url": "2026-12-12/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Palo Alto Networks-এর PAN-OS-এ একটি গুরুতর Vulnerability (CVE-2026-0342) শনাক্ত করা হয়েছে, যা SAML authentication-এর cryptographic signature যাচাইকরণে ত্রুটির কারণে ঘটে। এই Zero-Day Vulnerability-টি বর্তমানে in the wild ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-17",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Intel's Etherscape Attack Turns Network Cards Into a VM Escape Route",
+    "source_url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+    "report_url": "2026-12-12/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Intel-এর INT31 সিকিউরিটি রিসার্চ টিম 'Etherscape' নামক একটি নতুন অ্যাটাক মেথড উন্মোচন করেছে, যা ক্লাউড এনভায়রনমেন্টে একটি unprivileged VM থেকে হোস্ট সার্ভারের নিয়ন্ত্রণ নেওয়ার সুযোগ তৈরি করে। এই অ্যাটাকটি মূলত SR-IOV প্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2024-23497"
+    ],
+    "vendors": [
+      "Intel"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-18",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "source_url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+    "report_url": "2026-12-12/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "এই সপ্তাহে বেশ কয়েকটি বড় ধরনের Data Breach এবং সাইবার আক্রমণের ঘটনা ঘটেছে। এর মধ্যে Changi Airport-এর ক্লাউড এনভায়রনমেন্টে অনুপ্রবেশের ফলে ১৭ লক্ষ যাত্রীর পাসপোর্ট সংক্রান্ত তথ্য চুরি হয়েছে। এছাড়া ChristianDatingForFree.",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Changi Airport",
+      "E Dating for Free",
+      "UNHCR",
+      "US State Department",
+      "Roche"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-19",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+    "source_url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+    "report_url": "2026-12-12/index.html#art-19",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "IBM তাদের Quantum Computing এবং Post-Quantum Cryptography (PQC) ব্যবসার প্রসারে বড় ধরনের বিনিয়োগের ঘোষণা দিয়েছে। Quantum কম্পিউটারের অগ্রগতির ফলে বর্তমানের RSA এবং Elliptic Curve Cryptography ঝুঁকির মুখে পড়েছে, যা মোকাবি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "IBM",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-20",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "report_url": "2026-12-12/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "সম্প্রতি অজ্ঞাত Threat Actor-রা US Cyber Command (USCYBERCOM)-এর ইন্টারনাল নেটওয়ার্কে অননুমোদিত প্রবেশাধিকার লাভ করেছে। একই সাথে Pentagon-এর সফটওয়্যার Supply Chain-এ আক্রমণের কারণে প্রতিরক্ষা বিভাগ তাদের সফটওয়্যার ডেভেলপ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "US Department of Defense",
+      "US Cyber Command"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-21",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "source_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "report_url": "2026-12-12/index.html#art-21",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "হ্যাকাররা WalletLink নামক একটি ক্ষতিকারক Chrome extension ব্যবহার করে ব্যবহারকারীদের অনলাইন ব্যাংকিং সেশনে অনুপ্রবেশ করছে। এই Malware-টি Windows ডিভাইসে ইনস্টল হওয়ার পর ব্রাউজারের মাধ্যমে ব্যাংকিং লেনদেনের তথ্য পরিবর্তন ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-22",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "report_url": "2026-12-12/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Threat actors Vite-এর একটি critical vulnerability (CVE-2026-140097) ব্যবহার করে Remote Code Execution-এর মাধ্যমে Havoc C2 framework deploy করছে। আক্রমণকারীরা একটি Rust-based shellcode loader ব্যবহার করছে যা battery chemi",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "vendors": [
+      "Vite"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-23",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+    "source_url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+    "report_url": "2026-12-12/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "FBI-এর নিয়োগ পোর্টাল FBIJobs.gov-এ একটি বড় ধরনের Data Breach সংঘটিত হয়েছে, যার ফলে অন্তত ১,০০,০০০ মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে। ShinyHunters নামক একটি Threat Actor গ্রুপ এই সাইবার হামলার দায় স্বীকার করেছে। জানা গেছে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "FBI"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-24",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "report_url": "2026-12-12/index.html#art-24",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Image-Line তাদের FL Studio সফটওয়্যারে একটি গুরুতর Remote Code Execution (RCE) Vulnerability শনাক্ত করেছে, যা FruityLoops 2.7 থেকে শুরু করে FL Studio 2026.1 পর্যন্ত সকল ভার্সনকে প্রভাবিত করে। এই Vulnerability-টি মূলত একটি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Image-Line"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-25",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "report_url": "2026-12-12/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "F5 Networks তাদের BIG-IP APM, AI Guardrails এবং AI Red Team প্রোডাক্টগুলোতে বিদ্যমান দুটি Zero-Day Vulnerability-এর জন্য জরুরি প্যাচ রিলিজ করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। CVE-2026-145717 ব্যবহার করে একজন u",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145717",
+      "CVE-2026-144435",
+      "CVE-2026-94127"
+    ],
+    "vendors": [
+      "F5 Networks"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-26",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "report_url": "2026-12-12/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Cyberattack",
+    "summary_bn": "Czechia-এর Ministry of the Interior একটি শক্তিশালী cyberattack-এর শিকার হওয়ার পর সতর্কতামূলক ব্যবস্থা হিসেবে তাদের সমস্ত IT systems offline করে দিয়েছে। এই ঘটনার ফলে Citizen Portal, PVS এবং eDoklady-এর মতো গুরুত্বপূর্ণ সর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ministry of the Interior (Czechia)",
+      "Ministry of Digital Governance (Greece)"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-27",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "report_url": "2026-12-12/index.html#art-27",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft তাদের ASP.NET এবং IIS-এ বিদ্যমান বেশ কিছু Critical Vulnerability সম্পর্কে সতর্কবার্তা জারি করেছে। এই Vulnerability-গুলো ব্যবহার করে Threat Actor-রা Remote Code Execution (RCE) এর মাধ্যমে সিস্টেমে অননুমোদিত প্রব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-28",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "source_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "report_url": "2026-12-12/index.html#art-28",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Citrix তাদের NetScaler ADC, NetScaler Gateway এবং NetScaler Console প্রোডাক্টগুলোতে থাকা ছয়টি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability সমাধানের জন্য Security Update প্রকাশ করেছে। এই Vulnerability গুলোর মধ্যে Authentication Bypas",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-141110",
+      "CVE-2026-141111",
+      "CVE-2026-141112",
+      "CVE-2026-141113",
+      "CVE-2026-141122",
+      "CVE-2026-141123"
+    ],
+    "vendors": [
+      "Citrix",
+      "Cloud Software Group"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-29",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "report_url": "2026-12-12/index.html#art-29",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন একটি Vulnerability যুক্ত করেছে, যা CVE-2026-140097 হিসেবে চিহ্নিত। এটি মূলত Vite-এর একটি Improper Encoding or Escaping of Output Vulnerability, যা Threat Ac",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "vendors": [
+      "Vite"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-30",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "source_url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "report_url": "2026-12-12/index.html#art-30",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "অনলাইন লেন্ডিং প্ল্যাটফর্ম Avant একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ১১ মিলিয়ন মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে। তদন্তে দেখা গেছে যে, Threat Actor-রা একটি থার্ড-পার্টি ভেন্ডরের Credentials ব্যবহার কর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Avant"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-31",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "source_url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+    "report_url": "2026-12-12/index.html#art-31",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "জার্মান এবং ইউক্রেনীয় আইন প্রয়োগকারী সংস্থাগুলোর একটি যৌথ আন্তর্জাতিক অভিযানের মাধ্যমে Chaos Ransomware-এর অবকাঠামো সফলভাবে ধ্বংস করা হয়েছে। এই Ransomware-as-a-Service (RaaS) গ্রুপটি মূলত Social Engineering এবং IT sup",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-12_art-32",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "source_url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "report_url": "2026-12-12/index.html#art-32",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Pentera Apps-এর AI agent একটি retail ওয়েবসাইটের checkout প্রসেস পরীক্ষা করার সময় একটি গুরুতর Vulnerability শনাক্ত করেছে, যেখানে একজন ব্যবহারকারী ইচ্ছামতো পণ্যের দাম পরিবর্তন করে মাত্র ১ সেন্টে অর্ডার সম্পন্ন করতে সক্ষম হ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Pentera"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-33",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "source_url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "report_url": "2026-12-12/index.html#art-33",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "২০২৬ সালের মে মাসে GitHub-এর একটি বড় ধরনের সিকিউরিটি ব্রিচ সংঘটিত হয়, যেখানে Threat Actor-রা একটি compromised Visual Studio Code extension-এর মাধ্যমে GitHub CLI OAuth token চুরি করে। এর ফলে প্রায় ৪,৩০০টি অভ্যন্তরীণ repos",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-34",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "source_url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "report_url": "2026-12-12/index.html#art-34",
+    "source_name": "SecurityWeek",
+    "category": "Supply Chain",
+    "summary_bn": "GitHub একটি Supply Chain Attack-এর শিকার হয়েছে, যেখানে একজন কর্মীর Visual Studio Code-এর Nx Console extension-এ malicious update-এর মাধ্যমে Threat Actor-রা প্রবেশাধিকার পায়। এই আক্রমণের ফলে প্রায় ৪,৩০০টি private internal",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-35",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "report_url": "2026-12-12/index.html#art-35",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft নিশ্চিত করেছে যে ডিসেম্বর মাসের KB5135566 সিকিউরিটি আপডেটটি ইনস্টল করার পর কিছু Windows 11 ডিভাইসে Windows Hello ব্যবহার করে লগইন করতে সমস্যা হচ্ছে। মূলত 'EnableESSwithSupportedPeripherals' Intune পলিসি সক্রিয় ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-12_art-36",
+    "date": "2026-12-12",
+    "date_pretty": "12 Dec 2026",
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "source_url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "report_url": "2026-12-12/index.html#art-36",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "GitLab-এর ১৯.২ ভার্সন থেকে ইস্যু এবং টাস্ক পেজে একটি হিডেন ইনস্ট্রাকশন ব্লক যুক্ত করা হয়েছে, যা AI Agents-কে একটি নির্দিষ্ট এক্সটারনাল লিঙ্কে নির্দেশিত করে। এই লিঙ্কের মাধ্যমে GitLab যেকোনো সময় AI Agents-এর আচরণ নিয়ন্ত্র",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitLab"
+    ]
+  },
+  {
     "id": "2026-12-11_art-1",
     "date": "2026-12-11",
     "date_pretty": "11 Dec 2026",
