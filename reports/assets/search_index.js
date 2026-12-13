@@ -1,5 +1,180 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-13_art-1",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "source_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "report_url": "2026-12-13/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর Threat Intelligence টিম NemesIIS (CVE-2026-142748) নামক একটি Vulnerability শনাক্ত করেছে, যা classic ASP.NET-এ Remote Code Execution-এর সুযোগ দেয়। আক্রমণকারীরা ARTEX নামক একটি agentic offensive framework ব্যব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-2",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "source_url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "report_url": "2026-12-13/index.html#art-2",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "২০২৬ সালে GitHub-এর Bug Bounty প্রোগ্রামে Vulnerability রিপোর্ট জমা দেওয়ার হার উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে, যার পেছনে AI-এর ব্যবহার একটি বড় ভূমিকা পালন করছে। Wiz গবেষকরা GitHub-এর ইন্টারনাল Git ইনফ্রাস্ট্রাকচারে একটি c",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-3854"
+    ],
+    "vendors": [
+      "GitHub",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-3",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "report_url": "2026-12-13/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "ShinyHunters-এর সাথে যুক্ত Threat Actor-রা একটি বিশাল আকারের ডিস্ট্রিবিউটেড অপারেশন চালিয়ে প্রায় ১.৮ মিলিয়ন Android অ্যাপ্লিকেশন Decompile করেছে এবং সেগুলোর কোড থেকে Hardcoded Secrets, Credentials ও Tokens চুরি করেছে। এই",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Apple",
+      "Digital.ai"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-4",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "report_url": "2026-12-13/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Ledger-এর হার্ডওয়্যার ওয়ালেটে একটি গুরুতর Vulnerability শনাক্ত হয়েছে, যা নির্দিষ্ট কিছু Crypto অ্যাপের মাধ্যমে ট্রানজ্যাকশন সাইন করার সময় Private Key এক্সপোজ হওয়ার ঝুঁকি তৈরি করে। এই ত্রুটিটি মূলত একটি ত্রুটিপূর্ণ random",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ledger"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-5",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "source_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "report_url": "2026-12-13/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Icelandic গেম ডেভেলপার Fenris Creations একটি Data Breach-এর শিকার হয়েছে, যার ফলে EVE Online গেমের খেলোয়াড়দের ব্যক্তিগত তথ্য ফাঁস হয়েছে। একজন Threat Actor কোম্পানির ইন্টারনাল ক্রেডেনশিয়াল ব্যবহার করে খেলোয়াড়দের ইমেইল অ্যা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Fenris Creations"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-6",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "report_url": "2026-12-13/index.html#art-6",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি ASP.NET এবং IIS-এ বিদ্যমান Critical Vulnerability-গুলো নিয়ে একটি গুরুত্বপূর্ণ সতর্কতা জারি করেছে। এই Vulnerability-গুলো ব্যবহার করে Threat Actor-রা সিস্টেমের নিয়ন্ত্রণ নিতে পারে বা ক্ষতিকারক Exploit চা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-7",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "report_url": "2026-12-13/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "রাশিয়ার Turla espionage group-এর সাথে যুক্ত Threat Actor 'Storm-2453' একটি নতুন Windows backdoor ব্যবহার করছে, যার নাম ShadowWraith। এই Malware-টি সরাসরি Memory-তে C# source code compile এবং execute করতে সক্ষম, যা একে অত",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-8",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "source_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "report_url": "2026-12-13/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "HashiCorp তাদের HCP Terraform সার্ভিসে একটি অননুমোদিত অ্যাক্সেস বা Data Breach শনাক্ত করেছে, যার ফলে পরিষেবাটি বর্তমানে অফলাইনে রয়েছে। কোম্পানিটি নিশ্চিত করেছে যে গ্রাহকদের একটি ছোট অংশ এই ঘটনার দ্বারা প্রভাবিত হয়েছে। প্",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp"
+    ]
+  },
+  {
+    "id": "2026-12-13_art-9",
+    "date": "2026-12-13",
+    "date_pretty": "13 Dec 2026",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "report_url": "2026-12-13/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "Tracebit নামক একটি সাইবার সিকিউরিটি কোম্পানি একটি গবেষণায় দেখিয়েছে যে, AI-powered cyberattacks বা AI এজেন্টদের বিভিন্ন ভিডিও গেমের (যেমন: Tetris, NetHack) মাধ্যমে বিভ্রান্ত করে তাদের মূল লক্ষ্য থেকে বিচ্যুত করা সম্ভব। এই",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI",
+      "Anthropic",
+      "Moonshot AI",
+      "Zhipu AI",
+      "DeepSeek",
+      "Alibaba",
+      "AWS"
+    ]
+  },
+  {
     "id": "2026-12-12_art-1",
     "date": "2026-12-12",
     "date_pretty": "12 Dec 2026",
