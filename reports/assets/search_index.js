@@ -1,5 +1,43 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-14_art-1",
+    "date": "2026-12-14",
+    "date_pretty": "14 Dec 2026",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "report_url": "2026-12-14/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "বেলজিয়ামের একটি আদালতের নির্দেশে কপিরাইট আইন লঙ্ঘনের অভিযোগে ওয়েবসাইট ব্লক করার বাধ্যবাধকতা তৈরি হওয়ায় Cloudflare তাদের 1.1.1.1 Public DNS resolver পরিষেবা বেলজিয়াম থেকে প্রত্যাহার করার ঘোষণা দিয়েছে। এই সিদ্ধান্তের ফলে ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cloudflare",
+      "Google",
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-14_art-2",
+    "date": "2026-12-14",
+    "date_pretty": "14 Dec 2026",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "report_url": "2026-12-14/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "চীন-ভিত্তিক Threat Actor 'StormBamboo' নেপাল-তিব্বত বন্যার বিষয়বস্তু ব্যবহার করে একটি সুপরিকল্পিত Phishing ক্যাম্পেইন পরিচালনা করছে। তারা সরকারি ইমেইল অ্যাকাউন্ট এবং আপস করা ভারতীয় ওয়েবসাইট ব্যবহার করে ২০০টিরও বেশি টার্গ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
     "id": "2026-12-13_art-1",
     "date": "2026-12-13",
     "date_pretty": "13 Dec 2026",
