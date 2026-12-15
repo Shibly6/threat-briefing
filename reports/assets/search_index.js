@@ -1,5 +1,679 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-15_art-1",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "report_url": "2026-12-15/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Mitel তাদের MiCollab এবং MiVoice Business Solution Virtual Instance (MiVB SVI) সিস্টেমে বিদ্যমান গুরুতর Vulnerability-এর জন্য একটি আপডেট করা hardening script প্রকাশ করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই Vulne",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-133275",
+      "CVE-2026-133303",
+      "CVE-2026-133311",
+      "CVE-2026-133323",
+      "CVE-2026-133324"
+    ],
+    "vendors": [
+      "Mitel"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-2",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "source_url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "report_url": "2026-12-15/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "এই সপ্তাহে সাইবার নিরাপত্তা জগতে বেশ কিছু গুরুত্বপূর্ণ ঘটনা ঘটেছে, যার মধ্যে Microsoft-এর IIS সার্ভারে তিনটি নতুন Vulnerability (CVE-2026-105519, CVE-2026-145705, CVE-2026-142748) শনাক্ত হয়েছে, যা বর্তমানে সক্রিয়ভাবে Exp",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-145705",
+      "CVE-2026-142748",
+      "CVE-2026-140097"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Vite",
+      "GitHub",
+      "Apple",
+      "Paragon"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-3",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+    "source_url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+    "report_url": "2026-12-15/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft .NET Framework-এ আবিষ্কৃত একটি গুরুতর Vulnerability, যা NemesIIS নামে পরিচিত (CVE-2026-142748), ব্যবহার করে মার্কিন সরকারি সার্ভারগুলোতে ব্যাপক আকারে সাইবার আক্রমণ চালানো হচ্ছে। একজন Chinese-speaking Threat Act",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-4",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "source_url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "report_url": "2026-12-15/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Etherscan তাদের সার্ভারে একটি নিরাপত্তা লঙ্ঘনের কথা স্বীকার করেছে, যেখানে Microsoft ASP.NET এবং IIS-এর দুটি গুরুতর Vulnerability (NemesIIS এবং IIS2Bleed) ব্যবহার করে আক্রমণ চালানো হয়েছে। CVE-2026-142748 এবং CVE-2026-1457",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-5",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "source_url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+    "report_url": "2026-12-15/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Vite ফ্রেমওয়ার্কে একটি critical-severity Vulnerability (CVE-2026-140097) শনাক্ত করা হয়েছে, যা improper output encoding বা escaping-এর কারণে Remote Code Execution (RCE) ঘটাতে সক্ষম। এই Vulnerability-টি ব্যবহার করে Threat ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "vendors": [
+      "Vite"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-6",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "source_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "report_url": "2026-12-15/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Threat actors বর্তমানে CVE-2026-140097 নামক একটি critical Vulnerability ব্যবহার করে Vite dev server-এ আক্রমণ চালাচ্ছে। এই Exploitation-এর মাধ্যমে আক্রমণকারীরা একটি malicious implant স্থাপন করছে যা Anthropic Claude Code, ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "vendors": [
+      "Vite",
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "Amazon",
+      "Kubernetes",
+      "n8n"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-7",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "report_url": "2026-12-15/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Python-এর জনপ্রিয় লাইব্রেরি fastcore-এ একটি critical Path Traversal Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-65320 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-টি fastcore.xtras মডিউলের archive extraction utility-তে বিদ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-65320"
+    ],
+    "vendors": [
+      "fast.ai"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-8",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+    "source_url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+    "report_url": "2026-12-15/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "মরক্কোর কর্তৃপক্ষ Kazu Ransomware গ্রুপের সাথে জড়িত সন্দেহে একজন ব্যক্তিকে গ্রেপ্তার করেছে। এই Threat Actor গ্রুপটি মূলত compromised credentials, exposed remote services এবং vulnerable web applications ব্যবহার করে সিস্টে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Manage My Health"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-9",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "source_url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "report_url": "2026-12-15/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "Amnesty International এবং Lighthouse Reports-এর একটি তদন্তে উঠে এসেছে যে, U.S. ভিত্তিক নিরাপত্তা সংস্থা Kryptos Logic, Intellexa-এর Predator spyware-এর জন্য Zero-Day exploit সরবরাহ করত। ২০২১ থেকে ২০২৪ সাল পর্যন্ত এই সম্প",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Google",
+      "Intellexa",
+      "Kryptos Logic"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-10",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "source_url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "report_url": "2026-12-15/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Ransomware",
+    "summary_bn": "আন্তর্জাতিক আইন প্রয়োগকারী সংস্থাগুলোর একটি সমন্বিত অভিযানের মাধ্যমে কুখ্যাত Ransomware গ্রুপ Akira-এর বিশাল অবকাঠামো ধ্বংস করা হয়েছে। 'Dystopia' নামক এই অপারেশনে ৩০০টিরও বেশি সার্ভার ও ডোমেইন জব্দ করা হয়েছে এবং প্রায",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-15_art-11",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "PSIRT | FortiGuard Labs",
+    "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+    "report_url": "2026-12-15/index.html#art-11",
+    "source_name": "Fortinet PSIRT Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "OpenSSH-এর ১০.৬p২-এর পূর্ববর্তী ভার্সনগুলোতে একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা musl libc এবং PAM ব্যবহার না করা Linux সিস্টেমে Password Authentication Bypass-এর সুযোগ তৈরি করে। এই ত্রুটির ফলে নির্দিষ্ট কনফিগ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-123158"
+    ],
+    "vendors": [
+      "OpenSSH",
+      "Fortinet",
+      "Linksys"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-12",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "source_url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "report_url": "2026-12-15/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Threat actors Zotero-mcp-server-এর GitHub release infrastructure এবং maintainer-এর credentials ব্যবহার করে একটি Supply Chain Attack চালিয়েছে। এই আক্রমণের মাধ্যমে Python package-টির ০.১৮.১ ভার্সনে একটি Malware downloader ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Zotero"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-13",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "source_url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "report_url": "2026-12-15/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "Mailbird-এর অফিসিয়াল ইনস্টলার এবং আপডেট প্যাকেজে একটি Supply-chain attack-এর মাধ্যমে Malware ইনজেক্ট করা হয়েছে, যা আক্রান্ত Windows সিস্টেমে Threat Actor-দের Remote Access প্রদান করে। Mailbird Next version 4.38.2-এর নির্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mailbird"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-14",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "report_url": "2026-12-15/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft 365-এ SoftSeal নামক একটি Vulnerability শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা ১০০টিরও বেশি ব্র্যান্ডের নামে Phishing ইমেইল পাঠাতে সক্ষম হয়েছিল। এই Attack-এর মাধ্যমে হ্যাকাররা Microsoft-এর নিজস্ব SPF, ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-15",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "report_url": "2026-12-15/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft 365-এর একটি Vulnerability ব্যবহার করে Threat Actor-রা ১০০টিরও বেশি নামী ব্র্যান্ডের পরিচয় নকল করে Phishing ইমেইল পাঠাচ্ছিল। SoftSeal নামে পরিচিত এই ক্যাম্পেইনে আক্রমণকারীরা Microsoft-এর নিজস্ব ইনফ্রাস্ট্রাকচার ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-16",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+    "source_url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+    "report_url": "2026-12-15/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "মার্কিন মেডিকেল ইমেজিং জায়ান্ট RadNet সাম্প্রতিক তিন মাসে একাধিক Cybersecurity Incident-এর শিকার হয়েছে, যার ফলে রোগীদের সংবেদনশীল Data Exposure এবং ক্লিনিক্যাল কার্যক্রমে বিঘ্ন ঘটেছে। অক্টোবর মাসে eRAD সফটওয়্যারের একটি V",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "RadNet",
+      "DeepHealth"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-17",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "MedCom Solutions Data Breach Affects 500,000 People",
+    "source_url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+    "report_url": "2026-12-15/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Healthcare software provider MedCom Solutions একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ৫,০৩,৭৭৯ জন ব্যক্তির সংবেদনশীল তথ্য ফাঁস হয়েছে। সেপ্টেম্বর ২০২৫-এ Expedient Data Center-এর সার্ভারে Threat Actor-দের অ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "MedCom Solutions",
+      "Expedient Data Center",
+      "Continental Broadband Pennsylvania"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-18",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "report_url": "2026-12-15/index.html#art-18",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "Popup Maker WordPress plugin-এর অফিসিয়াল নোটিফিকেশন ফিড হ্যাক করে হ্যাকাররা একটি Supply-chain attack চালিয়েছে। আক্রমণকারীরা এই ফিড ব্যবহার করে ক্ষতিকারক JavaScript ইনজেক্ট করেছে, যা WordPress অ্যাডমিনিস্ট্রেটরদের ড্যাশবো",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Popup Maker"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-19",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+    "source_url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+    "report_url": "2026-12-15/index.html#art-19",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Ransomware",
+    "summary_bn": "Booba Project বা Booba Team নামক একটি নতুন Ransomware গ্রুপ বর্তমানে Healthcare এবং সরকারি খাতের ওপর আক্রমণ চালাচ্ছে। ২০২৬ সালের মাঝামাঝি সময়ে আবির্ভূত এই গ্রুপটি Double Extortion কৌশল ব্যবহার করে, যেখানে তারা ডেটা Encry",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-15_art-20",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "report_url": "2026-12-15/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "বর্তমান সময়ে Threat actors-রা Ransomware আক্রমণের সময় সিস্টেম এনক্রিপ্ট করার আগেই Backup সার্ভার এবং Recovery ফাইল ধ্বংস করে দিচ্ছে, যা ব্যবসার জন্য বড় ঝুঁকি তৈরি করছে। Mandiant-এর তথ্য অনুযায়ী, MSP-দের এখন কেবল Backup র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Verizon"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-21",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "source_url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "report_url": "2026-12-15/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Ransomware",
+    "summary_bn": "আন্তর্জাতিক আইন প্রয়োগকারী সংস্থাগুলোর সমন্বিত 'Operation Dystopia'-এর মাধ্যমে কুখ্যাত Akira Ransomware গ্যাংয়ের বিরুদ্ধে বড় ধরনের অভিযান চালানো হয়েছে। এই অভিযানে রোমানিয়ায় একজন সন্দেহভাজনকে গ্রেপ্তার করা হয়েছে এবং বিশ্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-15_art-22",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "report_url": "2026-12-15/index.html#art-22",
+    "source_name": "Microsoft Security Blog",
+    "category": "Supply Chain",
+    "summary_bn": "Microsoft-এর নিরাপত্তা গবেষকরা ARTEX নামক একটি নতুন AI-enabled offensive framework শনাক্ত করেছেন, যা সফটওয়্যার সাপ্লাই চেইন অ্যাটাক পরিচালনার জন্য ব্যবহৃত হচ্ছে। এই ফ্রেমওয়ার্কটি অটোমেটেড পদ্ধতিতে ক্ষতিকারক কোড ইনজেকশন এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-23",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "source_url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "report_url": "2026-12-15/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "CI/CD pipeline-এর নিরাপত্তা নিশ্চিত করতে শুধুমাত্র Secrets management যথেষ্ট নয়, বরং workflow-এর ওপর কঠোর নিয়ন্ত্রণ প্রয়োজন। থার্ড-পার্টি অ্যাকশন বা ডিপেন্ডেন্সি কম্প্রোমাইজড হলে অ্যাটাকাররা রানারের মাধ্যমে গোপন ক্রেডেনশ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-24",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+    "source_url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+    "report_url": "2026-12-15/index.html#art-24",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ফেডারেল এজেন্সি এবং অঙ্গরাজ্যগুলোর সাইবার নিরাপত্তা জোরদার করার লক্ষ্যে একটি নতুন নির্দেশিকা জারি করেছেন। AI-এর ক্রমবর্ধমান ব্যবহারের ফলে সাইবার আক্রমণগুলো আরও শক্তিশালী হয়ে উঠেছে, যা সরকারি p",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "JPMorgan Chase",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-25",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+    "source_url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+    "report_url": "2026-12-15/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "সম্প্রতি বিভিন্ন অঙ্গরাজ্যের Unemployment Insurance সিস্টেমে ব্যাপক Cyberattacks-এর প্রেক্ষিতে Social Security Administration (SSA) তাদের ডেটা সুরক্ষার স্বার্থে স্টেট সিস্টেমগুলোর সাথে সংযোগ বিচ্ছিন্ন করেছে। এই পদক্ষেপটি",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Social Security Administration"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-26",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "report_url": "2026-12-15/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft ঘোষণা করেছে যে Windows Server 2016 আগামী ১৩ জানুয়ারি, ২০২৭ তারিখে তার Extended Support-এর মেয়াদ শেষ করতে যাচ্ছে। এই তারিখের পর থেকে কোনো নিয়মিত security updates প্রদান করা হবে না, যা সিস্টেমগুলোকে নতুন Vulnera",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-27",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "source_url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "report_url": "2026-12-15/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Mailbird তাদের Windows-এর জন্য তৈরি Mailbird Next ইমেইল ক্লায়েন্টের অফিসিয়াল ইনস্টলার এবং ইন-অ্যাপ আপডেটে Malware শনাক্ত করেছে। ভার্সন 4.38.2-এর কিছু প্যাকেজ টেম্পারড বা মডিফাই করা হয়েছিল, যা আক্রমণকারীদের কম্পিউটারে ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mailbird"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-28",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Five European Airlines Disclose Customer Data Breaches",
+    "source_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "report_url": "2026-12-15/index.html#art-28",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "ইউরোপের পাঁচটি এয়ারলাইন্স—Ryanair, Jet2, Virgin Atlantic, Wizz Air এবং LOT Polish Airlines—সম্প্রতি বড় ধরনের Data Breach-এর শিকার হয়েছে। এর মধ্যে Ryanair, Jet2 এবং Virgin Atlantic-এর গ্রাহক তথ্য ফাঁস হয়েছে মূলত তাদের থার",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ryanair",
+      "Jet2",
+      "Virgin Atlantic",
+      "Wizz Air",
+      "LOT Polish Airlines",
+      "APEXX Global"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-29",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "report_url": "2026-12-15/index.html#art-29",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "প্রখ্যাত কনসাল্টিং ফার্ম Deloitte সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে অননুমোদিত তৃতীয় পক্ষ তাদের অভ্যন্তরীণ Payroll রেকর্ড এবং কর্মীদের ব্যক্তিগত তথ্য অ্যাক্সেস করেছে। ২১ সেপ্টেম্বর, ২০২৬ তারিখে এই ঘটনাটি শন",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Deloitte"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-30",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+    "source_url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+    "report_url": "2026-12-15/index.html#art-30",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Deloitte তাদের US-ভিত্তিক কর্মীদের payroll সংক্রান্ত তথ্যের একটি Data Breach নিশ্চিত করেছে। ২১ সেপ্টেম্বর এই অননুমোদিত অ্যাক্সেস শনাক্ত করা হয় এবং ১২ নভেম্বর তদন্তে নিশ্চিত হওয়া যায় যে কর্মীদের নাম, Social Security numbe",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Deloitte"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-31",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+    "source_url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+    "report_url": "2026-12-15/index.html#art-31",
+    "source_name": "SecurityWeek",
+    "category": "Espionage",
+    "summary_bn": "যুক্তরাজ্যের প্রধানমন্ত্রী অ্যান্ডি বার্নহাম জানিয়েছেন যে, জুন মাসে দেশটির এনার্জি সেক্টরে সংঘটিত একটি সাইবার অ্যাটাক-এর পেছনে রাশিয়ার FSB-এর হাত রয়েছে। এটি রাশিয়ার রাষ্ট্র-সমর্থিত প্রথম কোনো সাইবার অ্যাটাক যা যুক্তরাজ্য",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "N/A"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-32",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "report_url": "2026-12-15/index.html#art-32",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft জানিয়েছে যে, অক্টোবর ২০২৬-এর পরবর্তী আপডেটগুলো ইনস্টল করা Windows 11 24H2 এবং পরবর্তী ভার্সনের ডিভাইসগুলোতে ডিসেম্বর ২০২৬-এর সিকিউরিটি আপডেট ইনস্টল করতে সমস্যা হচ্ছে। ব্যবহারকারীরা আপডেটটি ডাউনলোড করতে পারলেও ই",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-33",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "report_url": "2026-12-15/index.html#art-33",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি একটি জরুরি Out-of-band আপডেট প্রকাশ করেছে যা Windows 11-এ Bluetooth Hands-Free Profile (HFP) সংক্রান্ত ত্রুটি সমাধান করে। ডিসেম্বর ২০২৬-এর সিকিউরিটি আপডেট KB5135566 ইনস্টল করার পর ব্যবহারকারীরা Bluetoo",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-34",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "source_url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "report_url": "2026-12-15/index.html#art-34",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "ভারতের যোগাযোগ মন্ত্রণালয় ২০২৭ সালের ১ জানুয়ারি থেকে WhatsApp, Telegram এবং Signal-এর মতো মেসেজিং প্ল্যাটফর্মগুলোতে নতুন অ্যাকাউন্ট খোলার ক্ষেত্রে বাধ্যতামূলক SIM binding নীতি কার্যকর করার নির্দেশ দিয়েছে। এই উদ্যোগের মূল",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta",
+      "Telegram",
+      "Signal Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-15_art-35",
+    "date": "2026-12-15",
+    "date_pretty": "15 Dec 2026",
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities | CISA",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "report_url": "2026-12-15/index.html#art-35",
+    "source_name": "CISA Advisories",
+    "category": "Advisory",
+    "summary_bn": "G7 Cybersecurity Working Group-এর এই বিবৃতিতে Small and Medium-Sized Enterprises (SME)-গুলোর Cybersecurity সক্ষমতা বৃদ্ধির ওপর গুরুত্বারোপ করা হয়েছে। এতে Capacity Building, Cyber Services এবং Technical Capabilities Catal",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
     "id": "2026-12-14_art-1",
     "date": "2026-12-14",
     "date_pretty": "14 Dec 2026",
