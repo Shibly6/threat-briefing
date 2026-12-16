@@ -1,5 +1,599 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-16_art-1",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "report_url": "2026-12-16/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Trend Micro সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা Microsoft IIS-এর একটি critical Vulnerability, যা NemesIIS (CVE-2026-142748) নামে পরিচিত, তা ব্যবহার করে আক্রমণ চালিয়েছে। এই Zero-Day Exploitati",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Trend Micro",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-2",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "report_url": "2026-12-16/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "নিরাপত্তা গবেষকরা NemesIIS নামে একটি নতুন self-spreading worm শনাক্ত করেছেন, যা Microsoft IIS সার্ভারের একটি critical Remote Code Execution (RCE) Vulnerability (CVE-2026-142748) ব্যবহার করে আক্রমণ চালাচ্ছে। এই Malware-টি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-3",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "report_url": "2026-12-16/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "হ্যাকাররা বর্তমানে NemesIIS নামক একটি critical Vulnerability (CVE-2026-142748) ব্যবহার করে স্বয়ংক্রিয়ভাবে Microsoft IIS এবং ASP.NET সার্ভারগুলোতে আক্রমণ চালাচ্ছে। NemesIIS Autohunt নামক এই self-spreading Malware-টি বিশ্ব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-4",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-16/index.html#art-4",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে দুটি নতুন Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এর মধ্যে একটি হলো Broadcom VMware vCenter Server-এর Improper Authentication Vulnerab",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "vendors": [
+      "Broadcom",
+      "ONLYOFFICE"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-5",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+    "source_url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+    "report_url": "2026-12-16/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Apple সম্প্রতি তাদের বিভিন্ন প্ল্যাটফর্মে ৩৪৭টি Vulnerability সমাধানের জন্য ১০টি Security Advisory প্রকাশ করেছে। এর মধ্যে সবচেয়ে গুরুত্বপূর্ণ হলো CVE-2026-125350, যা libxslt লাইব্রেরিতে অবস্থিত এবং এটি ইতিপূর্বে Chrome ব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-125350"
+    ],
+    "vendors": [
+      "Apple",
+      "GNOME"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-6",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+    "source_url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+    "report_url": "2026-12-16/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Espionage",
+    "summary_bn": "Amnesty International এবং Lighthouse Reports-এর একটি তদন্তে উঠে এসেছে যে, US-ভিত্তিক Cybersecurity ফার্ম Kryptos Logic, Intellexa-কে Predator spyware তৈরির জন্য প্রয়োজনীয় Zero-Day exploit সরবরাহ করেছে। এই exploit-গুলো iO",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2023-41991",
+      "CVE-2023-41992",
+      "CVE-2023-41993",
+      "CVE-2023-4762"
+    ],
+    "vendors": [
+      "Kryptos Logic",
+      "Intellexa",
+      "Apple",
+      "Google",
+      "L3Harris"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-7",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "source_url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "report_url": "2026-12-16/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apple-এর iOS 27.3 আপডেটে একটি পুরনো Vulnerability পুনরায় ফিরে এসেছে, যার ফলে iCloud Private Relay ব্যবহার করা সত্ত্বেও ব্যবহারকারীর আসল IP address ফাঁস হয়ে যাচ্ছে। নিরাপত্তা গবেষক Talal Haj Bakry এবং Tommy Mysk-এর মতে, W",
+    "severity": "medium",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-65352"
+    ],
+    "vendors": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-8",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Woolworths reports $180 million sales loss after cyberattacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "report_url": "2026-12-16/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "অস্ট্রেলিয়ার শীর্ষস্থানীয় রিটেইল চেইন Woolworths সম্প্রতি দুটি বড় ধরনের cyberattack-এর শিকার হয়েছে, যার ফলে তাদের অনলাইন শপিং পরিষেবা বন্ধ রাখতে হয়েছে এবং প্রায় $১৮০ মিলিয়ন ডলারের sales loss হয়েছে। KrimCo নামক একজন Thr",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Woolworths"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-9",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "source_url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "report_url": "2026-12-16/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "একটি নতুন AI-চালিত Threat Actor সম্প্রতি Citrix NetScaler SVM-এর একটি critical Vulnerability (CVE-2026-141110) ব্যবহার করে সাইবার আক্রমণ চালাচ্ছে। এই Vulnerability-টি CVSS স্কোর ৯.৪, যা একজন unauthenticated attacker-কে a",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-141110"
+    ],
+    "vendors": [
+      "Citrix"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-10",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+    "source_url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+    "report_url": "2026-12-16/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Supply Chain",
+    "summary_bn": "জার্মান ইঞ্জিন নির্মাতা প্রতিষ্ঠান Deutz AG-এর SerDia সফটওয়্যার আপডেট ডিস্ট্রিবিউশন সার্ভারটি হ্যাকারদের দ্বারা আপস করা হয়েছে, যা একটি বড় ধরনের Supply Chain Attack-এর জন্ম দিয়েছে। হ্যাকাররা deutz-diagnose[.]de ডোমেইনটি ব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Deutz AG",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-11",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "report_url": "2026-12-16/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Phishing",
+    "summary_bn": "Hostile Harbor নামক একটি নতুন AitM Phishing kit ব্যবহার করে সাইবার অপরাধীরা অত্যন্ত দ্রুততার সাথে Microsoft 365 অ্যাকাউন্টগুলোর নিয়ন্ত্রণ নিচ্ছে। এই Phishing kit-টি মূলত বৈধ Microsoft authentication URL এবং বিভিন্ন legit",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "Cloudflare",
+      "SendGrid",
+      "Smartsheet"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-12",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Microsoft named a Leader in the KuppingerCole Leadership Compass for AI- SPM",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+    "report_url": "2026-12-16/index.html#art-12",
+    "source_name": "Microsoft Security Blog",
+    "category": "Supply Chain",
+    "summary_bn": "একটি নতুন Agentic offensive framework ব্যবহার করে সফটওয়্যার Supply Chain-এ বড় ধরনের আক্রমণ চালানো হয়েছে, যা শত শত প্রতিষ্ঠানকে প্রভাবিত করেছে। এই Vulnerability-টি মূলত অটোমেটেড অ্যাটাক মেকানিজম ব্যবহার করে সিস্টেমের নিরা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-13",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "report_url": "2026-12-16/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "স্প্যানিশ পেমেন্ট প্রসেসর Redsys-এর ই-কমার্স পেমেন্ট গেটওয়েতে একটি বড় ধরনের Data Breach হয়েছে, যার ফলে প্রায় ৫,০০,০০০ ক্রেডিট কার্ডের তথ্য ফাঁস হওয়ার আশঙ্কা দেখা দিয়েছে। হ্যাকাররা কার্ড নম্বর, এক্সপায়ারেশন ডেট এবং CVV ক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Redsys"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-14",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "source_url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "report_url": "2026-12-16/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "গবেষকরা Bitcoin-এর Taproot স্বাক্ষর প্রক্রিয়ায় একটি গুরুতর Vulnerability শনাক্ত করেছেন, যেখানে স্বাক্ষর তৈরির সময় ব্যবহৃত nonce-এর নির্দিষ্ট বিট প্যাটার্ন অনুসরণ না করায় Private Key উন্মোচিত হওয়ার ঝুঁকি তৈরি হয়েছে। এই ত্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ledger"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-15",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+    "source_url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+    "report_url": "2026-12-16/index.html#art-15",
+    "source_name": "SecurityWeek",
+    "category": "Espionage",
+    "summary_bn": "ইউরোপীয় ইউনিয়নের সুপারমার্কেট রেফ্রিজারেটর এবং অন্যান্য Industrial Control Systems-এ সাইবার হামলার দায়ে ইরানের Shahid Kaveh নামক একটি Threat Actor গ্রুপ এবং এর সংশ্লিষ্ট কর্মকর্তাদের বিরুদ্ধে নিষেধাজ্ঞা আরোপ করা হয়েছ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-16_art-16",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+    "source_url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+    "report_url": "2026-12-16/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "অস্ট্রেলিয়ার বৃহত্তম গ্রোসারি চেইন Woolworths একটি ভয়াবহ Cyberattack-এর শিকার হয়েছে, যার ফলে প্রায় ১৪ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস হয়েছে। এই Data Breach-এর কারণে কোম্পানিটির লজিস্টিকস এবং সাপ্লাই চেইন মারাত্মকভাব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Woolworths",
+      "Inghams"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-17",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "report_url": "2026-12-16/index.html#art-17",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "এই নিবন্ধটি HCP Terraform-এর সাম্প্রতিক নিরাপত্তা লঙ্ঘনের প্রেক্ষাপটে ক্লাউড এনভায়রনমেন্টে 'Federated Trust' এবং OIDC-এর ঝুঁকি নিয়ে আলোচনা করেছে। যখন কোনো CI/CD প্ল্যাটফর্ম বা থার্ড-পার্টি সার্ভিস হ্যাক হয়, তখন কেবল সাধ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "HashiCorp",
+      "AWS",
+      "Microsoft",
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-18",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+    "source_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "report_url": "2026-12-16/index.html#art-18",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Malware",
+    "summary_bn": "Unit 42 গবেষকরা ১৬টি ক্ষতিকারক Open VSX এক্সটেনশন শনাক্ত করেছেন যা Solidity ডেভেলপারদের লক্ষ্য করে তৈরি করা হয়েছিল। এই Malware গুলো Typosquatting কৌশলের মাধ্যমে জনপ্রিয় এক্সটেনশনের ছদ্মবেশ ধারণ করে এবং Ethereum স্মার্ট ক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Open VSX"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-19",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "source_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "report_url": "2026-12-16/index.html#art-19",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Bex নামক একটি ওপেন-সোর্স প্ল্যাটফর্মে একটি গুরুতর Supply Chain Attack শনাক্ত করা হয়েছে, যেখানে Threat Actor সরাসরি মেইন রিপোজিটরিতে ম্যালিশিয়াস কোড পুশ করেছে। এই আক্রমণের মাধ্যমে GitHub Actions-এর বিল্ড লগ ব্যবহার করে প",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Bex",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-20",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+    "source_url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+    "report_url": "2026-12-16/index.html#art-20",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "আন্তর্জাতিক আইন প্রয়োগকারী সংস্থাগুলোর একটি সমন্বিত প্রচেষ্টায় Akira Ransomware গ্যাংয়ের কার্যক্রম ব্যাহত করা হয়েছে। এই Threat Actor গ্রুপটি মূলত VPN এবং unpatched edge ডিভাইসের Vulnerability ব্যবহার করে Cisco এবং Soni",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cisco",
+      "SonicWall"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-21",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "report_url": "2026-12-16/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "DEUTZ-এর SerDia সফটওয়্যারের আপডেট ইনফ্রাস্ট্রাকচারকে লক্ষ্য করে একটি ভয়াবহ Supply Chain attack চালানো হয়েছে, যেখানে Threat Actor একটি agentic offensive framework ব্যবহার করে ক্ষতিকারক আপডেট ছড়িয়েছে। এই আক্রমণের মাধ্যমে ১",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DEUTZ AG",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-22",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "report_url": "2026-12-16/index.html#art-22",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি Windows 11 24H2 এবং Windows Server 2025-এ একটি গুরুতর সমস্যা শনাক্ত করেছে, যেখানে ডিসেম্বর ২০২৬-এর Hotpatch আপডেট ইনস্টল করার পর ডিভাইসগুলো বুট হতে ব্যর্থ হচ্ছে। এই ত্রুটিটি মূলত ড্রাইভারের ডিজিটাল সিগ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-23",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "source_url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "report_url": "2026-12-16/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "বর্তমান সময়ে AI-চালিত কোডিং অ্যাসিস্ট্যান্ট এবং 'citizen developer'-দের উত্থানের ফলে প্রতিষ্ঠানের 'credential layer'-এ নিরাপত্তার ঝুঁকি বহুগুণ বেড়ে গেছে। GitGuardian-এর প্রতিবেদন অনুযায়ী, হার্ডকোডেড সিক্রেট বা ক্রেডেনশিয়",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitGuardian",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-24",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "source_url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "report_url": "2026-12-16/index.html#art-24",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Barnes & Noble তাদের সার্ভিস প্রোভাইডার Yotpo-তে একটি Data Breach-এর শিকার হয়েছে, যার ফলে গ্রাহকদের নাম, ইমেইল অ্যাড্রেস এবং ফোন নম্বরের মতো ব্যক্তিগত তথ্য ফাঁস হয়েছে। কোম্পানিটি নিশ্চিত করেছে যে কোনো Payment information",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Barnes & Noble",
+      "Yotpo"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-25",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "source_url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "report_url": "2026-12-16/index.html#art-25",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "২০২৬ সালের সাইবার থ্রেট ল্যান্ডস্কেপে Phishing এবং Malware আক্রমণের ধরনে বড় ধরনের পরিবর্তন লক্ষ্য করা গেছে। ANY.RUN-এর রিপোর্ট অনুযায়ী, EvilTokens এবং Forg365-এর মতো Phishing Kit-এর ব্যবহার বৃদ্ধি পেয়েছে, যা Microsoft 36",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-26",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "source_url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "report_url": "2026-12-16/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "নিরাপত্তা গবেষকরা Mozilla Firefox-এর ১৯টি ক্ষতিকারক ব্রাউজার এক্সটেনশন শনাক্ত করেছেন, যা মূলত Banco do Brasil-এর কর্পোরেট গ্রাহকদের লক্ষ্য করে তৈরি করা হয়েছে। এই Malware-টি শুরুতে সাধারণ লগইন তথ্য চুরি করলেও পরবর্তীতে এট",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mozilla",
+      "Banco do Brasil"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-27",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Webinar Today: Testing and Verifying AI Agents",
+    "source_url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+    "report_url": "2026-12-16/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি এন্টারপ্রাইজ AI এজেন্টদের নিরাপত্তা এবং নির্ভরযোগ্যতা যাচাইয়ের গুরুত্ব নিয়ে আলোচনা করে। প্রথাগত SOC 2 কমপ্লায়েন্সের পাশাপাশি AIUC-1 ফ্রেমওয়ার্ক ব্যবহার করে কীভাবে AI এজেন্টদের ডেটা অ্যাক্সেস কন্ট্রোল এবং প্রো",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-16_art-28",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "report_url": "2026-12-16/index.html#art-28",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft জানিয়েছে যে, যেসব Windows 11 ডিভাইসে TPM 2.0 নেই বা সঠিকভাবে কনফিগার করা নেই, সেগুলোতে November 2026 security updates ইনস্টল করার পর সিস্টেম ফ্রিজ হওয়া, high CPU usage এবং অ্যাপ্লিকেশনে বিভিন্ন ধরনের performanc",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-29",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+    "source_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+    "report_url": "2026-12-16/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "AI-native Social Engineering Defense প্ল্যাটফর্ম Doppel সম্প্রতি $150 মিলিয়ন Series D ফান্ডিং সংগ্রহ করেছে, যার ফলে কোম্পানিটির বর্তমান ভ্যালুয়েশন $1.25 বিলিয়ন দাঁড়িয়েছে। Doppel মূলত Digital Risk Protection, Email Securi",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Doppel"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-30",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Aurascape Raises $55 Million in Series B Funding",
+    "source_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+    "report_url": "2026-12-16/index.html#art-30",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Cybersecurity startup Aurascape সম্প্রতি তাদের Series B funding রাউন্ডে $55 million সংগ্রহ করেছে এবং নতুন 'Zero Bypass AI Security Platform' চালু করেছে। এই প্ল্যাটফর্মটি এন্টারপ্রাইজ AI security নিশ্চিত করার জন্য ডিজাইন ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Aurascape"
+    ]
+  },
+  {
+    "id": "2026-12-16_art-31",
+    "date": "2026-12-16",
+    "date_pretty": "16 Dec 2026",
+    "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+    "source_url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+    "report_url": "2026-12-16/index.html#art-31",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Israel Defense Forces (IDF)-এর প্রাক্তন সদস্য Alon Noy-এর অভিজ্ঞতা এবং সাইবার সিকিউরিটি ক্ষেত্রে তার অবদানের উপর আলোকপাত করে। তিনি IDF-এর বিশেষ ইউনিট যেমন Unit 8200 এবং Unit Matzov-এ দীর্ঘ সময় দায়িত্ব পালন কর",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
     "id": "2026-12-15_art-1",
     "date": "2026-12-15",
     "date_pretty": "15 Dec 2026",
