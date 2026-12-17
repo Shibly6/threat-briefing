@@ -1,5 +1,818 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-17_art-1",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "report_url": "2026-12-17/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Cisco তাদের Secure Firewall ASA এবং FTD সফটওয়্যারে একটি critical severity-র Remote Code Execution Vulnerability (CVE-2026-131524) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই Vulnerability-টি VPN web server-এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "vendors": [
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-2",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "report_url": "2026-12-17/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Cisco-এর Secure Firewall ASA এবং FTD সফটওয়্যারে একটি অত্যন্ত ঝুঁকিপূর্ণ Remote Code Execution (RCE) Vulnerability শনাক্ত করা হয়েছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। CVE-2026-131524 হিসেবে চিহ্নিত এই Vulnerability-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131527",
+      "CVE-2026-131526",
+      "CVE-2026-131529"
+    ],
+    "vendors": [
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-3",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-17/index.html#art-3",
+    "source_name": "CISA Advisories",
+    "category": "Advisory",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) Catalog-এ ২২টি নতুন Vulnerability যুক্ত করেছে, যা বর্তমানে Threat Actor-দের দ্বারা সক্রিয়ভাবে Exploit করা হচ্ছে। এই Vulnerability-গুলোর মধ্যে Remote Code Execution, SQL In",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2022-0342",
+      "CVE-2022-26771",
+      "CVE-2022-32793",
+      "CVE-2023-45648",
+      "CVE-2024-3157",
+      "CVE-2024-25608",
+      "CVE-2024-37152",
+      "CVE-2024-38474",
+      "CVE-2025-4123",
+      "CVE-2025-4388",
+      "CVE-2025-4576",
+      "CVE-2025-29927",
+      "CVE-2025-46337",
+      "CVE-2025-54249",
+      "CVE-2026-58072",
+      "CVE-2026-58073",
+      "CVE-2026-41225",
+      "CVE-2026-86934",
+      "CVE-2026-120017",
+      "CVE-2026-131524",
+      "CVE-2026-142383",
+      "CVE-2026-145705"
+    ],
+    "vendors": [
+      "Zyxel",
+      "Apple",
+      "Apache",
+      "Google",
+      "Liferay",
+      "Argo Project",
+      "Grafana",
+      "Vercel",
+      "ADOdb",
+      "Adobe",
+      "Veeam",
+      "F5",
+      "Claris",
+      "SAP",
+      "Cisco",
+      "Fortinet",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-4",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "source_url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+    "report_url": "2026-12-17/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Trend Micro সম্প্রতি NemesIIS (CVE-2026-142748) নামক একটি critical Vulnerability-এর মাধ্যমে Data Breach-এর শিকার হয়েছে। হ্যাকাররা এই Remote Code Execution ত্রুটি ব্যবহার করে Trend Micro-এর একটি partner portal সার্ভারে অন",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Trend Micro",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-5",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "source_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "report_url": "2026-12-17/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Fortinet-এর FortiWeb WAF-এ একটি ক্রিটিক্যাল Path Traversal Vulnerability (CVE-2026-142383) শনাক্ত করা হয়েছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploit করছে। এই Vulnerability-এর CVSS স্কোর ৯.৮, যা একজন Unauthenticate",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142383",
+      "CVE-2025-64446"
+    ],
+    "vendors": [
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-6",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+    "source_url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+    "report_url": "2026-12-17/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Oracle তাদের December 2026 Critical Security Patch Update (CSPU)-এর মাধ্যমে মোট ৭৯৭টি CVE সমাধান করেছে, যার মধ্যে ৩৬টি অত্যন্ত ঝুঁকিপূর্ণ বা critical-severity Vulnerability রয়েছে। এর মধ্যে সবচেয়ে উল্লেখযোগ্য হলো CVE-2026",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-98432",
+      "CVE-2026-127507"
+    ],
+    "vendors": [
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-7",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "report_url": "2026-12-17/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Fortinet-এর FortiWeb ম্যানেজমেন্ট GUI-তে একটি critical 'Path Traversal' Vulnerability (CVE-2026-142383) শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা Authentication বাইপাস করে rogue administrator account তৈরি করছে। এই",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "vendors": [
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-8",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+    "source_url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+    "report_url": "2026-12-17/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Broadcom-এর VMware vCenter-এ একটি critical-severity Authentication Bypass Vulnerability (CVE-2026-123903) শনাক্ত করা হয়েছে, যা বর্তমানে in-the-wild Exploitation-এর শিকার হচ্ছে। একজন Threat Actor AI-assisted কৌশলের মাধ্যম",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-123890"
+    ],
+    "vendors": [
+      "Broadcom",
+      "VMware"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-9",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "report_url": "2026-12-17/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সতর্ক করেছে যে Ransomware গ্যাংগুলো বর্তমানে VMware Tools-এর একটি Authentication Bypass Vulnerability (CVE-2023-20867) সক্রিয়ভাবে exploit করছে। এই Vulnerability-টি মূলত ESXi host-এর root access থাকা Threat Actor-দের",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2023-20867",
+      "CVE-2023-34048",
+      "CVE-2026-59310",
+      "CVE-2026-123890"
+    ],
+    "vendors": [
+      "VMware",
+      "Broadcom"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-10",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "report_url": "2026-12-17/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি VMware vCenter Server এবং ONLYOFFICE Workspace-এ বিদ্যমান দুটি critical Vulnerability-এর সক্রিয় Exploitation নিয়ে সতর্কতা জারি করেছে। CVE-2026-123903 (CVSS 9.8) নামক Authentication Bypass ত্রুটিটি ব্যবহার ক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "vendors": [
+      "Broadcom",
+      "VMware",
+      "ONLYOFFICE"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-11",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "source_url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+    "report_url": "2026-12-17/index.html#art-11",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "OnlyOffice Workspace-এ একটি গুরুতর Vulnerability (CVE-2026-142119) শনাক্ত করা হয়েছে, যা বর্তমানে Zero-Day হিসেবে সক্রিয়ভাবে Exploited হচ্ছে। এই ত্রুটিটি Linux-এ Mono প্ল্যাটফর্মে চলা ASP.NET WebForms-এর ViewState ডেটা ভ্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142119"
+    ],
+    "vendors": [
+      "OnlyOffice"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-12",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "source_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "report_url": "2026-12-17/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের KEV ক্যাটালগে VMware vCenter এবং ONLYOFFICE Workspace-এর দুটি critical Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। CVE-2026-123903 এর মাধ্যমে একজন Threat Actor প্রমাণীকরণ বাইপাস করে vCen",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "vendors": [
+      "VMware",
+      "ONLYOFFICE"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-13",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "source_url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "report_url": "2026-12-17/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Oracle Database-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability শনাক্ত করা হয়েছে, যা 'Oracle24Shell' নামে পরিচিত এবং CVE-2026-127507 হিসেবে ট্র্যাক করা হচ্ছে। এই Remote Code Execution (RCE) ত্রুটিটি Oracle XML DB (XDB) কম্পোনেন্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-127507"
+    ],
+    "vendors": [
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-14",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+    "report_url": "2026-12-17/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Oracle Database-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability শনাক্ত করা হয়েছে, যা 'Oracle24Shell' নামে পরিচিত। CVE-2026-127507 চিহ্নিত এই ত্রুটিটি XML DB-এর একটি ত্রুটিপূর্ণ মেমরি হ্যান্ডলিং প্রক্রিয়ার কারণে ঘটে, যা কোনো প্রক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-127507",
+      "CVE-2026-127506"
+    ],
+    "vendors": [
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-15",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "report_url": "2026-12-17/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এর kTLS মডিউলে একটি নতুন Vulnerability শনাক্ত করা হয়েছে, যা 'Dirty Wrap' নামে পরিচিত। CVE-2026-145930 হিসেবে চিহ্নিত এই ত্রুটিটি একজন unprivileged local user-কে root access পাওয়ার সুযোগ করে দেয় এবং নির্দিষ্ট",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-145930",
+      "CVE-2024-0646"
+    ],
+    "vendors": [
+      "Linux Kernel Organization",
+      "Ubuntu",
+      "Debian",
+      "Red Hat",
+      "Fedora",
+      "Docker"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-16",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "source_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "report_url": "2026-12-17/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Redis-এর দুইজন ইঞ্জিনিয়ারের GitHub অ্যাকাউন্ট হ্যাক করে আক্রমণকারীরা কোম্পানির নয়টি রিপোজিটরিতে ক্ষতিকারক GitHub Actions ওয়ার্কফ্লো পুশ করেছে। এই আক্রমণের মাধ্যমে আক্রমণকারীরা Redis-এর Linux প্যাকেজ সাইনিং কি (signing ke",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Redis"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-17",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "The Future of OAuth Threats",
+    "source_url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "report_url": "2026-12-17/index.html#art-17",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Vulnerability",
+    "summary_bn": "এই নিবন্ধটি OAuth টোকেন এবং AI এজেন্ট ব্যবহারের ফলে উদ্ভূত নতুন নিরাপত্তা ঝুঁকি নিয়ে আলোচনা করেছে। যখন কোনো AI এজেন্টকে OAuth টোকেন প্রদান করা হয়, তখন এটি মানুষের হস্তক্ষেপ ছাড়াই স্বয়ংক্রিয়ভাবে কাজ করতে পারে, যা একটি নতু",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "N/A"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-18",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "source_url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "report_url": "2026-12-17/index.html#art-18",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Resy তাদের সিস্টেমে সন্দেহজনক কার্যকলাপ শনাক্ত করার পর তাদের অনলাইন ডাইনিং রিজার্ভেশন পরিষেবা এবং ResyOS সফটওয়্যার সাময়িকভাবে বন্ধ করে দিয়েছে। এই Security Incident-এর ফলে তাদের মোবাইল অ্যাপ, ওয়েবসাইট এবং থার্ড-পার্টি ইন্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Resy",
+      "American Express"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-19",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Rebuild the planet",
+    "source_url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "report_url": "2026-12-17/index.html#art-19",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "বর্তমান সাইবার নিরাপত্তা ল্যান্ডস্কেপে Vulnerability-এর সংখ্যা এবং তীব্রতা আশঙ্কাজনক হারে বৃদ্ধি পাচ্ছে, যা প্রচলিত 'find, patch, ship' প্রক্রিয়ার কার্যকারিতাকে প্রশ্নবিদ্ধ করছে। নিবন্ধটিতে উল্লেখ করা হয়েছে যে PHP, Bro",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "PHP",
+      "Brotli",
+      "GitLab"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-20",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "source_url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "report_url": "2026-12-17/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "RandReaper নামক একটি নতুন Rust-ভিত্তিক UEFI wiper ম্যালওয়্যার শনাক্ত করা হয়েছে, যা Windows-এর CHKDSK প্রক্রিয়ার ছদ্মবেশে কম্পিউটারের ড্রাইভ থেকে ডেটা মুছে ফেলে। এটি UEFI এবং legacy BIOS উভয় সিস্টেমকেই লক্ষ্যবস্তু করতে সক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-21",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "source_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "report_url": "2026-12-17/index.html#art-21",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Bitdefender গবেষকরা Pendlock নামক একটি নতুন Rust-ভিত্তিক ব্যাকডোর শনাক্ত করেছেন, যা 'environmental keying' কৌশল ব্যবহার করে শুধুমাত্র নির্দিষ্ট টার্গেট মেশিনে কার্যকর হয়। এই Malware-টি একটি অনুমোদন প্রক্রিয়ার মাধ্যমে কা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Amazon",
+      "Jiangmin"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-22",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-17/index.html#art-22",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "SAP NetWeaver-এ একটি অত্যন্ত ঝুঁকিপূর্ণ (max-severity) Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-120017 হিসেবে ট্র্যাক করা হচ্ছে। এটি মূলত SAML 2.0 SSO ইমপ্লিমেন্টেশনে একটি missing authentication flaw, যা Threat Actor-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "vendors": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-23",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "report_url": "2026-12-17/index.html#art-23",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "অনলাইন বুকিং প্ল্যাটফর্ম Hostelworld একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের IT সিস্টেমে থাকা একটি Vulnerability কাজে লাগিয়ে গ্রাহকদের বুকিং সংক্রান্ত তথ্য হাতিয়ে নিয়েছে। এই ঘটনার ফলে গ্রাহকদের ব্যক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Hostelworld"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-24",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "report_url": "2026-12-17/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "SAP NetWeaver AS ABAP এবং ABAP Platform-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability (CVE-2026-120017) শনাক্ত করা হয়েছে, যার CVSS স্কোর ১০.০। এই Authentication Bypass ত্রুটির মাধ্যমে Threat Actor-রা কোনো প্রকার Authentication",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "vendors": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-25",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "source_url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "report_url": "2026-12-17/index.html#art-25",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Julia programming language-এর CI systems-এ একটি বড় ধরনের নিরাপত্তা লঙ্ঘনের ঘটনা ঘটেছে, যেখানে Threat Actor-রা AWS access keys, PyPI publishing tokens এবং অন্যান্য সংবেদনশীল তথ্য চুরি করেছে। একটি পূর্ববর্তী Vulnerability-",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Julia",
+      "AWS",
+      "PyPI",
+      "Cloudflare",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-26",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "source_url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "report_url": "2026-12-17/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "GitLab তাদের Community Edition (CE) এবং Enterprise Edition (EE)-এ একটি critical Vulnerability (CVE-2026-151084) সমাধান করার জন্য নিরাপত্তা আপডেট প্রকাশ করেছে। এই Vulnerability-টি Image::ExifTool লাইব্রেরিতে বিদ্যমান, যা ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "vendors": [
+      "GitLab"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-27",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "source_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "report_url": "2026-12-17/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "জার্মানির Federal Office for Information Security (BSI) Keenadu নামক একটি বিপজ্জনক Malware দ্বারা আক্রান্ত Android ডিভাইসগুলোতে সরাসরি সতর্কবার্তা পাঠানোর উদ্যোগ নিয়েছে। এই Malware-টি মূলত সস্তা ট্যাবলেটগুলোর Firmware-এ ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Various low-cost tablet manufacturers"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-28",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "report_url": "2026-12-17/index.html#art-28",
+    "source_name": "KrebsOnSecurity",
+    "category": "Threat Actor",
+    "summary_bn": "সাম্প্রতিক সময়ে ARTEX-এর মতো AI-চালিত autonomous penetration testing টুলগুলোর ব্যাপক প্রসারের ফলে সাইবার আক্রমণের ঝুঁকি বহুগুণ বেড়ে গেছে। এই টুলগুলো মূলত কোনো নতুন Zero-Day Vulnerability ব্যবহারের পরিবর্তে প্রতিষ্ঠানের ব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-29",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "source_url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "report_url": "2026-12-17/index.html#art-29",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "আধুনিক Threat Actor-রা বর্তমানে ব্রাউজারকে কেন্দ্র করে বিভিন্ন কৌশলে সাইবার আক্রমণ চালাচ্ছে, যা প্রচলিত EDR এবং SSE সলিউশনগুলো শনাক্ত করতে ব্যর্থ হতে পারে। এই নিবন্ধে ClickFix, infostealers, session hijacking, OAuth abus",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nord Security"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-30",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "source_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "report_url": "2026-12-17/index.html#art-30",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "ইরান-সংশ্লিষ্ট একটি Threat Actor গোষ্ঠী RandReaper নামক একটি Rust-ভিত্তিক UEFI wiper ব্যবহার করে ইসরায়েলের প্রতিরক্ষা খাতের সাথে যুক্ত একটি কোম্পানিকে লক্ষ্যবস্তু করেছে। এই Malware-টি মূলত সিস্টেমের ডিস্ক ডেটা মুছে ফেলে",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-31",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "source_url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "report_url": "2026-12-17/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "বিমা জায়ান্ট MetLife তাদের US Group Benefits পোর্টালে একটি সাইবার সিকিউরিটি ইনসিডেন্ট শনাক্ত করেছে, যার ফলে কোম্পানিটি সাময়িকভাবে কিছু সিস্টেম অফলাইনে নিতে বাধ্য হয়। ১৮ নভেম্বর ২০২৬ তারিখে এই ঘটনাটি ঘটলেও MetLife জানিয়েছ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "MetLife"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-32",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+    "source_url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+    "report_url": "2026-12-17/index.html#art-32",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "যুক্তরাষ্ট্রের মিসৌরি, ভার্জিনিয়া এবং মেরিল্যান্ডসহ বেশ কয়েকটি অঙ্গরাজ্যের Unemployment Insurance পোর্টালে ধারাবাহিক সাইবার আক্রমণের ঘটনা ঘটেছে। এই আক্রমণের ফলে অনেকগুলো সরকারি সিস্টেম সাময়িকভাবে বন্ধ করে দেওয়া হয়েছে এব",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "U.S. Social Security Administration"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-33",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+    "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+    "report_url": "2026-12-17/index.html#art-33",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "যুক্তরাষ্ট্রের শীর্ষস্থানীয় বিমা প্রতিষ্ঠান MetLife, Athene এবং Allstate সম্প্রতি একাধিক সাইবার আক্রমণের শিকার হয়েছে, যার ফলে গ্রাহকদের ব্যক্তিগত তথ্যের নিরাপত্তা ঝুঁকির মুখে পড়েছে এবং ব্যবসায়িক কার্যক্রমে বিঘ্ন ঘটেছে। এ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "MetLife",
+      "Athene",
+      "Allstate",
+      "Principal Financial Group",
+      "Liberty Mutual"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-34",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "report_url": "2026-12-17/index.html#art-34",
+    "source_name": "BleepingComputer",
+    "category": "Cyberattack",
+    "summary_bn": "Allstate Corporation সম্প্রতি একটি AI-driven cyberattack-এর শিকার হয়েছে, যার ফলে তাদের বিভিন্ন গুরুত্বপূর্ণ সিস্টেম এবং অ্যাপ্লিকেশন সাময়িকভাবে অফলাইনে চলে যায়। ১৮ নভেম্বর ২০২৬ থেকে শুরু হওয়া এই ঘটনার প্রেক্ষিতে কোম্পানি",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Allstate Corporation"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-35",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "source_url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "report_url": "2026-12-17/index.html#art-35",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধে CISA-এর Known Exploited Vulnerabilities (KEV) ক্যাটালগের ক্রমবর্ধমান গুরুত্ব এবং Vulnerability Management-এর চ্যালেঞ্জগুলো নিয়ে আলোচনা করা হয়েছে। লেখক উল্লেখ করেছেন যে, শুধুমাত্র CVSS স্কোর দেখে ঝুঁকির মাত্রা ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "CISA"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-36",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "report_url": "2026-12-17/index.html#art-36",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "বিখ্যাত সুইস ঘড়ি নির্মাতা প্রতিষ্ঠান OMEGA সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে তাদের অনলাইন স্টোরের একটি থার্ড-পার্টি কম্পোনেন্টে থাকা Vulnerability ব্যবহার করে হ্যাকাররা গ্রাহকদের ব্যক্তিগত তথ্য হাতিয়ে নিয়ে",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OMEGA",
+      "Swatch Group"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-37",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "report_url": "2026-12-17/index.html#art-37",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft ডিসেম্বর ২০২৬-এর সিকিউরিটি আপডেটের কারণে Windows 11-এ Windows Hello সাইন-ইন সমস্যার সমাধান করেছে। এই সমস্যাটি মূলত Intune-managed ডিভাইসে 'EnableESSwithSupportedPeripherals' পলিসি সক্রিয় থাকার ফলে Enhanced Sign",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-38",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+    "source_url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+    "report_url": "2026-12-17/index.html#art-38",
+    "source_name": "Cisco Talos",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Cisco Talos-এর পাবলিক রিলেশনস (PR) এবং সাইবার সিকিউরিটি রিসার্চের মধ্যে সমন্বয় নিয়ে আলোচনা করে। Blake Thompson Heuer তার অভিজ্ঞতার আলোকে ব্যাখ্যা করেছেন যে, কীভাবে জটিল technical তথ্য সাধারণ মানুষের কাছে বোধ",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-17_art-39",
+    "date": "2026-12-17",
+    "date_pretty": "17 Dec 2026",
+    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+    "source_url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+    "report_url": "2026-12-17/index.html#art-39",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Data security কোম্পানি Cyera সম্প্রতি $1 billion Series H funding রাউন্ড সম্পন্ন করেছে, যার ফলে কোম্পানিটির বর্তমান valuation $20 billion-এ পৌঁছেছে। Cyera তাদের Omni প্ল্যাটফর্মের মাধ্যমে Data Security, Identity Security",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cyera"
+    ]
+  },
+  {
     "id": "2026-12-16_art-1",
     "date": "2026-12-16",
     "date_pretty": "16 Dec 2026",
