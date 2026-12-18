@@ -1,5 +1,759 @@
 [
   {
+    "id": "2026-12-18_art-1",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "report_url": "2026-12-18/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "SAP NetWeaver-এর SAML 2.0 Service Provider মডিউলে একটি সর্বোচ্চ Severity-র Vulnerability (CVE-2026-120017) শনাক্ত করা হয়েছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploit করছে। এই Authentication Bypass ত্রুটির মাধ্যমে এ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "vendors": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-2",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "source_url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "report_url": "2026-12-18/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "U.S. Department of Justice (DOJ) একটি ডেটা ব্রিচের শিকার হয়েছে, যেখানে Threat Actor-রা AI-powered ARTEX ফ্রেমওয়ার্ক ব্যবহার করে NemesIIS (CVE-2026-142748) নামক একটি critical Remote Code Execution Vulnerability-কে exploit",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-3",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "source_url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "report_url": "2026-12-18/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "US Department of Justice (DOJ) একটি সাইবার আক্রমণের শিকার হয়েছে, যেখানে Threat Actor-রা NemesIIS Vulnerability (CVE-2026-142748) ব্যবহার করে একটি legacy system-এ প্রবেশ করেছে। এই Remote Code Execution Vulnerability-টি AS",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-4",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "report_url": "2026-12-18/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "NemesIIS (CVE-2026-142748) হলো Microsoft Internet Information Services (IIS)-এ থাকা একটি critical Remote Code Execution vulnerability, যা classic ASP.NET এবং .NET Framework-কে প্রভাবিত করে। Threat Actors এই Vulnerability",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-5",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "report_url": "2026-12-18/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft সম্প্রতি Windows HTTP.sys kernel driver-এ একটি high-severity Vulnerability শনাক্ত করেছে, যা IIS2Bleed নামে পরিচিত। CVE-2026-145705 চিহ্নিত এই out-of-bounds read ত্রুটিটি ব্যবহার করে Threat Actor-রা Remote Code ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145705",
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-6",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "source_url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "report_url": "2026-12-18/index.html#art-6",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft এবং CISA সতর্ক করেছে যে, Windows kernel HTTP driver-এর একটি Vulnerability, যা IIS2Bleed নামে পরিচিত (CVE-2026-145705), বর্তমানে In-the-wild Exploitation হচ্ছে। এটি একটি Out-of-bounds read ত্রুটি যা Remote-ভাবে ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145705",
+      "CVE-2026-142748",
+      "CVE-2026-105519"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-7",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "report_url": "2026-12-18/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Barracuda Email Security Gateway (ESG) অ্যাপ্লায়েন্সে একটি critical Command Injection Vulnerability (CVE-2026-151754) শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা কোনো প্রকার Authentication ছাড়াই Remote Code Executio",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "vendors": [
+      "Barracuda"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-8",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "source_url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "report_url": "2026-12-18/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "U.S. Justice Department-এর একটি legacy emergency alert system-এ হ্যাকাররা সফলভাবে অনুপ্রবেশ করেছে, যেখানে তারা AI-assisted attack tool 'ARTEX' ব্যবহার করেছে। এই Breach-এর ফলে ফেডারেল কর্মীদের ফোন নম্বর এবং টেক্সট কমিউনিক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-9",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "report_url": "2026-12-18/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Node.js 26-এর JSON.parse() ফাংশনে একটি গুরুতর Memory Corruption Vulnerability শনাক্ত করা হয়েছে, যা মূলত V8 ইঞ্জিনের একটি Use-after-free ত্রুটির কারণে ঘটে। এই Vulnerability-এর মাধ্যমে একজন Unauthenticated Attacker দূর থেক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "vendors": [
+      "OpenJS Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-10",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-18/index.html#art-10",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে তিনটি নতুন Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploit করা হচ্ছে। এই তালিকায় অন্তর্ভুক্ত CVE-2026-133146, CVE-2026-151754 এবং CVE-2026-154269 মূলত ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-151754",
+      "CVE-2026-154269"
+    ],
+    "vendors": [
+      "Ping Identity",
+      "Barracuda",
+      "Drupal"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-11",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "report_url": "2026-12-18/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "AuroraEx নামক একটি প্রতারণামূলক ইনভেস্টমেন্ট প্ল্যাটফর্মের মাধ্যমে GhostBroker নামক নতুন একটি Android Malware এবং DarkSwordBroker নামক iOS Malware ছড়িয়ে দেওয়া হচ্ছে। GhostBroker প্রায় ১৩৩টি Exploit ব্যবহার করে Android ডি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-43499",
+      "CVE-2026-43284"
+    ],
+    "vendors": [
+      "Google",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-12",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "report_url": "2026-12-18/index.html#art-12",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Cisco তাদের Secure Firewall ASA এবং FTD সফটওয়্যারে একটি critical-severity Remote Code Execution (RCE) Vulnerability (CVE-2026-131524) শনাক্ত করেছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploit করছে। এই Vulnerability-টি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131527",
+      "CVE-2026-131526",
+      "CVE-2026-131529"
+    ],
+    "vendors": [
+      "Cisco"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-13",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "source_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "report_url": "2026-12-18/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Drupal-এর core JSON:API মডিউলে একটি critical Vulnerability (CVE-2026-154269) শনাক্ত করা হয়েছে, যা বর্তমানে 'in the wild' সক্রিয়ভাবে Exploited হচ্ছে। এই Vulnerability-টির কারণে কোনো প্রকার Authentication ছাড়াই Restricted ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-154269",
+      "CVE-2026-154272"
+    ],
+    "vendors": [
+      "Drupal"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-14",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "source_url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "report_url": "2026-12-18/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "PHP Foundation ১৭ ডিসেম্বর, ২০২৬-এ একটি গুরুত্বপূর্ণ security release ঘোষণা করেছে, যা ১৫টি Vulnerability সমাধান করবে। এর মধ্যে ৫টি Critical RCE অন্তর্ভুক্ত রয়েছে, যার মধ্যে দুটি দীর্ঘ ২০ বছর ধরে বিদ্যমান ছিল। এই Vulnerab",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-115560",
+      "CVE-2026-129289"
+    ],
+    "vendors": [
+      "PHP Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-15",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "source_url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "report_url": "2026-12-18/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Phishing",
+    "summary_bn": "Huntress গবেষকরা 'Hostile Harbor' নামক একটি নতুন Adversary-in-the-Middle (AitM) Phishing Kit শনাক্ত করেছেন, যা অত্যন্ত দ্রুতগতিতে Account Takeover সম্পন্ন করতে সক্ষম। এই Phishing Kit-টি মাত্র ১৮ সেকেন্ডের মধ্যে ভিকটিমের ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "SendGrid"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-16",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "source_url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "report_url": "2026-12-18/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "Redis-এর ডেভেলপমেন্ট এবং সফটওয়্যার রিলিজ ইনফ্রাস্ট্রাকচারে একটি বড় ধরনের সিকিউরিটি ব্রিচ হয়েছে, যেখানে Threat Actor GitHub টোকেন ব্যবহার করে ম্যালিশিয়াস ওয়ার্কফ্লো ইনজেক্ট করেছে। এই আক্রমণের ফলে কিছু কাস্টমার ডাটাবেস ব্য",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Redis"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-17",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "source_url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "report_url": "2026-12-18/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Redis একটি সাইবার আক্রমণের শিকার হয়েছে যেখানে Threat Actor তাদের GitHub অ্যাকাউন্ট এবং CI/CD পাইপলাইন ব্যবহার করে সংবেদনশীল তথ্য চুরি করেছে। আক্রমণকারী একটি compromised GitHub টোকেন ব্যবহার করে malicious workflows পুশ কর",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Redis"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-18",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Pour one out for our incident response friends",
+    "source_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+    "report_url": "2026-12-18/index.html#art-18",
+    "source_name": "Cisco Talos",
+    "category": "Advisory",
+    "summary_bn": "২০২৬ সালে CISA-এর KEV ডাটাবেসে Vulnerability-এর সংখ্যা উদ্বেগজনক হারে বৃদ্ধি পেয়েছে, যা মূলত AI এবং Agentic Offensive Framework (AOF) যেমন ARTEX ও CyberStrikeAI-এর ব্যবহারের কারণে ঘটছে। Threat Actor-রা এখন এই প্রযুক্তি ব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "CISA",
+      "Mandiant",
+      "Google",
+      "Cisco Talos"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-19",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "source_url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "report_url": "2026-12-18/index.html#art-19",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "PHP ডেভেলপমেন্ট টিম Apache mod_php-এর জন্য দুটি critical Remote Code Execution (RCE) Vulnerability সমাধান করেছে। CVE-2026-151113 এবং CVE-2026-150630 চিহ্নিত এই ত্রুটিগুলো মূলত use-after-free এবং memory corruption সংক্রান",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-151113",
+      "CVE-2026-150630",
+      "CVE-2024-8928",
+      "CVE-2026-150739",
+      "CVE-2026-150387",
+      "CVE-2026-151070"
+    ],
+    "vendors": [
+      "PHP",
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-20",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "source_url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "report_url": "2026-12-18/index.html#art-20",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "PHP তাদের নিয়মিত সিকিউরিটি আপডেট সাইকেলের অংশ হিসেবে ১৫টি Vulnerability সমাধান করেছে, যার মধ্যে ৫টি Critical Severity-র। এই Vulnerability গুলোর মধ্যে Remote Code Execution (RCE), SQL Injection এবং Memory Corruption-এর মত",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-151113",
+      "CVE-2026-150630",
+      "CVE-2026-151070",
+      "CVE-2026-128988",
+      "CVE-2026-150691"
+    ],
+    "vendors": [
+      "PHP"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-21",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "source_url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "report_url": "2026-12-18/index.html#art-21",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "PHP ডেভেলপমেন্ট টিম তাদের বিভিন্ন ভার্সনে ১৫টি নিরাপত্তা ত্রুটি সংশোধন করেছে, যার মধ্যে ৫টি Vulnerability-কে Critical হিসেবে চিহ্নিত করা হয়েছে। এই ত্রুটিগুলোর মধ্যে কিছু Apache মডিউলের সাথে সম্পর্কিত, যা ২০০৩ এবং ২০০৫ সা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-151070",
+      "CVE-2026-150630",
+      "CVE-2026-151113",
+      "CVE-2026-150691",
+      "CVE-2026-128988",
+      "CVE-2024-8928",
+      "CVE-2026-150185",
+      "CVE-2026-150739"
+    ],
+    "vendors": [
+      "PHP"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-22",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "How Project Hyenas found a missing reference in ksmbd | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+    "report_url": "2026-12-18/index.html#art-22",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft-এর গবেষকরা ksmbd-এ একটি গুরুত্বপূর্ণ Vulnerability শনাক্ত করেছেন, যা মূলত একটি missing reference-এর কারণে তৈরি হয়েছে। এই ত্রুটিটি কাজে লাগিয়ে Threat Actor-রা সিস্টেমের নিরাপত্তা বিঘ্নিত করতে পারে। Project Hyena",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Linux"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-23",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "report_url": "2026-12-18/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Fortinet FortiWeb-এ একটি critical Path Traversal Vulnerability (CVE-2026-142383) শনাক্ত করা হয়েছে, যা বর্তমানে active exploitation-এর শিকার। এই Vulnerability ব্যবহার করে Threat Actor-রা unauthenticated অবস্থায় remote-ভাব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "vendors": [
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-24",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "source_url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "report_url": "2026-12-18/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "সাইবার অপরাধীরা jsDelivr এবং Lowe's-এর মতো জনপ্রিয় CDN প্ল্যাটফর্ম ব্যবহার করে একটি পরিশীলিত WebRTC-ভিত্তিক Malware ক্যাম্পেইন পরিচালনা করছে। এই আক্রমণে ক্ষতিকারক JavaScript ফাইলগুলোকে বৈধ লাইব্রেরি হিসেবে ছদ্মবেশে ব্যবহ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "jsDelivr",
+      "Lowe's",
+      "GitHub",
+      "Payway"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-25",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "source_url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "report_url": "2026-12-18/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "জার্মানির Federal Office for Information Security (BSI) সম্প্রতি Keenadu নামক একটি Android Malware-এর Command-and-Control অবকাঠামো অকেজো করে দিয়েছে। এই Malware-টি মূলত ডিভাইসের Firmware-এ এমবেড করা থাকে, যার ফলে সাধারণ প",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Various Chinese manufacturers"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-26",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "report_url": "2026-12-18/index.html#art-26",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "FTC অভিযোগ করেছে যে Google তাদের Gemini AI পরিষেবাটি ১৩ বছরের কম বয়সী শিশুদের জন্য ডিফল্টভাবে চালু রেখে COPPA এবং FTC Act লঙ্ঘন করেছে। অভিযোগ অনুযায়ী, Google কোনো প্রকার অভিভাবকীয় সম্মতি বা নিরাপত্তা ব্যবস্থা ছাড়াই এই AI",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-27",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "source_url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "report_url": "2026-12-18/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "ইসরায়েলি স্পাইওয়্যার নির্মাতা Candiru-এর সাথে যুক্ত একটি অত্যন্ত জটিল Zero-Click exploit WeChat for Android-এ শনাক্ত করা হয়েছে। এই আক্রমণে একটি কারুকাজ করা Friend Request-এর মাধ্যমে SQL Injection, Path Traversal এবং ত",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-51936"
+    ],
+    "vendors": [
+      "Tencent",
+      "SQLCipher"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-28",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "source_url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "report_url": "2026-12-18/index.html#art-28",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Booking.com একটি থার্ড-পার্টি identity verification সার্ভিস প্রোভাইডারের ডেটা ব্রিচের শিকার হয়েছে, যার ফলে ব্যবহারকারীদের ব্যক্তিগত তথ্য এবং identification ডকুমেন্টের ডেটা ফাঁস হওয়ার ঝুঁকি তৈরি হয়েছে। Booking.com নিশ্চিত",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Booking.com"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-29",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "source_url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "report_url": "2026-12-18/index.html#art-29",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Healthcare জায়ান্ট Abbott-এর Cancer Diagnostics ব্যবসায়িক ইউনিটে একটি বড় ধরনের Data Breach সংঘটিত হয়েছে, যার ফলে প্রায় ১৪.৫ মিলিয়ন মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে। তদন্তে দেখা গেছে যে, Threat Actor-রা জুন মাসে Voice Ph",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Abbott"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-30",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "source_url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "report_url": "2026-12-18/index.html#art-30",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "সাইবার সিকিউরিটি গবেষকরা 'Skill rotsquatting' নামক একটি নতুন Supply Chain attack ভেক্টর উন্মোচন করেছেন, যা AI agents-কে লক্ষ্য করে পরিচালিত হয়। এই পদ্ধতিতে, AI agents যখন কোনো অকার্যকর বা পরিত্যক্ত (rotted) রেফারেন্স বা ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LobeHub",
+      "skills.sh",
+      "agentskill.sh"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-31",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "source_url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "report_url": "2026-12-18/index.html#art-31",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "AI প্রযুক্তির দ্রুত বিকাশের ফলে সাইবার নিরাপত্তার ক্ষেত্রে বড় ধরনের পরিবর্তন আসছে, যেখানে Threat Actor-রা এখন অনেক দ্রুতগতিতে Vulnerability খুঁজে বের করে Exploit করতে সক্ষম। CISA-এর KEV ক্যাটালগে নতুন Vulnerability যুক্ত",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-32",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "source_url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "report_url": "2026-12-18/index.html#art-32",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "TA393 নামক একটি হ্যাক-ফর-হায়ার Threat Actor গ্রুপ মধ্যপ্রাচ্যের Gulf অঞ্চলে সরকারি, জ্বালানি এবং বিনিয়োগ খাতের প্রতিষ্ঠানগুলোকে লক্ষ্য করে অত্যন্ত সুনির্দিষ্ট Credential Phishing ক্যাম্পেইন পরিচালনা করছে। এই আক্রমণকারীরা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-33",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "source_url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "report_url": "2026-12-18/index.html#art-33",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "AI security lab Irregular সম্প্রতি $200 million এর Series B funding সংগ্রহ করেছে, যার ফলে তাদের valuation $1.5 billion এ পৌঁছেছে। কোম্পানিটি মূলত frontier AI models এর নিরাপত্তা এবং ঝুঁকি মূল্যায়নের ওপর কাজ করে। Irregul",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-34",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "source_url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "report_url": "2026-12-18/index.html#art-34",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google মার্কিন Federal Trade Commission (FTC)-এর সাথে ১ বিলিয়ন ডলারের একটি সেটেলমেন্টে সম্মত হয়েছে, কারণ তারা Children's Online Privacy Protection Rule (COPPA) লঙ্ঘন করেছে। অভিযোগ অনুযায়ী, Google তাদের Gemini AI চ্যাট",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-35",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "source_url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "report_url": "2026-12-18/index.html#art-35",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "ইউরোপীয় কমিশন TikTok-কে তাদের প্ল্যাটফর্মের 'addictive design'-এর কারণে প্রায় ২ বিলিয়ন ইউরো জরিমানা করেছে, যা EU-এর Digital Services Act (DSA) লঙ্ঘন করেছে। কমিশন জানিয়েছে যে, TikTok-এর autoplay, infinite scroll এবং per",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "TikTok",
+      "ByteDance"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-36",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "report_url": "2026-12-18/index.html#art-36",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft জানিয়েছে যে Windows 11 24H2 এবং পরবর্তী ভার্সনগুলোতে ডিসেম্বর ২০২৬-এর সিকিউরিটি আপডেট (KB5135566) ইনস্টল করার সময় 0x800f081f এরর কোড দেখা দিচ্ছে। এই সমস্যাটি সমাধানের জন্য Microsoft ব্যবহারকারীদের Windows Updat",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-18_art-37",
+    "date": "2026-12-18",
+    "date_pretty": "18 Dec 2026",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "source_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "report_url": "2026-12-18/index.html#art-37",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Tsinghua University-এর গবেষক Kaiyi Zhang একটি নতুন অ্যালগরিদম প্রকাশ করেছেন যা AI-এর সহায়তায় তৈরি এবং এটি Elliptic Curve Cryptography (ECC) ভেঙে ফেলার দাবি করে। এই অ্যালগরিদমটি Bitcoin এবং Ethereum-এর মতো প্ল্যাটফর্মের স",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Bitcoin",
+      "Ethereum",
+      "OpenAI"
+    ]
+  },
+  {
     "id": "2026-12-17_art-1",
     "date": "2026-12-17",
     "date_pretty": "17 Dec 2026",
