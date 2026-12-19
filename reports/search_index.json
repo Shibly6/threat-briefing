@@ -1,5 +1,709 @@
 [
   {
+    "id": "2026-12-19_art-1",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "report_url": "2026-12-19/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Mitel-এর MiCollab এবং MiVoice Business Solution Virtual Instance (MiVB SVI) প্রোডাক্টগুলোতে আটটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা বর্তমানে Threat Actor-রা সক্রিয়ভাবে Exploitation করছে। এই Vulnerability গুলোর মধ্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-146888",
+      "CVE-2026-146879",
+      "CVE-2026-146868",
+      "CVE-2026-146859",
+      "CVE-2026-146857",
+      "CVE-2026-155117",
+      "CVE-2026-155111",
+      "CVE-2026-155112",
+      "CVE-2026-155121"
+    ],
+    "vendors": [
+      "Mitel"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-2",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-19/index.html#art-2",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন ১০টি Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Vulnerability গুলোর মধ্যে Mitel MiCollab এবং Acronis Backup-এর বিভিন্ন ত্র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-146857",
+      "CVE-2026-146859",
+      "CVE-2026-146868",
+      "CVE-2026-146879",
+      "CVE-2026-146888",
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-155111",
+      "CVE-2026-155112",
+      "CVE-2026-155117"
+    ],
+    "vendors": [
+      "Mitel",
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-3",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "report_url": "2026-12-19/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Acronis Backup plugin-এর দুটি নতুন high-severity Privilege Escalation Vulnerability (CVE-2026-152070 এবং CVE-2026-152079) বর্তমানে in-the-wild Exploitation-এর শিকার হচ্ছে। এই Vulnerability-গুলো cPanel এবং WHM এনভায়রনমেন",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152070",
+      "CVE-2026-152079"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-4",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "In Other News: Deloitte Breach Affects 390k, Google's Gemini Titanium, Record Crypto Theft",
+    "source_url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "report_url": "2026-12-19/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "এই সপ্তাহে সাইবার নিরাপত্তা জগতে বেশ কিছু গুরুত্বপূর্ণ ঘটনা ঘটেছে। Deloitte-এর payroll সিস্টেমে Data Breach-এর ফলে প্রায় ৩৯০,০০০ ব্যবহারকারীর তথ্য ফাঁস হয়েছে। CISA তাদের KEV তালিকায় নতুন ১৫টি Vulnerability যুক্ত করেছে যা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-123007"
+    ],
+    "vendors": [
+      "Deloitte",
+      "F5",
+      "Veeam",
+      "Grafana",
+      "Next.js",
+      "Apache",
+      "OpenAI",
+      "NGINX",
+      "ESET",
+      "AWS",
+      "Google",
+      "Microsoft",
+      "PostgreSQL",
+      "Envoy",
+      "Nvidia",
+      "LiteLLM",
+      "Barnes & Noble"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-5",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "source_url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "report_url": "2026-12-19/index.html#art-5",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Extortion",
+    "summary_bn": "২০২৬ সালে 'The Com' নামক একটি সাইবার অপরাধী গোষ্ঠী বিভিন্ন প্রতিষ্ঠানের বৈধ Identity এবং OAuth tokens ব্যবহার করে অত্যন্ত কৌশলে Lateral Movement পরিচালনা করছে। এই Threat Actor-রা Ransomware ব্যবহার না করে সরাসরি সংবেদনশী",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-6",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "report_url": "2026-12-19/index.html#art-6",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "SonicWall তাদের SMA 1000 Series অ্যাপ্লায়েন্সে একটি critical Authentication Bypass Vulnerability শনাক্ত করেছে, যা CVE-2026-152654 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-টি ম্যানেজমেন্ট কনসোল REST API-তে বিদ্যমান, যা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152654",
+      "CVE-2026-15409",
+      "CVE-2026-15410",
+      "CVE-2026-83548",
+      "CVE-2026-83549",
+      "CVE-2026-102255"
+    ],
+    "vendors": [
+      "SonicWall"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-7",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "report_url": "2026-12-19/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "SonicWall তাদের SMA 1000 Series অ্যাপ্লায়েন্সে একটি critical Authentication Bypass Vulnerability (CVE-2026-152654) শনাক্ত করেছে, যা CVSS স্কোর ৯.৮। এই Vulnerability-এর মাধ্যমে একজন unauthenticated remote attacker ম্যানে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "vendors": [
+      "SonicWall"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-8",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "source_url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "report_url": "2026-12-19/index.html#art-8",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "SonicWall তাদের SMA 1000 সিরিজের অ্যাপ্লায়েন্সে একটি critical Vulnerability (CVE-2026-152654) শনাক্ত করেছে, যা Authentication Bypass এর মাধ্যমে রিমোট অ্যাটাকারদের ডিভাইসের কনফিগারেশন অ্যাক্সেস এবং অপারেটিং সিস্টেমের ওপর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "vendors": [
+      "SonicWall"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-9",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "source_url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "report_url": "2026-12-19/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "1Password ব্রাউজার এক্সটেনশনে একটি Side-channel attack শনাক্ত করা হয়েছে, যার মাধ্যমে কোনো ক্ষতিকারক ওয়েবসাইট ব্যবহারকারীর Autofill মেনুর উচ্চতা পরিমাপ করে সংবেদনশীল তথ্য যেমন- email address, user name এবং credit card-এর ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "1Password"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-10",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "source_url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "report_url": "2026-12-19/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Drupal-এর JSON:API মডিউলে একটি নতুন Vulnerability (CVE-2026-154269) শনাক্ত করা হয়েছে, যা বর্তমানে Zero-Day হিসেবে সক্রিয়ভাবে Exploited হচ্ছে। Anthropic-এর OSS Scanner দ্বারা আবিষ্কৃত এই ত্রুটিটির কারণে একজন unauthenticat",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-154269",
+      "CVE-2026-132165"
+    ],
+    "vendors": [
+      "Drupal"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-11",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "source_url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "report_url": "2026-12-19/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Quest Diagnostics-এর Quanum Lab Services Manager (LSM) সিস্টেমে একটি Data Breach-এর ফলে প্রায় ২.৪৫ মিলিয়ন রোগীর ব্যক্তিগত এবং মেডিকেল তথ্য ফাঁস হয়েছে। Threat Actor-রা সিস্টেমটিতে অননুমোদিত অ্যাক্সেস পাওয়ার মাধ্যমে রোগীদে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Quest Diagnostics"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-12",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "source_url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "report_url": "2026-12-19/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "পোল্যান্ডের দুটি প্রধান জ্বালানি কোম্পানি Orlen এবং Tauron সম্প্রতি ভয়াবহ cyberattack-এর শিকার হয়েছে, যার ফলে তাদের অপারেশনাল কার্যক্রম এবং গ্রাহক তথ্যের নিরাপত্তা ঝুঁকির মুখে পড়েছে। Orlen-এর ক্ষেত্রে fuel station-গুলোতে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Orlen",
+      "Tauron"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-13",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "report_url": "2026-12-19/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "REF1732 নামক Threat Actor একটি নতুন Rust-based ব্যাকডোর 'SUOMIRAT' ব্যবহার করছে, যা ClickFix সোশ্যাল ইঞ্জিনিয়ারিং এবং KongTuke TDS-এর মাধ্যমে ছড়ানো হচ্ছে। এই Malware-টি একটি legitimately signed Embarcadero বাইনারি ব্যবহা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Embarcadero",
+      "Mozilla",
+      "WordPress"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-14",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "report_url": "2026-12-19/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Barracuda Networks তাদের Email Security Gateway (ESG)-এ একটি গুরুতর Zero-Day Vulnerability (CVE-2026-151754) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Command Injection অ্যাটাকের জন্য ব্যবহৃত হচ্ছে। এই ত্রুটিটি কোনো প্রকার Au",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-151754",
+      "CVE-2023-7102",
+      "CVE-2023-2868",
+      "CVE-2026-116606",
+      "CVE-2026-111560"
+    ],
+    "vendors": [
+      "Barracuda Networks"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-15",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "source_url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "report_url": "2026-12-19/index.html#art-15",
+    "source_name": "BleepingComputer",
+    "category": "Security Incident",
+    "summary_bn": "ক্লাউড-ভিত্তিক অ্যাকাউন্টিং প্ল্যাটফর্ম FreshBooks একটি নিরাপত্তা হুমকির কারণে তাদের সমস্ত সিস্টেম অফলাইনে নিতে বাধ্য হয়েছে। ১৭ ডিসেম্বর, ২০২৬ তারিখে এই Threat শনাক্ত হওয়ার পর কোম্পানিটি সতর্কতামূলক ব্যবস্থা হিসেবে তাদের",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "FreshBooks"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-16",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "source_url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "report_url": "2026-12-19/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "1Password-এ একটি গুরুতর Data Breach সংঘটিত হয়েছে, যেখানে একজন Threat Actor নকল Job Interview-এর মাধ্যমে কোম্পানির একজন ডেভেলপারকে টার্গেট করে। আক্রমণকারী একটি Malicious code-এর মাধ্যমে ডেভেলপারের ডিভাইসে প্রবেশ করে GitHu",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "1Password",
+      "GitHub",
+      "AWS"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-17",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "report_url": "2026-12-19/index.html#art-17",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Broadcom সম্প্রতি VMware-এর বিভিন্ন প্রোডাক্ট যেমন ESX, vCenter, Workstation এবং Fusion-এর ১৩টি Vulnerability সমাধানের জন্য সিকিউরিটি আপডেট প্রকাশ করেছে। এর মধ্যে তিনটি Critical-severity ইস্যু রয়েছে, যা একজন Threat Actor",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-149556",
+      "CVE-2026-149557",
+      "CVE-2026-149558",
+      "CVE-2026-149568",
+      "CVE-2026-149559",
+      "CVE-2026-149565"
+    ],
+    "vendors": [
+      "Broadcom",
+      "VMware"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-18",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "report_url": "2026-12-19/index.html#art-18",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "ServiceNow তাদের AI Platform-এ তিনটি গুরুত্বপূর্ণ Vulnerability শনাক্ত করেছে, যার মধ্যে CVE-2026-138442 একটি critical-rated sandbox escape flaw। এই Vulnerability-টি ব্যবহার করে একজন unauthenticated Threat Actor সহজেই scr",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-133518",
+      "CVE-2026-129922"
+    ],
+    "vendors": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-19",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-19/index.html#art-19",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Ping Identity-এর PingAM সার্ভারে একটি critical-severity Vulnerability (CVE-2026-133146) শনাক্ত করেছে, যা বর্তমানে in-the-wild Exploitation-এর শিকার হচ্ছে। এই Vulnerability-টি improper validation-এর কারণে ঘট",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-80325",
+      "CVE-2026-80326"
+    ],
+    "vendors": [
+      "Ping Identity"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-20",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "report_url": "2026-12-19/index.html#art-20",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "LiteLLM proxy-তে একাধিক গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা একজন Threat Actor-কে সম্পূর্ণ Administrative control গ্রহণ এবং AI provider API key চুরির সুযোগ করে দেয়। এই ত্রুটিগুলোর মধ্যে কিছু Critical Severity-র, যা ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LiteLLM"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-21",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "source_url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "report_url": "2026-12-19/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "AI chatbot-এর ক্রমবর্ধমান ব্যবহারের ফলে প্রতিষ্ঠানগুলো নতুন ধরনের নিরাপত্তা ঝুঁকির সম্মুখীন হচ্ছে। এই নন-deterministic সিস্টেমগুলো অনেক সময় প্রতিষ্ঠানের পলিসি লঙ্ঘন করে ভুল বা নিষিদ্ধ তথ্য প্রদান করে, যা বড় ধরনের reputat",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anaconda",
+      "Enkrypt AI"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-22",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "source_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "report_url": "2026-12-19/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন করে ২১টি Vulnerability যুক্ত করেছে, যার মধ্যে Ping Identity PingAM, Barracuda Email Security Gateway (ESG) এবং Drupal Core-এর গুরুতর ত্রুটিগুলো অন্তর্ভুক্ত।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-151754",
+      "CVE-2026-154269",
+      "CVE-2022-0342",
+      "CVE-2023-45648"
+    ],
+    "vendors": [
+      "Ping Identity",
+      "Barracuda",
+      "Drupal",
+      "Zyxel",
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-23",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "source_url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "report_url": "2026-12-19/index.html#art-23",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Barracuda তাদের Email Security Gateway (ESG) অ্যাপ্লায়েন্সে একটি critical Command Injection Vulnerability শনাক্ত করেছে, যা CVE-2026-151754 হিসেবে ট্র্যাক করা হচ্ছে। এই Zero-Day Vulnerability-টি ব্যবহার করে Threat Actor-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-151754",
+      "CVE-2026-116606",
+      "CVE-2026-111560"
+    ],
+    "vendors": [
+      "Barracuda"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-24",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "report_url": "2026-12-19/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apache Software Foundation তাদের Apache Traffic Server-এ মোট ৩৯টি Vulnerability সংশোধন করেছে, যার মধ্যে দুটি Vulnerability-এর CVSS 3.1 স্কোর ১০.০। এই ত্রুটিগুলোর মধ্যে প্রধানত Request Smuggling এবং IP-based access contro",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-150577",
+      "CVE-2026-150543",
+      "CVE-2026-150536",
+      "CVE-2026-150582",
+      "CVE-2026-150542",
+      "CVE-2026-150548"
+    ],
+    "vendors": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-25",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Accelerating the transition to stronger cryptography | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "report_url": "2026-12-19/index.html#art-25",
+    "source_name": "Microsoft Security Blog",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের সিকিউরিটি ব্লগে AI-enabled সাইবার আক্রমণ যেমন ARTEX থেকে ব্যবসা প্রতিষ্ঠানগুলোকে সুরক্ষিত রাখার কৌশল নিয়ে আলোচনা করেছে। এই নিবন্ধে প্যাচিংয়ের বাইরে গিয়ে শক্তিশালী ক্রিপ্টোগ্রাফি গ্রহণের ওপর গুরুত্ব দেওয়া ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-26",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "source_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "report_url": "2026-12-19/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Espionage",
+    "summary_bn": "ইরানি Threat Actor-দের একটি দল Atlantic Council এবং CBS News-এর মতো নকল ওয়েবসাইট ব্যবহার করে একটি সাইবার Espionage ক্যাম্পেইন চালাচ্ছে। এই ক্যাম্পেইনে macOS এবং Windows ব্যবহারকারীদের লক্ষ্য করে ClickFix-স্টাইল ল্যুর ব্য",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-27",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "source_url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "report_url": "2026-12-19/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "১৩-১৪ ডিসেম্বর Microsoft-এর একটি অভ্যন্তরীণ Security Scan-এর কারণে Azure-এ বড় ধরনের বিভ্রাট দেখা দেয়। এই Scan-টি Host Agent-এর একটি সুপ্ত Bug-কে সক্রিয় করে তোলে, যার ফলে Azure স্বয়ংক্রিয়ভাবে বেশ কিছু Storage Server বন্ধ ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-28",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "source_url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "report_url": "2026-12-19/index.html#art-28",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "বর্তমান AI অ্যাপ্লিকেশনগুলোতে ব্যবহৃত Guardrails এবং নিরাপত্তা ব্যবস্থাগুলো কতটা কার্যকর তা যাচাই করার জন্য নিয়মিত Security Control Validation প্রয়োজন। নিবন্ধটিতে উল্লেখ করা হয়েছে যে, শুধুমাত্র Guardrail চালু রাখাই যথেষ্",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OWASP"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-29",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "report_url": "2026-12-19/index.html#art-29",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Deloitte একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে প্রায় ৩৯০,০০০ কর্মীর ব্যক্তিগত এবং আর্থিক তথ্য চুরি হয়েছে। ২১ সেপ্টেম্বর, ২০২৬-এ শনাক্ত হওয়া এই ঘটনায় Threat Actor-রা কর্মীদের নাম, Social Security numbers, জন্ম ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Deloitte"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-30",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "1Password links November security breach to fake job interview",
+    "source_url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "report_url": "2026-12-19/index.html#art-30",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "1Password সম্প্রতি একটি নিরাপত্তা লঙ্ঘনের ঘটনা নিশ্চিত করেছে, যেখানে একজন ডেভেলপারের ব্যক্তিগত কম্পিউটারে Malware সংক্রমণের মাধ্যমে Threat Actor-রা কোম্পানির অভ্যন্তরীণ সিস্টেমে প্রবেশাধিকার পায়। একটি ভুয়া চাকরির ইন্টারভ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "1Password"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-31",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "report_url": "2026-12-19/index.html#art-31",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "1Password-এর একজন ডেভেলপারের ব্যক্তিগত কম্পিউটারে একটি ভুয়া Job Interview-এর মাধ্যমে ম্যালওয়্যারযুক্ত কোডিং এক্সারসাইজ রান করার ফলে এই Security Breach-টি ঘটে। আক্রমণকারী একটি চুরি করা GitHub token ব্যবহার করে কোম্পানির ই",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "1Password"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-32",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "MDASH helps teams strengthen cryptography in source code | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "report_url": "2026-12-19/index.html#art-32",
+    "source_name": "Microsoft Security Blog",
+    "category": "Advisory",
+    "summary_bn": "Microsoft-এর MDASH টুলটি ডেভেলপারদের সোর্স কোডের মধ্যে ক্রিপ্টোগ্রাফিক ইমপ্লিমেন্টেশন শক্তিশালী করতে সহায়তা করে। এটি মূলত কোডবেসে ক্রিপ্টোগ্রাফিক Vulnerability শনাক্ত এবং তা সমাধানের মাধ্যমে সিকিউরিটি উন্নত করার জন্য ডিজ",
+    "severity": "low",
+    "score": 78,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-19_art-33",
+    "date": "2026-12-19",
+    "date_pretty": "19 Dec 2026",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "source_url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+    "report_url": "2026-12-19/index.html#art-33",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Palo Alto Networks সম্প্রতি AI agent এবং সংশ্লিষ্ট credential সুরক্ষার জন্য Clutch Security নামক একটি স্টার্টআপ অধিগ্রহণের ঘোষণা দিয়েছে। এই চুক্তির মাধ্যমে Palo Alto Networks তাদের Prisma AIRS এবং Idira প্ল্যাটফর্মে উন্ন",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks",
+      "Clutch Security"
+    ]
+  },
+  {
     "id": "2026-12-18_art-1",
     "date": "2026-12-18",
     "date_pretty": "18 Dec 2026",
