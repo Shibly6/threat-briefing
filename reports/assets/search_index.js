@@ -1,5 +1,147 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-20_art-1",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "source_url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "report_url": "2026-12-20/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Google Project Zero-এর গবেষক Jann Horn Linux kernel-এর একটি critical Use-after-free Vulnerability নিয়ে নতুন গবেষণা প্রকাশ করেছেন। CVE-2026-98432 হিসেবে চিহ্নিত এই ত্রুটিটি মূলত IPv4 TCP connection হ্যান্ডেল করার সময় ঘটে।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-98432"
+    ],
+    "vendors": [
+      "Linux",
+      "Red Hat"
+    ]
+  },
+  {
+    "id": "2026-12-20_art-2",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "report_url": "2026-12-20/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Acronis Backup plugin-এর দুটি high-severity Vulnerability-কে তাদের KEV catalog-এ যুক্ত করেছে, যা Linux hosting server-গুলোকে ঝুঁকির মুখে ফেলেছে। CVE-2026-152070 এবং CVE-2026-152079 নামক এই ত্রুটিগুলো মূলত i",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-87886",
+      "CVE-2026-87887",
+      "CVE-2026-155513",
+      "CVE-2026-152080",
+      "CVE-2026-155514"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-20_art-3",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "report_url": "2026-12-20/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Acronis সম্প্রতি তাদের cPanel & WHM-এর জন্য তৈরি Backup plugin-এ দুটি গুরুতর Vulnerability শনাক্ত করেছে, যা বর্তমানে in-the-wild Exploited হচ্ছে। CVE-2026-152070 এবং CVE-2026-152079 চিহ্নিত এই ত্রুটিগুলো মূলত Local Privi",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-87887"
+    ],
+    "vendors": [
+      "Acronis"
+    ]
+  },
+  {
+    "id": "2026-12-20_art-4",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "source_url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "report_url": "2026-12-20/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Threat Actor",
+    "summary_bn": "একজন রাশিয়ান নাগরিক Artem Vladimirovich Revenskii-কে মার্কিন যুক্তরাষ্ট্র এবং ইউরোপের oil and gas infrastructure-এর ICS ও SCADA সিস্টেমে সাইবার আক্রমণের দায়ে আট বছর চার মাসের কারাদণ্ড দেওয়া হয়েছে। তিনি Sector16 নামক একটি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-20_art-5",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "source_url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "report_url": "2026-12-20/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "জাপানি গেমিং কোম্পানি Konami তাদের Konami Style অনলাইন স্টোরে একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে ২০০৩ সাল থেকে ২০২৬ সাল পর্যন্ত প্রায় ২.২৪ মিলিয়ন গ্রাহকের রেজিস্ট্রেশন রেকর্ড এবং ৬ মিলিয়ন শিপিং ট্রানজ্যাকশন",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Konami"
+    ]
+  },
+  {
+    "id": "2026-12-20_art-6",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "report_url": "2026-12-20/index.html#art-6",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Threat actors GitHub-এ বিভিন্ন ওপেন সোর্স প্রজেক্টের bug report-এ AI-generated বা কাস্টমাইজড fake fix কমেন্ট করে ব্যবহারকারীদের প্রতারিত করছে। এই কমেন্টগুলোতে থাকা একটি ক্ষতিকারক PowerShell কমান্ড রান করলে তা মেমরিতে একট",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI",
+      "Anthropic",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-20_art-7",
+    "date": "2026-12-20",
+    "date_pretty": "20 Dec 2026",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "report_url": "2026-12-20/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Apple App Store-এ পাঁচটি ভুয়া 'Meta Muse' অ্যাপ শনাক্ত করা হয়েছে, যা ব্যবহারকারীদের Facebook অ্যাকাউন্ট হ্যাক করার জন্য ডিজাইন করা হয়েছে। এই অ্যাপগুলো অ্যাপল রিভিউ প্রসেস ফাঁকি দিতে সক্ষম কারণ এগুলো শুরুতে সাধারণ AI টুল ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Meta"
+    ]
+  },
+  {
     "id": "2026-12-19_art-1",
     "date": "2026-12-19",
     "date_pretty": "19 Dec 2026",
