@@ -1,5 +1,48 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-21_art-1",
+    "date": "2026-12-21",
+    "date_pretty": "21 Dec 2026",
+    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "source_url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "report_url": "2026-12-21/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Mitel তাদের MiCollab এবং MiVB SVI প্রোডাক্টে আটটি গুরুতর Vulnerability শনাক্ত করেছে যা বর্তমানে in-the-wild Exploitation-এর শিকার হচ্ছে। এই Vulnerability-গুলোর মধ্যে SQL Injection, Remote Code Execution (RCE), এবং Comman",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-146857",
+      "CVE-2026-146859",
+      "CVE-2026-146868",
+      "CVE-2026-146879",
+      "CVE-2026-146888",
+      "CVE-2026-155111",
+      "CVE-2026-155112",
+      "CVE-2026-155117"
+    ],
+    "vendors": [
+      "Mitel"
+    ]
+  },
+  {
+    "id": "2026-12-21_art-2",
+    "date": "2026-12-21",
+    "date_pretty": "21 Dec 2026",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "report_url": "2026-12-21/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "Artem Vladimirovich Revenskii নামক একজন হ্যাকারকে রাশিয়ার মদদপুষ্ট Threat Actor গ্রুপ Sector16-এর সাথে মিলে যুক্তরাষ্ট্রের জ্বালানি খাতের Industrial Control Systems (ICS) এবং SCADA সিস্টেমে সাইবার আক্রমণের দায়ে ১০০ মাসের",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
     "id": "2026-12-20_art-1",
     "date": "2026-12-20",
     "date_pretty": "20 Dec 2026",
