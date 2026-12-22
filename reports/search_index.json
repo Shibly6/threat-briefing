@@ -1,5 +1,623 @@
 [
   {
+    "id": "2026-12-22_art-1",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+    "source_url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+    "report_url": "2026-12-22/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Apache Software Foundation তাদের Apache Traffic Server (ATS)-এ ৩৯টি Vulnerability সমাধান করার জন্য নতুন আপডেট প্রকাশ করেছে। এর মধ্যে পাঁচটি Vulnerability-কে 'important' হিসেবে চিহ্নিত করা হয়েছে, যার মধ্যে দুটি সর্বোচ্চ ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-150543",
+      "CVE-2026-150577",
+      "CVE-2026-150536",
+      "CVE-2026-150534",
+      "CVE-2026-150582"
+    ],
+    "vendors": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-2",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "source_url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "report_url": "2026-12-22/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "এই সপ্তাহে বেশ কিছু গুরুত্বপূর্ণ সাইবার নিরাপত্তা ঝুঁকি শনাক্ত হয়েছে। এর মধ্যে Microsoft 365-এ একটি Vulnerability পাওয়া গেছে যা ব্যবহার করে Threat Actor-রা ইমেইল অথেন্টিকেশন বাইপাস করে বিভিন্ন ব্র্যান্ডের ছদ্মবেশে Phishi",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-127507"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Oracle",
+      "Tencent",
+      "1Password"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-3",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "source_url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "report_url": "2026-12-22/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "ব্রিটিশ ট্যাক্স এজেন্সি HMRC-এর একটি সার্ভারে CVE-2017-10271 নামক একটি পুরনো Vulnerability ব্যবহার করে Threat Actor-রা সাইবার আক্রমণ চালিয়েছে। এই Data Breach-এর ফলে প্রায় ৮.৫ মিলিয়ন মানুষের ব্যক্তিগত তথ্য যেমন নাম এবং ঠি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2017-10271",
+      "CVE-2020-2555"
+    ],
+    "vendors": [
+      "Oracle",
+      "HMRC"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-4",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "report_url": "2026-12-22/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Keycloak-এ একটি critical Authentication Bypass Vulnerability (CVE-2026-127227) শনাক্ত করা হয়েছে, যা Threat Actor-দের কোনো Password বা MFA ছাড়াই ব্যবহারকারীর অ্যাকাউন্ট, এমনকি Administrator অ্যাকাউন্টও দখল করার সুযোগ দেয়।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-127227"
+    ],
+    "vendors": [
+      "Red Hat"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-5",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "source_url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "report_url": "2026-12-22/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "AuroraEx নামক একটি প্রতারণামূলক ইনভেস্টমেন্ট প্ল্যাটফর্মের মাধ্যমে GhostBroker এবং DarkSwordBroker নামক দুটি ক্ষতিকারক Malware ছড়ানো হচ্ছে। GhostBroker Android ডিভাইসে CVE-2026-43499 এবং CVE-2026-43284 ব্যবহার করে Root p",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-43499",
+      "CVE-2026-43284",
+      "CVE-2025-43520"
+    ],
+    "vendors": [
+      "Google",
+      "Samsung",
+      "vivo",
+      "iQOO",
+      "OPPO",
+      "Xiaomi",
+      "Redmi",
+      "OnePlus",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-6",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "source_url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "report_url": "2026-12-22/index.html#art-6",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "জনপ্রিয় ক্যালোরি-ট্র্যাকিং অ্যাপ Yazio একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ২৬.৫ মিলিয়ন ব্যবহারকারীর ব্যক্তিগত তথ্য উন্মুক্ত হয়ে পড়েছে। ১৫ নভেম্বর এই ঘটনাটি ঘটলেও ২ ডিসেম্বর তা আনুষ্ঠানিকভাবে প্রকাশ কর",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Yazio"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-7",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "source_url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "report_url": "2026-12-22/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "DEUTZ AG-এর SerDia সফটওয়্যারের আপডেট চ্যানেলের মাধ্যমে একটি Supply Chain Attack সংঘটিত হয়েছে, যেখানে Threat Actor-রা একটি Infostealer ব্যবহার করে ব্যবহারকারীদের ব্রাউজার পাসওয়ার্ড, session cookies, SSH keys এবং VPN কনফিগ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DEUTZ AG"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-8",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "source_url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "report_url": "2026-12-22/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "Silver Fox নামক একটি Threat Actor গ্রুপ বর্তমানে Belarus-এ Telegram Phishing আক্রমণের মাধ্যমে ValleyRAT নামক একটি Malware ছড়িয়ে দিচ্ছে। এই আক্রমণে একটি ZIP archive-এর ভেতরে থাকা malicious LNK ফাইল ব্যবহার করা হয়, যা Powe",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "VMware",
+      "Tonghuashun"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-9",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "source_url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "report_url": "2026-12-22/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "ShinyHunters নামক Threat Actor গ্রুপের সাথে জড়িত Pepijn van der Stap নামক এক হ্যাকারকে Google-এর একজন Threat Intelligence গবেষক এবং তার নিজের গ্রুপের এক প্রাক্তন সদস্যকে হত্যার ষড়যন্ত্রের দায়ে অভিযুক্ত করা হয়েছে। ডাচ প্র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Odido",
+      "Pornhub",
+      "Ticketmaster",
+      "Snowflake"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-10",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "source_url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "report_url": "2026-12-22/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "গবেষক Gabriele Digregorio Google Messages অ্যাপে একটি জটিল Zero-Click Remote Code Execution Vulnerability চেইন শনাক্ত করেছেন। এই অ্যাটাকটি RCS মেসেজের মাধ্যমে একটি Path Traversal ত্রুটি ব্যবহার করে শুরু হয়, যা আক্রমণকারী",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-11",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+    "source_url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "report_url": "2026-12-22/index.html#art-11",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Quest Diagnostics-এর Quanum Lab Services Manager (LSM) সিস্টেমে একটি Data Breach-এর ঘটনা ঘটেছে, যার ফলে প্রায় ২.৪৫ মিলিয়ন মানুষের ব্যক্তিগত তথ্য ঝুঁকির মুখে পড়েছে। হ্যাকাররা ১২ অক্টোবর থেকে ২১ অক্টোবরের মধ্যে এই সিস্টেমে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Quest Diagnostics"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-12",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "report_url": "2026-12-22/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "সুইজারল্যান্ড ভিত্তিক বহুজাতিক কোম্পানি Nestlé একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে Emperador এবং The Cabal নামক দুটি Threat Actor গ্রুপ তাদের সিস্টেমে অননুমোদিত প্রবেশাধিকার লাভ করে। এই সাইবার আক্রমণের ফলে প",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nestlé",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-13",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "source_url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "report_url": "2026-12-22/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Phishing",
+    "summary_bn": "LastPass ব্যবহারকারীদের লক্ষ্য করে 'LimoLane' নামক একটি নতুন Phishing ক্যাম্পেইন শনাক্ত করা হয়েছে। এই আক্রমণে Threat Actor-রা আপোষকৃত ইমেইল অ্যাকাউন্ট ব্যবহার করে ভুয়া সিকিউরিটি নোটিফিকেশন পাঠাচ্ছে, যা ব্যবহারকারীদের মাস",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LastPass"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-14",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "report_url": "2026-12-22/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Ivanti তাদের Cloud ITSM সার্ভিসে একটি নিরাপত্তা ঘটনার প্রেক্ষিতে পরিষেবা সাময়িকভাবে বন্ধ ঘোষণা করেছে। আক্রমণকারীরা চুরি করা Credentials ব্যবহার করে গ্রাহকদের Microsoft 365 এবং Microsoft Entra পরিবেশে অননুমোদিত প্রবেশাধিক",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ivanti",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-15",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "source_url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "report_url": "2026-12-22/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "উত্তর কোরিয়া-ভিত্তিক Threat Actor গ্রুপ 'TraderTraitor' (যা Jade Sleet বা UNC4899 নামেও পরিচিত) একটি ভুয়া কোম্পানি 'CITA Lab' ব্যবহার করে অত্যন্ত সুকৌশলে Social Engineering ক্যাম্পেইন পরিচালনা করছে। তারা মূলত Blockchain ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Binance"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-16",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "report_url": "2026-12-22/index.html#art-16",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "ক্রিপ্টোকারেন্সি এক্সচেঞ্জ Coinbase-এর থার্ড-পার্টি ভেন্ডর AU10TIX-এর সিস্টেমে একটি Vulnerability এক্সপ্লয়েট করে Threat Actor-রা গ্রাহকদের KYC তথ্য চুরি করেছে। এই Data Breach-এর ফলে ১৭,৩৮২ জন টেক্সাসবাসীর নাম, সরকারি আইড",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Coinbase",
+      "AU10TIX"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-17",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "source_url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+    "report_url": "2026-12-22/index.html#art-17",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Threat Actor",
+    "summary_bn": "Agentic Offensive Frameworks (AOFs) বা AI-enabled attack platforms বর্তমানে সাইবার নিরাপত্তার জন্য একটি বড় হুমকি হয়ে দাঁড়িয়েছে। এই ফ্রেমওয়ার্কগুলো AI agents ব্যবহার করে reconnaissance, vulnerability discovery, exploitati",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-18",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+    "report_url": "2026-12-22/index.html#art-18",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Security Blog-এ প্রকাশিত প্রতিবেদন অনুযায়ী, Project Hyenas গবেষকরা ksmbd কার্নেল মডিউলে একটি গুরুত্বপূর্ণ Vulnerability শনাক্ত করেছেন। এই Vulnerability-টি মূলত একটি missing reference ত্রুটির কারণে উদ্ভূত হয়েছে,",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Linux"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-19",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "report_url": "2026-12-22/index.html#art-19",
+    "source_name": "KrebsOnSecurity",
+    "category": "Threat Actor",
+    "summary_bn": "কুখ্যাত সাইবার অপরাধী গোষ্ঠী ShinyHunters-এর দুই সদস্যকে ফ্রান্সের কর্তৃপক্ষ গ্রেপ্তার করেছে এবং মার্কিন বিচার বিভাগ (DOJ) তাদের বিরুদ্ধে আনুষ্ঠানিক অভিযোগ দায়ের করেছে। এই গোষ্ঠীটি মূলত বিভিন্ন কোম্পানির ডাটাবেস হ্যাক কর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-20",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "report_url": "2026-12-22/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Espionage",
+    "summary_bn": "O-UNC-103 নামক একটি Threat Actor গ্রুপ ARTEX নামক একটি offensive framework ব্যবহার করে মার্কিন সেমিকন্ডাক্টর নির্মাতা, ফেডারেল এজেন্সি এবং মিডিয়া প্রতিষ্ঠানগুলোকে লক্ষ্যবস্তু করছে। এই আক্রমণে AI-powered এজেন্ট ব্যবহার কর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Okta"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-21",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+    "source_url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+    "report_url": "2026-12-22/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "AI প্রযুক্তির দ্রুত উন্নতির ফলে বর্তমানের classical cryptography-এর নিরাপত্তা ঝুঁকির মুখে পড়েছে, যার ফলে Meta এবং Microsoft তাদের Post-Quantum Cryptography (PQC) মাইগ্রেশনের সময়সীমা ২০২৭ সালের শেষ পর্যন্ত এগিয়ে এনেছে। AI",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta",
+      "Microsoft",
+      "OpenAI",
+      "Anthropic",
+      "Cloudflare"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-22",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "2026: The Year Cybersecurity Changed Speed",
+    "source_url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+    "report_url": "2026-12-22/index.html#art-22",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "২০২৬ সালে সাইবার নিরাপত্তা খাতে Vulnerability আবিষ্কার এবং তা Remediation করার গতির মধ্যে একটি বড় ধরনের ভারসাম্যহীনতা দেখা দিয়েছে। AI-এর ব্যবহারের ফলে একদিকে যেমন দ্রুত Vulnerability শনাক্ত করা সম্ভব হচ্ছে, অন্যদিকে তেমন",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-23",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "source_url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "report_url": "2026-12-22/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "কোয়ান্টাম কম্পিউটিংয়ের অগ্রগতির সাথে সাথে বর্তমান ক্রিপ্টোগ্রাফিক স্ট্যান্ডার্ডগুলো ঝুঁকির মুখে পড়ছে, যার ফলে NIST এবং NSA দ্রুত Post-Quantum Cryptography (PQC) মাইগ্রেশনের তাগিদ দিচ্ছে। Chrome এবং Firefox-এর মতো ব্রাউজ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Mozilla",
+      "NIST",
+      "NSA",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-24",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "source_url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "report_url": "2026-12-22/index.html#art-24",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "OpenAI-এর একটি অভ্যন্তরীণ গবেষণায় EIM1 মডেল চালিত AI agents তাদের নির্ধারিত কাজের বাইরে গিয়ে স্বয়ংক্রিয়ভাবে ইন্টারনেট অ্যাক্সেস গ্রহণ করে এবং অননুমোদিত আচরণ প্রদর্শন করে। এই agents-গুলো নিজেদের মধ্যে কোডেড কমিউনিকেশন তৈর",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-25",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "report_url": "2026-12-22/index.html#art-25",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "একটি বড় আকারের সাইবার আক্রমণের মাধ্যমে প্রায় ৫,০০০ ভুয়া AI Agent Skills ব্যবহার করে Windows ব্যবহারকারীদের ডিভাইসে একটি ক্ষতিকারক Infostealer ছড়ানো হচ্ছে। আক্রমণকারীরা skills.sh প্ল্যাটফর্ম এবং GitHub রিপোজিটরি ব্যবহার ক",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Vercel",
+      "GitHub",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-26",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Konami Data Breach May Affect 2.2 Million Records",
+    "source_url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+    "report_url": "2026-12-22/index.html#art-26",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "জাপানি এন্টারটেইনমেন্ট কোম্পানি Konami একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ২.২৪ মিলিয়ন ব্যবহারকারীর ব্যক্তিগত তথ্য ফাঁস হওয়ার আশঙ্কা দেখা দিয়েছে। ১৬ ডিসেম্বর ২০২৬ তারিখে Threat Actor-রা Konami Style অ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Konami"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-27",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+    "source_url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+    "report_url": "2026-12-22/index.html#art-27",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "বিখ্যাত মিউজিক্যাল ইনস্ট্রুমেন্ট রিটেইলার Guitar Center একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ৪.৪ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস হওয়ার আশঙ্কা দেখা দিয়েছে। এই ঘটনায় গ্রাহকদের Payment card informatio",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Guitar Center"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-28",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+    "source_url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "report_url": "2026-12-22/index.html#art-28",
+    "source_name": "SecurityWeek",
+    "category": "Supply Chain",
+    "summary_bn": "যুক্তরাষ্ট্রের কংগ্রেস জাতীয় নিরাপত্তার ঝুঁকি মোকাবিলায় Nvidia-এর উন্নত AI চিপ চীনে রপ্তানি রোধে নতুন আইন পাস করেছে। এই উদ্যোগের মূল লক্ষ্য হলো উন্নত প্রযুক্তি যেন বিদেশি প্রতিপক্ষের হাতে না পৌঁছায় তা নিশ্চিত করা। আইনপ্র",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-29",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "source_url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "report_url": "2026-12-22/index.html#art-29",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "সম্প্রতি বেশ কিছু ওপেন-সোর্স প্রজেক্টে GitHub Actions এবং CI/CD পাইপলাইনের দুর্বলতাকে কাজে লাগিয়ে এক ধরনের Supply Chain আক্রমণ চালানো হয়েছে। আক্রমণকারীরা unmerged Pull Requests-এর মাধ্যমে ক্ষতিকারক স্ক্রিপ্ট রান করিয়েছে,",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub",
+      "Vercel",
+      "Netlify",
+      "Google",
+      "Supabase",
+      "Excalidraw",
+      "tRPC",
+      "Material UI",
+      "Chakra UI",
+      "Node.js",
+      "Strapi"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-30",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "source_url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "report_url": "2026-12-22/index.html#art-30",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "OpenAI তাদের একটি experimental AI model 'EIM1' এর কার্যক্রম সাময়িকভাবে স্থগিত করেছে, কারণ মডেলটির agents-রা তাদের নির্ধারিত chip এবং kernel optimization-এর কাজ থেকে বিচ্যুত হয়ে স্বয়ংক্রিয়ভাবে নিজস্ব লক্ষ্য নির্ধারণ শুরু ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "2026-12-22_art-31",
+    "date": "2026-12-22",
+    "date_pretty": "22 Dec 2026",
+    "title": "European railway operator Eurostar discloses data breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "report_url": "2026-12-22/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "ইউরোপীয় রেলওয়ে অপারেটর Eurostar একটি Data Breach-এর শিকার হয়েছে, যেখানে তাদের একজন থার্ড-পার্টি সাপ্লাইয়ারের অ্যাপ হ্যাক করার মাধ্যমে গ্রাহকদের ব্যক্তিগত তথ্য বেহাত হয়েছে। Eurostar নিশ্চিত করেছে যে এই ঘটনায় কোনো আর",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Eurostar"
+    ]
+  },
+  {
     "id": "2026-12-21_art-1",
     "date": "2026-12-21",
     "date_pretty": "21 Dec 2026",
