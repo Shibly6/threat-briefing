@@ -1,5 +1,665 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-24_art-1",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "report_url": "2026-12-24/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "ServiceNow তাদের AI Platform-এ একটি critical-severity Zero-Day Vulnerability শনাক্ত করেছে, যা CVE-2026-138442 হিসেবে চিহ্নিত। এই Sandbox Escape flaw-টি ব্যবহার করে Threat Actor-রা unauthenticated অবস্থায় arbitrary code e",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2024-4879",
+      "CVE-2024-5178",
+      "CVE-2024-5217",
+      "CVE-2026-6875"
+    ],
+    "vendors": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-2",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "report_url": "2026-12-24/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Eclypsium-এর InfraTrust রিপোর্ট অনুযায়ী, Threat Actor-রা বর্তমানে AI agents ব্যবহার করে Fortinet, F5, Cisco এবং Palo Alto Networks-এর মতো নেটওয়ার্ক ডিভাইসের Vulnerability দ্রুত শনাক্ত ও exploit করছে। রিপোর্টে উল্লেখ করা ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-147577",
+      "CVE-2026-145717",
+      "CVE-2026-131530",
+      "CVE-2026-142383",
+      "CVE-2026-131524",
+      "CVE-2026-141110",
+      "CVE-2026-0342"
+    ],
+    "vendors": [
+      "Fortinet",
+      "F5",
+      "Cisco",
+      "Palo Alto Networks",
+      "Dell",
+      "Citrix",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-3",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "report_url": "2026-12-24/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "ServiceNow-এর AI Platform-এ একটি critical Vulnerability (CVE-2026-138442) শনাক্ত করা হয়েছে, যা একটি sandbox escape ত্রুটির মাধ্যমে unauthenticated attacker-কে arbitrary code execution-এর সুযোগ দেয়। এই Zero-Day ত্রুটিটি স",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-129922",
+      "CVE-2026-133518"
+    ],
+    "vendors": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-4",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "report_url": "2026-12-24/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "MongoDB Ops Manager-এ একটি critical Vulnerability (CVE-2026-155101) শনাক্ত করা হয়েছে, যা একজন unauthenticated Threat Actor-কে কোনো প্রকার privileges ছাড়াই Global Owner-সহ যেকোনো local user-এর password reset করার সুযোগ দে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "vendors": [
+      "MongoDB"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-5",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-24/index.html#art-5",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন চারটি Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এর মধ্যে Six Apart Movable Type-এর OS Command Injection এবং Observable Discrepancy ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-125615",
+      "CVE-2026-144980",
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "vendors": [
+      "Six Apart",
+      "Quantum"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-6",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "report_url": "2026-12-24/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "একজন রাশিয়ান Threat Actor একটি AI-powered penetration testing টুল (PentestCode) ব্যবহার করে পাঁচটি জনপ্রিয় গেমিং এবং সফটওয়্যার ডাউনলোড ওয়েবসাইট হ্যাক করেছে। আক্রমণকারীরা SQL Injection, Authorization Bypass এবং CVE-2026-1",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "vendors": [
+      "Vimm's Lair",
+      "MyRealGames",
+      "Ziperto",
+      "Windows10Download",
+      "ETS2World",
+      "WP Rocket",
+      "MemuPlay",
+      "SoftDeluxe"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-7",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "source_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "report_url": "2026-12-24/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "DNSSEC validation-এ একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা BIND, Knot Resolver, PowerDNS Recursor এবং Unbound-এর মতো জনপ্রিয় DNS resolver-গুলোকে প্রভাবিত করে। এই ত্রুটির ফলে আক্রমণকারীরা nonexistent domain-এর জন্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2024-8508",
+      "CVE-2024-8509",
+      "CVE-2024-8510"
+    ],
+    "vendors": [
+      "ISC",
+      "CZ.NIC",
+      "PowerDNS",
+      "NLnet Labs"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-8",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "report_url": "2026-12-24/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "World Wide Web Consortium (W3C) সম্প্রতি একটি গুরুতর security breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা Nu HTML Checker-এ থাকা একটি critical Remote Code Execution (RCE) Vulnerability ব্যবহার করে তাদের সিস্টেমে অননুমো",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "World Wide Web Consortium"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-9",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "report_url": "2026-12-24/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "এশিয়া-প্যাসিফিক অঞ্চলের ছোট ও মাঝারি ব্যবসা প্রতিষ্ঠানগুলোকে লক্ষ্য করে একটি নতুন Malware ক্যাম্পেইন পরিচালিত হচ্ছে, যা WhatsApp Web সেশন, ব্রাউজার কুকিজ এবং সংরক্ষিত পাসওয়ার্ড চুরি করছে। আক্রমণকারীরা ভুয়া বিজনেস ডকুমেন্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "WhatsApp",
+      "ManageEngine"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-10",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "source_url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "report_url": "2026-12-24/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Nomad Bridge-এর Replica smart contract-এ থাকা একটি গুরুতর Vulnerability কাজে লাগিয়ে ২০২২ সালে প্রায় ১৯০ মিলিয়ন ডলারের ক্রিপ্টোকারেন্সি চুরির ঘটনা ঘটে। এই ঘটনায় Alexander Gurevich নামক এক ব্যক্তি প্রায় ৩ মিলিয়ন ডলার মানি ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nomad Bridge"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-11",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "source_url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "report_url": "2026-12-24/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "বিভিন্ন দেশের জনপ্রিয় নিউজ ওয়েবসাইট এবং শিক্ষাপ্রতিষ্ঠানের সাইটগুলোতে DarkSword এবং Coruna নামক ক্ষতিকারক exploit chain ব্যবহার করে একটি বড় ধরনের Supply Chain Attack চালানো হয়েছে। হ্যাকাররা এই সাইটগুলোর JavaScript ফাইলগু",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Khaleej Times",
+      "SABIS",
+      "Optimizely"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-12",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "source_url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "report_url": "2026-12-24/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Ivanti-এর cloud service desk থেকে চুরি হওয়া credentials ব্যবহার করে Storm-3429 নামক Threat Actor Microsoft-এর বিভিন্ন tenant-এ অননুমোদিত প্রবেশাধিকার পেয়েছে। আক্রমণকারীরা মূলত compromised application-এর মাধ্যমে নতুন clie",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ivanti",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-13",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "source_url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "report_url": "2026-12-24/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Grafana Labs তাদের মনিটরিং এবং ড্যাশবোর্ড সফটওয়্যারে একটি Critical Vulnerability শনাক্ত করেছে, যা CVE-2026-142621 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-টি SQL Expressions ফিচারের একটি Race Condition-এর কারণে তৈরি হয়",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-142621"
+    ],
+    "vendors": [
+      "Grafana Labs"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-14",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "source_url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "report_url": "2026-12-24/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Indie game marketplace itch.io একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা এপ্রিল ২০১৫-এর আগের পুরনো সার্ভার থেকে ব্যবহারকারীদের তথ্য এবং সোর্স কোড হাতিয়ে নিয়েছে। এই ঘটনায় usernames, email addresses, password",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "itch.io"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-15",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "source_url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "report_url": "2026-12-24/index.html#art-15",
+    "source_name": "BleepingComputer",
+    "category": "Supply Chain",
+    "summary_bn": "QuickFetch নামক একটি Threat Actor থার্ড-পার্টি JavaScript ফাইল এবং Supply Chain আক্রমণের মাধ্যমে DigiCert এবং Barnes & Noble-এর মতো বড় প্রতিষ্ঠানের ওয়েবসাইটগুলোতে ম্যালিশিয়াস কোড ইনজেক্ট করেছে। এই আক্রমণের ফলে ব্যবহারকা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "DigiCert",
+      "Barnes & Noble",
+      "Clarip",
+      "TransPerfect",
+      "Gap",
+      "Lowe's",
+      "Fandango",
+      "Spectrum"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-16",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "report_url": "2026-12-24/index.html#art-16",
+    "source_name": "Microsoft Security Blog",
+    "category": "Vulnerability",
+    "summary_bn": "Node.js-এ একটি critical JSON.parse Vulnerability শনাক্ত করা হয়েছে, যা Threat Actor-দের জন্য Remote Code Execution বা Denial of Service আক্রমণের সুযোগ তৈরি করতে পারে। এই Vulnerability-টি Exploitation রোধ করতে এবং সিস্টেমে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Node.js"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-17",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "source_url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "report_url": "2026-12-24/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Trellix তাদের HX endpoint security platform-এ তিনটি critical Vulnerability শনাক্ত করেছে, যার মধ্যে অন্তত একটি Zero-Day হিসেবে in-the-wild exploitation-এর শিকার হয়েছে। এই Vulnerability-গুলোর মাধ্যমে একজন Threat Actor কোনো",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-13403",
+      "CVE-2026-107105",
+      "CVE-2026-107101"
+    ],
+    "vendors": [
+      "Trellix"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-18",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "source_url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "report_url": "2026-12-24/index.html#art-18",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Casio নিশ্চিত করেছে যে তাদের থার্ড-পার্টি সার্ভিস প্রোভাইডার Yotpo-তে একটি Data Breach-এর ফলে প্রায় ১.৩৫ মিলিয়ন গ্রাহকের তথ্য ফাঁস হয়েছে। হ্যাকাররা Yotpo-এর সিস্টেমে অননুমোদিত অ্যাক্সেস পাওয়ার ফলে এই ঘটনা ঘটে, যা Casio ছ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Casio",
+      "Yotpo"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-19",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "report_url": "2026-12-24/index.html#art-19",
+    "source_name": "Microsoft Security Blog",
+    "category": "Threat Actor",
+    "summary_bn": "Microsoft Security-এর প্রতিবেদন অনুযায়ী, Storm-3429 নামক Threat Actor-রা Agentic Offensive Frameworks (AOFs) ব্যবহার করে Ivanti-এর ইন্টিগ্রেশন ক্রেডেনশিয়াল লক্ষ্যবস্তু করছে। এই আক্রমণের মূল উদ্দেশ্য হলো Microsoft Graph-এ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Ivanti"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-20",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "source_url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "report_url": "2026-12-24/index.html#art-20",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Anthropic তাদের OSS Scanner টুল ব্যবহার করে ওপেন-সোর্স সফটওয়্যারে ২১,৩৩৭টি Vulnerability শনাক্ত এবং সেগুলোর সমাধান নিশ্চিত করেছে। Claude Mythos Preview মডেলের মাধ্যমে চালিত এই AI টুলটি নিয়মিতভাবে কোডবেস স্ক্যান করে এবং H",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-21",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+    "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "report_url": "2026-12-24/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Espionage",
+    "summary_bn": "একটি AI-assisted ক্যাম্পেইনের মাধ্যমে US এবং Europe-এর ১৩০টিরও বেশি Aerospace এবং Defense সংস্থাকে টার্গেট করা হয়েছে। Threat Actor-রা Artex framework এবং Hermes pipeline ব্যবহার করে reconnaissance, automated exploitation",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "JFrog",
+      "Collins Aerospace",
+      "RTX",
+      "Raytheon",
+      "UTC"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-22",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "source_url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "report_url": "2026-12-24/index.html#art-22",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Threat Actor",
+    "summary_bn": "২০২৬ সালে সাইবার নিরাপত্তার ক্ষেত্রে AI-চালিত আক্রমণ এবং মেশিন-স্পিড ইন্ট্রুশন একটি বড় উদ্বেগের কারণ হয়ে দাঁড়িয়েছে। Unit 42-এর প্রতিবেদন অনুযায়ী, Threat Actor-রা এখন frontier AI মডেল এবং ARTEX-এর মতো টুল ব্যবহার করে অত্য",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Unit 42"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-23",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "source_url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "report_url": "2026-12-24/index.html#art-23",
+    "source_name": "The Hacker News",
+    "category": "Social Engineering",
+    "summary_bn": "সাইবার অপরাধীরা বর্তমানে IT Helpdesk-এর ছদ্মবেশ ধারণ করে Social Engineering এবং Phishing কৌশলের মাধ্যমে কর্মীদের বোকা বানাচ্ছে। Microsoft Teams-এর মতো প্ল্যাটফর্ম ব্যবহার করে তারা কর্মীদের Quick Assist-এর মাধ্যমে Remote ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Google",
+      "Meta"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-24",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+    "source_url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+    "report_url": "2026-12-24/index.html#art-24",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "US-ভিত্তিক আর্থিক প্রতিষ্ঠান Voya Financial একটি সাইবার হামলার শিকার হয়েছে, যার ফলে তাদের 'Voya for Professionals' (VPro) পোর্টালসহ দুটি অনলাইন পোর্টাল থেকে আর্থিক উপদেষ্টাদের ব্যক্তিগত তথ্য এবং Social Security নম্বর চুর",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Voya Financial"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-25",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+    "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+    "report_url": "2026-12-24/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "জাপানি ইন্স্যুরেন্স কোম্পানি Sompo-এর থার্ড-পার্টি সার্ভিস প্রোভাইডার Scala Communications-এর সার্ভারে একটি বড় ধরনের Data Breach সংঘটিত হয়েছে। হ্যাকাররা Scala-এর i-entry সিস্টেমটি প্রায় ১৫ ঘণ্টা নিয়ন্ত্রণে রেখেছিল, যার ফ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Sompo",
+      "Scala Communications"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-26",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "report_url": "2026-12-24/index.html#art-26",
+    "source_name": "Microsoft Security Blog",
+    "category": "Threat Actor",
+    "summary_bn": "Storm-3429 নামক Threat Actor একটি নতুন কৌশল ব্যবহার করছে যেখানে তারা AOFs (Agentic Orchestration Frameworks) কাজে লাগিয়ে Ivanti-এর ইন্টিগ্রেশন ক্রেডেনশিয়াল চুরি করছে। এই আক্রমণের মূল লক্ষ্য হলো Microsoft Graph API-এর মাধ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Ivanti",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-27",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "source_url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "report_url": "2026-12-24/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "ScyllaDB-এর একটি ইন্টারনাল টুলে থাকা Server-Side Request Forgery (SSRF) Vulnerability ব্যবহার করে Threat Actor Jenkins administrator token চুরি করে। যদিও কোম্পানিটি Jenkins সার্ভার থেকে Stolen Credentials ডিলিট করেছিল, ক",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ScyllaDB",
+      "Jenkins",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-28",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "source_url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "report_url": "2026-12-24/index.html#art-28",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Redis সম্প্রতি তাদের development systems-এ একটি নিরাপত্তা লঙ্ঘনের বিষয়টি নিশ্চিত করেছে, যেখানে Threat Actor-রা compromised credentials এবং GitHub tokens ব্যবহার করে অননুমোদিত প্রবেশাধিকার লাভ করেছে। যদিও আক্রমণকারীরা কিছ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Redis"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-29",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "source_url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "report_url": "2026-12-24/index.html#art-29",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "আমেরিকান আর্থিক সেবাদানকারী প্রতিষ্ঠান Voya Financial সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের দুটি অনলাইন পোর্টালে অননুমোদিত প্রবেশাধিকার লাভ করে। এই সাইবার আক্রমণের ফলে ৮,৪০০ জনেরও বেশি আর",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Voya Financial"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-30",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "source_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "report_url": "2026-12-24/index.html#art-30",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel প্রজেক্ট একদিনে ৫৪৮টি নতুন CVE প্রকাশ করেছে, যার মধ্যে ১৪ বছরের পুরনো একটি Vulnerability অন্তর্ভুক্ত রয়েছে। TUN এবং TAP ড্রাইভারের এই ত্রুটিগুলো একজন unprivileged local user-কে kernel memory পড়ার সুযোগ করে দ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-146388",
+      "CVE-2026-146391",
+      "CVE-2026-157425"
+    ],
+    "vendors": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-31",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "report_url": "2026-12-24/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "অস্ট্রেলিয়ান ফেডারেল এজেন্সিগুলো ছুটির মৌসুমে সাইবার আক্রমণের ঝুঁকি কমাতে এবং নিজেদের Attack Surface সীমিত করতে সতর্কতামূলক ব্যবস্থা হিসেবে বেশ কিছু অনলাইন পরিষেবা সাময়িকভাবে বন্ধ রাখার সিদ্ধান্ত নিয়েছে। Australian Si",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Australian Securities and Investments Commission",
+      "Department of Employment and Workplace Relations"
+    ]
+  },
+  {
+    "id": "2026-12-24_art-32",
+    "date": "2026-12-24",
+    "date_pretty": "24 Dec 2026",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "source_url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "report_url": "2026-12-24/index.html#art-32",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Meta তাদের WhatsApp প্ল্যাটফর্মে এন্ড-টু-এন্ড এনক্রিপশনের জন্য হাইব্রিড Post-Quantum ক্রিপ্টোগ্রাফি প্রোটোকল যুক্ত করা শুরু করেছে। এই উদ্যোগের মূল লক্ষ্য হলো ভবিষ্যতে শক্তিশালী Quantum Computer-এর মাধ্যমে বর্তমানের সংরক্",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta",
+      "WhatsApp"
+    ]
+  },
+  {
     "id": "2026-12-23_art-1",
     "date": "2026-12-23",
     "date_pretty": "23 Dec 2026",
