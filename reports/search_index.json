@@ -1,5 +1,361 @@
 [
   {
+    "id": "2026-12-25_art-1",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "report_url": "2026-12-25/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Six Apart-এর Movable Type CMS-এ তিনটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা বর্তমানে Threat Actor-দের দ্বারা সক্রিয়ভাবে Exploited হচ্ছে। এর মধ্যে CVE-2026-125615 এবং CVE-2026-144980-কে CISA তাদের KEV তালিকায় অন্তর্ভু",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-125615",
+      "CVE-2026-144980",
+      "CVE-2026-139968"
+    ],
+    "vendors": [
+      "Six Apart"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-2",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "source_url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "report_url": "2026-12-25/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "MongoDB তাদের Ops Manager প্ল্যাটফর্মে একটি critical Vulnerability শনাক্ত করেছে, যা CVE-2026-155101 হিসেবে ট্র্যাক করা হচ্ছে। এই Authentication Bypass ত্রুটিটি ব্যবহার করে একজন unauthenticated attacker 'case-fold twin' অ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-155101",
+      "CVE-2025-14847"
+    ],
+    "vendors": [
+      "MongoDB"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-3",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "report_url": "2026-12-25/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি Quantum CatDV Server এবং Six Apart Movable Type-এর চারটি Vulnerability-কে তাদের KEV ক্যাটালগে যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। Quantum CatDV Server-এর ক্ষেত্রে, Threat Actor-রা Zero-Day ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-156441",
+      "CVE-2026-156442",
+      "CVE-2026-125615",
+      "CVE-2026-144980",
+      "CVE-2026-139968",
+      "CVE-2026-154040",
+      "CVE-2026-150519"
+    ],
+    "vendors": [
+      "Quantum",
+      "Six Apart"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-4",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "source_url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "report_url": "2026-12-25/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Quantum CatDV Server-এ দুটি গুরুতর Zero-Day Vulnerability শনাক্ত করা হয়েছে, যা Threat Actor-রা সক্রিয়ভাবে Exploitation করছে। CVE-2026-156441-এর মাধ্যমে আক্রমণকারীরা অননুমোদিত Administrative account তৈরি করতে পারে এবং CVE",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "vendors": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-5",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "report_url": "2026-12-25/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft একটি unpatched Vulnerability শনাক্ত করেছে যা SMB 3.1.1 প্রোটোকলের nonce-reuse দুর্বলতার কারণে ঘটে। CVE-2026-126983 হিসেবে চিহ্নিত এই ত্রুটিটি ব্যবহার করে Threat Actor-রা Man-in-the-middle আক্রমণের মাধ্যমে কোনো ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-126983"
+    ],
+    "vendors": [
+      "Microsoft",
+      "Samba"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-6",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "source_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "report_url": "2026-12-25/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Microsoft Windows 11 এবং Windows Server-এ একটি গুরুতর SMB signing Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-126983 হিসেবে ট্র্যাক করা হচ্ছে। এই ত্রুটিটি AES-GMAC অ্যালগরিদমের nonce reuse সমস্যার কারণে ঘটে, যা একজন Thre",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-126983"
+    ],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-7",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "source_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "report_url": "2026-12-25/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "অস্ট্রেলিয়ার বিভিন্ন সরকারি সংস্থা, যেমন ASIC এবং Department of Employment and Workplace Relations, সাইবার হামলার ঝুঁকি কমাতে এবং Attack Surface সীমিত করতে ছুটির মৌসুমে তাদের অনলাইন পরিষেবা সাময়িকভাবে বন্ধ রাখার সিদ্ধা",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "PyPI",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-8",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "report_url": "2026-12-25/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Singapore-এর NHG Health একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যেখানে প্রায় ১.১ মিলিয়ন মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে। Threat actors একটি feedback survey application-এর Vulnerability এবং session key misuse করার মাধ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NTT",
+      "Avanade",
+      "Microsoft",
+      "Sitecore",
+      "Vercel"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-9",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "report_url": "2026-12-25/index.html#art-9",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "ScyllaDB-এর Scylla Cloud প্ল্যাটফর্মে একটি গুরুতর Security Breach সংঘটিত হয়েছে, যেখানে Threat Actor একটি Zero-Day Vulnerability এবং SSRF (Server-Side Request Forgery) ব্যবহার করে Jenkins সার্ভারে প্রবেশ করে। এর ফলে তারা ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ScyllaDB",
+      "Jenkins",
+      "GitHub",
+      "AWS"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-10",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "report_url": "2026-12-25/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG/MF print management software-এ একাধিক Zero-Day Vulnerability শনাক্ত করেছে যা Threat Actor-রা সক্রিয়ভাবে Exploitation করছে। Anthropic-এর security research lab-এর সহায়তায় এই জটিল Exploit chain-গুলো চিহ্নি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-11",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "report_url": "2026-12-25/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG এবং MF সার্ভারে চলমান Zero-Day Vulnerability-এর বিষয়ে সতর্কবার্তা জারি করেছে, যা বর্তমানে AI-assisted মাল্টি-স্টেপ অ্যাটাকের মাধ্যমে টার্গেট করা হচ্ছে। Threat Actor-রা AI ব্যবহার করে দ্রুত প্যাচ রিভার্স",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-12",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "source_url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "report_url": "2026-12-25/index.html#art-12",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Anthropic-এর OSS Scanner উদ্যোগটি ওপেন সোর্স সফটওয়্যারের Vulnerability শনাক্তকরণে AI-এর ব্যবহারকে ত্বরান্বিত করেছে। এই প্রোগ্রামের মাধ্যমে প্রায় ২১,০০০ ইস্যু সমাধান করা হয়েছে, যার মধ্যে কিছু Critical এবং High-severity Vu",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-132165",
+      "CVE-2026-154269"
+    ],
+    "vendors": [
+      "Anthropic",
+      "Drupal"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-13",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "report_url": "2026-12-25/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "KFC Japan একটি থার্ড-পার্টি ক্লাউড-ভিত্তিক ডেটা অ্যানালিটিক্স সার্ভিসে অননুমোদিত অ্যাক্সেসের কারণে বড় ধরনের Data Breach-এর শিকার হয়েছে। এই ঘটনায় প্রায় ১৭.৪৫ মিলিয়ন গ্রাহক এবং কর্মীর ব্যক্তিগত তথ্য যেমন- মেম্বারশিপ নম্বর,",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "KFC Japan",
+      "Yum! Brands"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-14",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "source_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "report_url": "2026-12-25/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "PartyLine নামক একটি বড় আকারের সাইবার ক্যাম্পেইন শনাক্ত করা হয়েছে, যা ৩০০টিরও বেশি পেমেন্ট পেজকে লক্ষ্য করে কার্ড-স্কিমিং ম্যালওয়্যার ছড়িয়ে দিচ্ছে। আক্রমণকারীরা মূলত Payway, UserWay, RenCommerce এবং ArrowPOS-এর মতো থার্ড-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Payway",
+      "UserWay",
+      "RenCommerce",
+      "ArrowPOS",
+      "DigiCert",
+      "Barnes & Noble"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-15",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "source_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "report_url": "2026-12-25/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Trellix HX অ্যাপ্লায়েন্সে তিনটি ক্রিটিক্যাল Vulnerability শনাক্ত করা হয়েছে, যার মধ্যে একটি CVSS 10.0 স্কোর বিশিষ্ট Server-Side Request Forgery (SSRF) ত্রুটি রয়েছে। এই Vulnerability-গুলো ব্যবহার করে Threat Actor-রা কোনো প",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403"
+    ],
+    "vendors": [
+      "Trellix"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-16",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "report_url": "2026-12-25/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "গবেষকরা Hugging Face প্ল্যাটফর্মে ৪০টিরও বেশি ক্ষতিকারক রিপোজিটরি শনাক্ত করেছেন, যা AI মডেল ইনফ্রাস্ট্রাকচারকে লক্ষ্য করে বিভিন্ন ধরনের আক্রমণ পরীক্ষার জন্য ব্যবহৃত হচ্ছে। এই ক্যাম্পেইনে malicious pickle payloads, malfor",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Hugging Face",
+      "fal.ai",
+      "AWS",
+      "Google Cloud"
+    ]
+  },
+  {
+    "id": "2026-12-25_art-17",
+    "date": "2026-12-25",
+    "date_pretty": "25 Dec 2026",
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "report_url": "2026-12-25/index.html#art-17",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "Palo Alto Networks তাদের AI-powered offensive security সক্ষমতা বৃদ্ধির লক্ষ্যে ইসরায়েলি সাইবার সিকিউরিটি স্টার্টআপ Terra Security-কে প্রায় ৫০০ মিলিয়ন ডলারে অধিগ্রহণের ঘোষণা দিয়েছে। Terra-এর প্ল্যাটফর্মটি continuous p",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Palo Alto Networks",
+      "Terra Security"
+    ]
+  },
+  {
     "id": "2026-12-24_art-1",
     "date": "2026-12-24",
     "date_pretty": "24 Dec 2026",
