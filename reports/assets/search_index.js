@@ -1,5 +1,233 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-26_art-1",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "report_url": "2026-12-26/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "একজন Threat Actor একটি ইন্দোনেশিয়ান বিশ্ববিদ্যালয়ের OPNsense firewall-কে ব্যবহার করে বড় আকারের একটি সাইবার ক্যাম্পেইন পরিচালনা করছে, যা ৩,৫১,০০০-এর বেশি WordPress ওয়েবসাইটকে লক্ষ্য করেছে। এই আক্রমণে বিভিন্ন Vulnerable p",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-0740",
+      "CVE-2026-5718",
+      "CVE-2026-13001",
+      "CVE-2026-18351",
+      "CVE-2026-15748",
+      "CVE-2026-32475",
+      "CVE-2026-81780",
+      "CVE-2026-87902",
+      "CVE-2026-106125"
+    ],
+    "vendors": [
+      "WordPress",
+      "OPNsense",
+      "Ninja Forms",
+      "Elementor",
+      "Forminator"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-2",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "source_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "report_url": "2026-12-26/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Google-এর সিকিউরিটি গবেষকরা Debian-এর Anacron প্যাকেজে একটি ক্ষতিকারক backdoor শনাক্ত করেছেন, যা CVE-2026-159651 হিসেবে ট্র্যাক করা হচ্ছে। এই Vulnerability-টি ব্যবহার করে একজন Threat Actor সিস্টেমের সীমিত অ্যাক্সেস থেকে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "vendors": [
+      "Debian",
+      "Canonical",
+      "OffSec"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-3",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "report_url": "2026-12-26/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Google-এর নিরাপত্তা গবেষকরা Debian এবং Ubuntu-এর Anacron প্যাকেজে একটি গুরুতর Backdoor শনাক্ত করেছেন। এই Vulnerability-টি (CVE-2026-159651) Anacron-এর ২.৩-৪৬ থেকে ২.৩-৫৩ ভার্সনে বিদ্যমান, যা একজন Threat Actor-কে root pri",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "vendors": [
+      "Debian",
+      "Ubuntu"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-4",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "report_url": "2026-12-26/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "উত্তর কোরিয়া-ভিত্তিক Threat Actor, Lazarus Group, তাদের BLINDINGCAN নামক Malware-এর একটি নতুন এবং সম্পূর্ণ rewritten ভার্সন ব্যবহার করে সাইবার আক্রমণ চালাচ্ছে। এই Malware-টি মূলত Phishing ইমেইলের মাধ্যমে ছড়ানো হয় এবং এটি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-5",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "report_url": "2026-12-26/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Cyber Fraud",
+    "summary_bn": "INTERPOL-এর নেতৃত্বে পরিচালিত 'Operation HAECHI-VII' নামক একটি বৈশ্বিক অভিযানে ৫,৭৬০ জন সন্দেহভাজনকে শনাক্ত এবং ১৪২ মিলিয়ন ডলারের সম্পদ জব্দ করা হয়েছে। এই পাঁচ মাসব্যাপী অভিযানে voice phishing, romance scams, online sext",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-6",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "report_url": "2026-12-26/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Coinbase-এর deposit processing সিস্টেমে একটি Vulnerability বা বাগ শনাক্ত করা হয়েছে, যা কাজে লাগিয়ে Threat Actor-রা কোম্পানির নিজস্ব তহবিল থেকে প্রায় ৮৫ মিলিয়ন ডলার সমমূল্যের ক্রিপ্টোকারেন্সি হাতিয়ে নিয়েছে। কোম্পানিটি জান",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Coinbase"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-7",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "report_url": "2026-12-26/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Adminer-এ একটি critical Pre-Auth Remote Code Execution (RCE) Vulnerability শনাক্ত করা হয়েছে, যা একজন আক্রমণকারীকে কোনো authentication ছাড়াই ওয়েব সার্ভারে malicious code চালানোর সুযোগ দেয়। এই ত্রুটিটি মূলত PostgreSQL conn",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Adminer"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-8",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "source_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "report_url": "2026-12-26/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apple-এর iOS-এ একটি গুরুতর certificate flaw শনাক্ত করা হয়েছে, যা CVE-2026-114015 হিসেবে ট্র্যাক করা হয়েছে। এই Vulnerability-এর মাধ্যমে একজন নিকটবর্তী Threat Actor AirDrop ব্যবহার করে কোনো ব্যবহারকারীর অনুমতি ছাড়াই সরাসরি",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "vendors": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-9",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "source_url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "report_url": "2026-12-26/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "নিরাপত্তা গবেষক Abhinav Agarwal, wolfSSL TLS লাইব্রেরিতে তিনটি গুরুতর Vulnerability শনাক্ত করেছেন যা mTLS বা client certificate authentication বাইপাস করতে সক্ষম। এই ত্রুটিগুলোর মাধ্যমে একজন অননুমোদিত ক্লায়েন্ট সার্ভারের",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "wolfSSL"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-10",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "report_url": "2026-12-26/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Eclipse Adoptium প্রজেক্টের CI/CD পাইপলাইনে একটি বড় ধরনের নিরাপত্তা ত্রুটি ধরা পড়েছে, যেখানে bot অ্যাকাউন্টের মাধ্যমে GitHub Actions লগ-এ সংবেদনশীল CI secrets ফাঁস হয়ে যায়। এই ফাঁস হওয়া signing key ব্যবহার করে আক্রমণকারী",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Eclipse Foundation",
+      "Eclipse Adoptium"
+    ]
+  },
+  {
+    "id": "2026-12-26_art-11",
+    "date": "2026-12-26",
+    "date_pretty": "26 Dec 2026",
+    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "source_url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "report_url": "2026-12-26/index.html#art-11",
+    "source_name": "SecurityWeek",
+    "category": "Threat Actor",
+    "summary_bn": "এই সপ্তাহে সাইবার নিরাপত্তা জগতে বেশ কিছু গুরুত্বপূর্ণ ঘটনা ঘটেছে। এর মধ্যে উল্লেখযোগ্য হলো Alice & Bob-এর RSA-2048 ভাঙার নতুন Quantum research, US State Department-এর সম্ভাব্য নিরাপত্তা বিঘ্নিত হওয়ার ঘটনা, এবং LastPass ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LastPass",
+      "USPS",
+      "Orlen",
+      "Tauron",
+      "Signal",
+      "Microsoft"
+    ]
+  },
+  {
     "id": "2026-12-25_art-1",
     "date": "2026-12-25",
     "date_pretty": "25 Dec 2026",
