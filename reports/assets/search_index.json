@@ -1,5 +1,114 @@
 [
   {
+    "id": "2026-12-27_art-1",
+    "date": "2026-12-27",
+    "date_pretty": "27 Dec 2026",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "report_url": "2026-12-27/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "অস্ট্রেলিয়ান রিটেইলার Supré-এর চেকআউট পেজে একটি অত্যাধুনিক WebRTC-ভিত্তিক স্কিমিং অ্যাটাক শনাক্ত করা হয়েছে, যার ফলে ৩২,০০০-এরও বেশি গ্রাহকের ক্রেডিট কার্ডের তথ্য চুরি হওয়ার আশঙ্কা রয়েছে। KghRtc নামক Threat Actor এই আ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Supré",
+      "Electrolux",
+      "Clarip",
+      "OneLink",
+      "NextBee",
+      "Adora POS",
+      "ArrowPOS",
+      "SeatEngine",
+      "Queue-Fair",
+      "UserWay",
+      "SkyGlue",
+      "Preciso",
+      "NuCitrus",
+      "Westinghouse",
+      "AEG Australia",
+      "Beef Eater BBQ",
+      "Unilux Accessories"
+    ]
+  },
+  {
+    "id": "2026-12-27_art-2",
+    "date": "2026-12-27",
+    "date_pretty": "27 Dec 2026",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "report_url": "2026-12-27/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "Florida-এর Orlando Health একটি AI-powered cyberattack-এর শিকার হয়েছে, যা ARTEX নামক একটি automated penetration testing framework ব্যবহার করে চালানো হয়েছে। এই হামলার ফলে Orlando Health-এর IT সিস্টেমগুলো সাময়িকভাবে অফলাইনে",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Orlando Health",
+      "Epic"
+    ]
+  },
+  {
+    "id": "2026-12-27_art-3",
+    "date": "2026-12-27",
+    "date_pretty": "27 Dec 2026",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "report_url": "2026-12-27/index.html#art-3",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Coinbase-এর প্ল্যাটফর্মে একটি Vulnerability বা Bug-এর অপব্যবহার করে Threat Actor-রা প্রায় $৮৬ মিলিয়ন মূল্যের Cryptocurrency হাতিয়ে নিয়েছে। এই ঘটনাটি মূলত তাদের deposit processing সিস্টেমের একটি ত্রুটির কারণে ঘটেছে। Coinb",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Coinbase"
+    ]
+  },
+  {
+    "id": "2026-12-27_art-4",
+    "date": "2026-12-27",
+    "date_pretty": "27 Dec 2026",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "report_url": "2026-12-27/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "ইতালীয় পেমেন্ট প্রসেসর Nexi একটি Data Breach-এর শিকার হয়েছে, যেখানে অননুমোদিত Threat Actor-রা প্রায় ৪২,০০০ ট্রানজেকশনের সংবেদনশীল তথ্য হাতিয়ে নিয়েছে। এই Vulnerability-এর ফলে কিছু গ্রাহকের কার্ডের তথ্য এবং CVV নম্বর ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nexi"
+    ]
+  },
+  {
+    "id": "2026-12-27_art-5",
+    "date": "2026-12-27",
+    "date_pretty": "27 Dec 2026",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "source_url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "report_url": "2026-12-27/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Kali Linux 2026.4 রিলিজ হয়েছে, যা বছরের শেষ আপডেট হিসেবে পাঁচটি নতুন হ্যাকিং টুল, GNOME 51 ডেস্কটপ এনভায়রনমেন্ট এবং লিনাক্স কার্নেল ৭.২.১৫ নিয়ে এসেছে। এই আপডেটে Kali NetHunter-এর জন্য স্মার্টওয়াচ সাপোর্ট এবং বিভিন্ন হার",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Kali Linux",
+      "Debian",
+      "GNOME"
+    ]
+  },
+  {
     "id": "2026-12-26_art-1",
     "date": "2026-12-26",
     "date_pretty": "26 Dec 2026",
