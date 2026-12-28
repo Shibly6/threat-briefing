@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026-12-28_art-1",
+    "date": "2026-12-28",
+    "date_pretty": "28 Dec 2026",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "report_url": "2026-12-28/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Vodafone সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যার ফলে তাদের প্রায় ২৫,০০০ UK গ্রাহকের ব্যক্তিগত তথ্য, Bank account details এবং আংশিক Payment card-এর তথ্য Unauthorized access-এর মাধ্যমে ফাঁস হয়েছে। কোম্পানিটি জানিয়েছে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Vodafone"
+    ]
+  },
+  {
+    "id": "2026-12-28_art-2",
+    "date": "2026-12-28",
+    "date_pretty": "28 Dec 2026",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "source_url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "report_url": "2026-12-28/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "কানাডিয়ান টেলিকমিউনিকেশন কোম্পানি Rogers Communications একটি Data Breach-এর শিকার হয়েছে, যেখানে তাদের ইন্টারনাল সিস্টেমে অননুমোদিত অ্যাক্সেস পাওয়া গেছে। এই ঘটনায় Ontario, New Brunswick এবং Newfoundland-এর ইন্টারনেট ও টি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Rogers Communications"
+    ]
+  },
+  {
     "id": "2026-12-27_art-1",
     "date": "2026-12-27",
     "date_pretty": "27 Dec 2026",
