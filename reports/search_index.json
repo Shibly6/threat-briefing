@@ -1,5 +1,497 @@
 [
   {
+    "id": "2026-12-29_art-1",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-29/index.html#art-1",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন তিনটি Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এর মধ্যে Six Apart Movable Type-এ Code Injection, SonicWall SMA1000-এ Authenticatio",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261"
+    ],
+    "vendors": [
+      "Six Apart",
+      "SonicWall",
+      "Rocket Software"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-2",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "source_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "report_url": "2026-12-29/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "এই সপ্তাহে বেশ কিছু গুরুত্বপূর্ণ সাইবার নিরাপত্তা ঘটনা ঘটেছে, যার মধ্যে Apple-এর iPhone-এ একটি Zero-Day Vulnerability (CVE-2026-145459) শনাক্ত হয়েছে যা MobileBackup-এর মাধ্যমে Arbitrary Code Execution ঘটাতে সক্ষম। এছাড়া,",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "vendors": [
+      "Apple",
+      "Halo",
+      "Supré",
+      "Coinbase"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-3",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "source_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "report_url": "2026-12-29/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "একজন অজ্ঞাত Threat Actor সম্প্রতি LiteLLM proxy এবং Model Context Protocol (MCP) ইন্টারফেসকে লক্ষ্য করে একটি সাইবার আক্রমণ পরিচালনা করেছে। আক্রমণকারী SSRF, Python code injection এবং SQL injection-এর মতো কৌশল ব্যবহার করে ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LiteLLM",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-4",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "source_url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "report_url": "2026-12-29/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG/MF সফটওয়্যারে নতুন কিছু Zero-Day Vulnerability শনাক্ত করেছে যা AI-assisted complex exploit chains-এর মাধ্যমে আক্রমণকারীরা ব্যবহার করছে। Anthropic-এর সিকিউরিটি রিসার্চাররা এই ম্যালিশাস অ্যাক্টিভিটিগুলো চ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-5",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "report_url": "2026-12-29/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Mistral AI একটি নিরাপত্তা Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা তাদের Vibe sandboxes-এ অননুমোদিত প্রবেশাধিকার পেয়েছে। ৩ এবং ৪ নভেম্বর ২০২৬-এ তৈরি হওয়া নির্দিষ্ট কিছু sandbox আক্রান্ত হয়েছে, যার ফলে ব্যবহারকারীদের",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mistral AI"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-6",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "report_url": "2026-12-29/index.html#art-6",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft ঘোষণা করেছে যে তারা ২০২৭ সালের জানুয়ারি মাস থেকে Exchange Online-এ SMTP Basic Authentication ডিফল্টভাবে বন্ধ করে দেবে। এই পদক্ষেপটি মূলত credential stuffing এবং password-spray attacks-এর মতো Threat Actor-দের আক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-7",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "report_url": "2026-12-29/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "জাপানের Digital Agency তাদের My Number Portal-এ একটি গুরুতর Data Breach শনাক্ত করেছে, যার ফলে প্রায় ৩,০০,০০০ নাগরিকের ব্যক্তিগত তথ্য ঝুঁকির মুখে পড়েছে। এই Unauthorized Access-এর কারণে জাতীয় পরিচয়পত্র নম্বর, ব্যাংক অ্যাকা",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Digital Agency"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-8",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "report_url": "2026-12-29/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "HaloPSA প্ল্যাটফর্মে একটি critical Zero-Day Vulnerability শনাক্ত করা হয়েছে, যা ব্যবহার করে Threat Actor-রা কোনো প্রকার Authentication ছাড়াই Remote Code Execution (RCE) করতে সক্ষম। এই Vulnerability-টি 'Halo2Shell' নামে পর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Halo"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-9",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "source_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "report_url": "2026-12-29/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "HaloPSA প্ল্যাটফর্মে একটি গুরুতর Zero-Day Vulnerability শনাক্ত হয়েছে, যা কোনো প্রকার Authentication ছাড়াই Remote Code Execution (RCE) এর সুযোগ তৈরি করে। 'Halo2Shell' নামে পরিচিত এই Exploit chain-টি ব্যবহার করে আক্রমণকারী",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Halo Service Solutions"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-10",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "source_url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "report_url": "2026-12-29/index.html#art-10",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "অজ্ঞাত Threat Actor-রা PyPI-তে AdalFlow লাইব্রেরির নয়টি malicious ভার্সন আপলোড করেছে, যা একটি শক্তিশালী credential stealer হিসেবে কাজ করে। এই Malware-টি AI API keys, cloud credentials, SSH keys এবং ব্রাউজার ডেটাসহ বিভিন্",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "SylphAI"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-11",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "source_url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "report_url": "2026-12-29/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "নিরাপত্তা গবেষকরা CryRaster নামক একটি নতুন Malware ক্যাম্পেইন শনাক্ত করেছেন, যা npm প্যাকেজের মাধ্যমে CryBound RAT বিতরণ করছে। আক্রমণকারীরা তিনটি ভিন্ন প্যাকেজে (raster-svg, raster-decode, raster-run) ক্ষতিকারক কোড বিভক্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "npm",
+      "Apple",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-12",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "report_url": "2026-12-29/index.html#art-12",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Cacti নেটওয়ার্ক মনিটরিং টুলে একটি critical Vulnerability শনাক্ত হয়েছে, যা নির্দিষ্ট Nginx কনফিগারেশনের ক্ষেত্রে কোনো প্রকার Authentication ছাড়াই একজন Attacker-কে Administrator account তৈরি করার সুযোগ দেয়। এই ত্রুটিটি মূল",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cacti"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-13",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "source_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "report_url": "2026-12-29/index.html#art-13",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apache ActiveMQ Classic-এ একটি critical Vulnerability (CVE-2026-149118) শনাক্ত করা হয়েছে, যা Unauthenticated Remote Code Execution (RCE) আক্রমণের সুযোগ তৈরি করে। যদি কোনো সিস্টেমে WebSocket connector সক্রিয় থাকে, তবে একজ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-149118",
+      "CVE-2026-149146"
+    ],
+    "vendors": [
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-14",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "source_url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "report_url": "2026-12-29/index.html#art-14",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Blackboard তাদের Learning Management System (LMS)-এ একটি Security Breach শনাক্ত করার পর সাময়িকভাবে পরিষেবা বন্ধ করে দেয়। এই Unauthorized Access-এর মূল কারণ ছিল একটি Single Sign-On (SSO) কনফিগারেশন ত্রুটি। কোম্পানিটি জানি",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Blackboard"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-15",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "report_url": "2026-12-29/index.html#art-15",
+    "source_name": "BleepingComputer",
+    "category": "Privacy",
+    "summary_bn": "Anthropic তাদের Claude Desktop অ্যাপ্লিকেশনে 'Umber Finch' নামক একটি গোপন ডেটা-কালেকশন মডিউল ব্যবহার করার জন্য সমালোচনার মুখে পড়েছে। এই মডিউলটি ব্যবহারকারীর সিস্টেম থেকে ১২০টিরও বেশি ডেটা পয়েন্ট সংগ্রহ করছিল, যার মধ্যে হ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-16",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Abuse With RMMs: The Needle in a Haystack",
+    "source_url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+    "report_url": "2026-12-29/index.html#art-16",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Malware",
+    "summary_bn": "সাইবার অপরাধীরা বর্তমানে বিভিন্ন legitimate RMM টুল ব্যবহার করে নেটওয়ার্কে অননুমোদিত প্রবেশাধিকার এবং নিয়ন্ত্রণ বজায় রাখছে। এই ধরনের টুলগুলো সাধারণত বিশ্বস্ত ভেন্ডর দ্বারা সাইন করা থাকে, ফলে এগুলো শনাক্ত করা বেশ চ্যালেঞ্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "AnyDesk",
+      "ScreenConnect"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-17",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "source_url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "report_url": "2026-12-29/index.html#art-17",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Vim এ একটি গুরুতর Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-160591 হিসেবে চিহ্নিত। এই ত্রুটির কারণে একজন আক্রমণকারী বিশেষভাবে তৈরি করা টেক্সট ফাইল ব্যবহার করে ব্যবহারকারীর অজান্তেই অপারেটিং সিস্টেমে ক্ষতিকারক কমান্ড রা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "vendors": [
+      "Vim"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-18",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "source_url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "report_url": "2026-12-29/index.html#art-18",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "ব্রিটিশ টেলিকমিউনিকেশন কোম্পানি Vodafone তাদের ডিজিটাল এনভায়রনমেন্টে একটি সাইবার অ্যাটাক শনাক্ত করেছে, যার ফলে কিছু গ্রাহকের সীমিত তথ্য Unauthorized Access-এর শিকার হয়েছে। কোম্পানিটি নিশ্চিত করেছে যে তাদের মূল কমিউনিকেশ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Vodafone"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-19",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "source_url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "report_url": "2026-12-29/index.html#art-19",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "ফরাসি AI কোম্পানি Mistral AI একটি নিরাপত্তা লঙ্ঘনের কথা স্বীকার করেছে, যার ফলে তাদের Vibe প্ল্যাটফর্মের ব্যবহারকারীদের source code, ফাইল এবং AI session history ঝুঁকির মুখে পড়েছে। একজন অজ্ঞাত Threat Actor কোম্পানির cloud-",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mistral AI"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-20",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "report_url": "2026-12-29/index.html#art-20",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Mistral AI-এর Vibe sandboxes-এ একটি অননুমোদিত অনুপ্রবেশের ঘটনা ঘটেছে, যার ফলে গ্রাহকদের source code, GitHub tokens এবং অন্যান্য সংবেদনশীল তথ্য Exposure-এর ঝুঁকিতে পড়েছে। ৩ এবং ৪ নভেম্বর সক্রিয় থাকা sandboxes-গুলো এই Vuln",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Mistral AI"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-21",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "source_url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "report_url": "2026-12-29/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "কানাডার টেলিকম জায়ান্ট Rogers Communications সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে তাদের অভ্যন্তরীণ সিস্টেমে অননুমোদিত অনুপ্রবেশের ঘটনা ঘটেছে। এই সাইবার অ্যাটাক-এর ফলে গ্রাহকদের নাম, ইমেইল অ্যাড্রেস, পোস্টাল অ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Rogers Communications"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-22",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "source_url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "report_url": "2026-12-29/index.html#art-22",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Blackboard-এর Learning Management System (LMS)-এ একটি সাইবার অ্যাটাক হওয়ার ফলে বিশ্বব্যাপী তাদের প্ল্যাটফর্ম সাময়িকভাবে বন্ধ হয়ে যায়। হ্যাকাররা একটি Single Sign-On (SSO) কনফিগারেশন ত্রুটির সুযোগ নিয়ে সীমিত সংখ্যক গ্রাহকে",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Blackboard"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-23",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "source_url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "report_url": "2026-12-29/index.html#art-23",
+    "source_name": "BleepingComputer",
+    "category": "Cyberattack",
+    "summary_bn": "একাডেমিক পাবলিশিং জায়ান্ট Springer Nature একটি সাইবার অ্যাটাক শনাক্ত করার পর সতর্কতামূলক ব্যবস্থা হিসেবে তাদের বেশ কিছু সিস্টেম এবং ডিজিটাল প্ল্যাটফর্ম অফলাইনে নিয়ে গেছে। ২৪ ডিসেম্বর এই ঘটনাটি প্রথম নজরে আসে এবং কোম্পানি",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Springer Nature"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-24",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "source_url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "report_url": "2026-12-29/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google তাদের Gemini AI মডেলে নতুন নিরাপত্তা ব্যবস্থা যুক্ত করেছে, যা ব্যবহারকারীদের এনক্রিপশন ভাঙার কাজে AI-এর অপব্যবহার রোধ করবে। OpenAI এবং Anthropic-এর মতো Google-ও তাদের Generative AI Prohibited Use Policy আপডেট করেছ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "OpenAI",
+      "Anthropic",
+      "Meta"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-25",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "report_url": "2026-12-29/index.html#art-25",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের Teams প্ল্যাটফর্মে একটি নতুন নিরাপত্তা ফিচার যুক্ত করেছে, যা অ্যাডমিনিস্ট্রেটরদের ক্ষতিকারক ফাইল অ্যাটাক প্রতিরোধের জন্য কাস্টম ফাইল এক্সটেনশন ব্লক করার সুবিধা দেয়। 'Weaponizable File Protection' নামক এই ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-29_art-26",
+    "date": "2026-12-29",
+    "date_pretty": "29 Dec 2026",
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "source_url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "report_url": "2026-12-29/index.html#art-26",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "নেদারল্যান্ডসের একটি আদালত Meta-এর স্মার্ট গ্লাস বিক্রির ওপর নিষেধাজ্ঞা জারি করেছে, কারণ এই ডিভাইসগুলোতে থাকা বিল্ট-ইন ক্যামেরা ব্যবহারকারীদের গোপনীয়তা বা Privacy লঙ্ঘনের ঝুঁকি তৈরি করে। আদালত জানিয়েছে যে, এই গ্লাসগুলো দ",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Meta",
+      "Oakley"
+    ]
+  },
+  {
     "id": "2026-12-28_art-1",
     "date": "2026-12-28",
     "date_pretty": "28 Dec 2026",
