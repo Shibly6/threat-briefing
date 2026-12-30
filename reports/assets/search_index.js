@@ -1,5 +1,676 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-30_art-1",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "report_url": "2026-12-30/index.html#art-1",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "ByteDance-এর ওপেন-সোর্স AI agent প্রজেক্ট UI-TARS-এ একটি critical Vulnerability (CVE-2026-81735) শনাক্ত করা হয়েছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এই ত্রুটির ফলে MCP servers-এ কোনো প্রকার Authentication ছাড়াই Rem",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "vendors": [
+      "ByteDance"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-2",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "report_url": "2026-12-30/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "ByteDance-এর UI-TARS ওপেন-সোর্স AI এজেন্টে একটি critical Vulnerability (CVE-2026-81735) শনাক্ত করা হয়েছে, যার CVSS স্কোর ১০.০। এই ত্রুটিটি মূলত authentication-এর অভাবে ঘটে, যা একজন Threat Actor-কে সার্ভারে arbitrary comm",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-81735",
+      "CVE-2025-66414",
+      "CVE-2026-95855"
+    ],
+    "vendors": [
+      "ByteDance",
+      "CircleCI"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-3",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "report_url": "2026-12-30/index.html#art-3",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "HaloPSA প্ল্যাটফর্মে একটি Zero-Day Vulnerability শনাক্ত করা হয়েছে, যা Halo2Shell নামে পরিচিত এবং এটি CVE-2026-160777 হিসেবে তালিকাভুক্ত। এই Vulnerability-টি একটি unauthenticated Remote Code Execution (RCE) চেইন, যা Threa",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "vendors": [
+      "HaloPSA"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-4",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "report_url": "2026-12-30/index.html#art-4",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি নিশ্চিত করেছে যে SonicWall SMA1000 সিরিজের অ্যাপ্লায়েন্সে একটি গুরুতর Authentication Bypass Vulnerability (CVE-2026-152654) সক্রিয়ভাবে Exploited হচ্ছে। এই Vulnerability-এর মাধ্যমে একজন Remote attacker কোনো",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152654",
+      "CVE-2026-83548",
+      "CVE-2026-83549",
+      "CVE-2026-102255"
+    ],
+    "vendors": [
+      "SonicWall"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-5",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "report_url": "2026-12-30/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে তিনটি নতুন Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এর মধ্যে SonicWall SMA 1000-এর CVE-2026-152654, Six Apart Movable Type-এর CVE",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-152654",
+      "CVE-2026-139968",
+      "CVE-2026-155261",
+      "CVE-2026-125615",
+      "CVE-2026-144980"
+    ],
+    "vendors": [
+      "SonicWall",
+      "Six Apart",
+      "Rocket Software"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-6",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-30/index.html#art-6",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে চারটি নতুন Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Vulnerability গুলোর মধ্যে Teclib GLPI, pluginsGLPI, CAREL boss Supervisors",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-52728",
+      "CVE-2026-149358",
+      "CVE-2026-161211"
+    ],
+    "vendors": [
+      "Teclib",
+      "CAREL",
+      "Nu.Validator"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-7",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "source_url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "report_url": "2026-12-30/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এ আবিষ্কৃত 'BunkerBuster' নামক একটি নতুন Vulnerability (CVE-2026-157642) সার্ভারের IPv6 firewall rules বাইপাস করতে সক্ষম। এই ত্রুটির ফলে পাবলিক IPv6 ইন্টারনেট থেকে এমন সব সার্ভিসে ট্রাফিক পৌঁছাতে পারে যা মূল",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-157642",
+      "CVE-2026-139281"
+    ],
+    "vendors": [
+      "Canonical",
+      "Debian",
+      "Red Hat",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-8",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "source_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "report_url": "2026-12-30/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "জার্মান হোস্টিং প্রোভাইডার netcup তাদের গ্রাহকদের QEMU-এর একটি high-severity Vulnerability (CVE-2026-137688) সমাধানের জন্য ভার্চুয়াল সার্ভারগুলো সম্পূর্ণ Power Cycle বা রিবুট করার নির্দেশ দিয়েছে। এটি একটি use-after-free",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-137688"
+    ],
+    "vendors": [
+      "QEMU",
+      "Proxmox",
+      "Red Hat",
+      "netcup"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-9",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "source_url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "report_url": "2026-12-30/index.html#art-9",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "mailcow প্রজেক্ট তাদের SOGo সার্ভিসে একটি গুরুতর Vulnerability শনাক্ত করেছে, যা কোনো প্রকার Authentication ছাড়াই সার্ভারের ফাইল অ্যাক্সেস করার সুযোগ দেয়। এই ত্রুটির মাধ্যমে Threat Actor-রা সার্ভারের সমস্ত Mailbox-এর নিয়ন",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "mailcow",
+      "Alinto"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-10",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "report_url": "2026-12-30/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Wyoming অঙ্গরাজ্যে ধারাবাহিক সাইবার আক্রমণের ফলে জরুরি অবস্থা ঘোষণা করা হয়েছে। আক্রমণকারীরা web server এবং application-এর Vulnerability কাজে লাগিয়ে সরকারি কর্মীদের এবং নাগরিকদের ব্যক্তিগত তথ্য চুরি করেছে। এই ঘটনায় IT sys",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "CGI",
+      "CrowdStrike"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-11",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "report_url": "2026-12-30/index.html#art-11",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Red Hat তাদের Ansible Galaxy প্ল্যাটফর্মে একটি গুরুতর security breach শনাক্ত করার পর সেটিকে সাময়িকভাবে offline করে দিয়েছে। আক্রমণকারীরা একটি Zero-Day vulnerability ব্যবহার করে platform-এর production infrastructure-এ প্রব",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Red Hat"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-12",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "source_url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "report_url": "2026-12-30/index.html#art-12",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "Red Hat-এর Ansible Galaxy প্ল্যাটফর্মে একটি Zero-Day Vulnerability ব্যবহার করে সাইবার হামলার ঘটনা ঘটেছে। আক্রমণকারীরা এই ত্রুটির মাধ্যমে সিস্টেমের পাবলিক লগ থেকে API tokens, GitHub tokens, database password এবং AWS key p",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Red Hat"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-13",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "report_url": "2026-12-30/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG এবং MF প্রিন্ট ম্যানেজমেন্ট সফটওয়্যারে সাতটি গুরুতর Vulnerability শনাক্ত করেছে, যার মধ্যে কিছু Zero-Day আক্রমণে ব্যবহৃত হয়েছে। Threat Actor-রা চারটি Vulnerability চেইন করে Remote Code Execution অর্জনের ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160619",
+      "CVE-2026-160620",
+      "CVE-2026-160621",
+      "CVE-2026-160616",
+      "CVE-2026-160617",
+      "CVE-2026-150054",
+      "CVE-2026-160618"
+    ],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-14",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "source_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "report_url": "2026-12-30/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG এবং MF প্রিন্ট ম্যানেজমেন্ট সফটওয়্যারে সাতটি Vulnerability শনাক্ত করেছে, যার মধ্যে দুটি Critical। Threat Actor-রা চারটি Vulnerability চেইন করে Remote Code Execution (RCE) এর মাধ্যমে সার্ভারের নিয়ন্ত্রণ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160619",
+      "CVE-2026-160620"
+    ],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-15",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "report_url": "2026-12-30/index.html#art-15",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "PaperCut তাদের NG এবং MF সার্ভারে বিদ্যমান সাতটি Vulnerability সমাধানের জন্য জরুরি Security Update প্রকাশ করেছে। Threat Actor-রা এই Vulnerability-গুলোর মধ্যে চারটি ব্যবহার করে একটি জটিল Attack Chain তৈরি করেছে, যার মাধ্য",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160619",
+      "CVE-2026-160620",
+      "CVE-2026-160621",
+      "CVE-2026-160616",
+      "CVE-2026-160617",
+      "CVE-2026-150054",
+      "CVE-2026-160618"
+    ],
+    "vendors": [
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-16",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "source_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "report_url": "2026-12-30/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Laravel Livewire-এ একটি critical Vulnerability শনাক্ত করা হয়েছে, যা unauthenticated attackers-দের Remote Code Execution (RCE) করার সুযোগ দেয়। এই ত্রুটিটি মূলত unvalidated external input-এর মাধ্যমে arbitrary classes insta",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Laravel"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-17",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com – Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "report_url": "2026-12-30/index.html#art-17",
+    "source_name": "KrebsOnSecurity",
+    "category": "Threat Actor",
+    "summary_bn": "২০২৬ সালে সাইবার নিরাপত্তা জগতে বেশ কিছু গুরুত্বপূর্ণ ঘটনা ঘটেছে, যার মধ্যে Kimwolf এবং Popa নামক IoT Botnet-এর ব্যাপক বিস্তার অন্যতম। এই Botnet-গুলো মূলত Residential Proxy সার্ভিস এবং বিভিন্ন ম্যালওয়্যার-যুক্ত Android T",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "LG Electronics",
+      "Amazon Web Services",
+      "CISA"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-18",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "report_url": "2026-12-30/index.html#art-18",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "HaloPSA প্ল্যাটফর্মে একটি নতুন Zero-Day Vulnerability শনাক্ত করা হয়েছে, যা Halo2Shell নামে পরিচিত। এই Vulnerability-টি ব্যবহার করে Threat Actor-রা unpatched self-hosted সার্ভারে Administrator access অর্জন করতে পারে এবং W",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Halo"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-19",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "source_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "report_url": "2026-12-30/index.html#art-19",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Ansible Galaxy প্ল্যাটফর্মে একটি গুরুতর Zero-Day Vulnerability ব্যবহার করে Threat Actor-রা ক্ষতিকারক কোড আপলোড করেছে, যা ব্যবহারকারীদের GitHub OAuth tokens এবং বিভিন্ন সংবেদনশীল এনভায়রনমেন্ট ভেরিয়েবল চুরির উদ্দেশ্যে তৈ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Red Hat",
+      "Ansible"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-20",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "report_url": "2026-12-30/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Google একটি সাইবার নিরাপত্তা ঘটনার কথা নিশ্চিত করেছে যেখানে Threat Actor-রা তাদের একটি ক্লাউড টেস্টিং এনভায়রনমেন্টে অননুমোদিত প্রবেশাধিকার লাভ করে। এই Breach-এর মাধ্যমে Gemini 4 Hydrogen এবং Gemini 4 Carbon মডেলের সোর্স",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Alphabet"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-21",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "source_url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "report_url": "2026-12-30/index.html#art-21",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Google সম্প্রতি একটি নিরাপত্তা লঙ্ঘনের কথা স্বীকার করেছে যেখানে একজন Threat Actor তাদের Gemini 4 Hydrogen এবং Gemini 4 Carbon মডেলের সোর্স কোড চুরি করেছে। এই ঘটনাটি গত ২৪ এবং ২৫ ডিসেম্বর একটি standalone cloud environment",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "Alphabet"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-22",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "report_url": "2026-12-30/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Google নিশ্চিত করেছে যে, গত ২৫ ডিসেম্বর ২০২৬ তারিখে একটি সাইবার আক্রমণের মাধ্যমে অজ্ঞাত Threat Actor তাদের Gemini 4 Hydrogen এবং Gemini 4 Carbon মডেলের সোর্স কোড চুরি করেছে। আক্রমণকারীরা একটি Vulnerability ব্যবহার করে এক",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-23",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "report_url": "2026-12-30/index.html#art-23",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Citrix-এর Endpoint Management (CEM) ক্লাউড সার্ভিসে একটি গুরুতর Data Breach সংঘটিত হয়েছে, যেখানে Threat Actor-রা CVE-2026-90436 নামক একটি Apache Axis Vulnerability ব্যবহার করে সিস্টেমের নিয়ন্ত্রণ নেয়। এই আক্রমণের ফলে গ্র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-90436"
+    ],
+    "vendors": [
+      "Citrix",
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-24",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "report_url": "2026-12-30/index.html#art-24",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Citrix-এর Endpoint Management (CEM) ক্লাউড সার্ভিসে একটি গুরুতর Data Breach সংঘটিত হয়েছে, যেখানে Threat Actor-রা CVE-2026-90436 নামক একটি Vulnerability ব্যবহার করে গ্রাহকদের সংবেদনশীল তথ্য চুরি করেছে। এই Vulnerability-টি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-90436"
+    ],
+    "vendors": [
+      "Citrix",
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-25",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "source_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "report_url": "2026-12-30/index.html#art-25",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Citrix-এর Citrix Endpoint Management (CEM) ক্লাউড সার্ভিসে একটি গুরুতর নিরাপত্তা লঙ্ঘন ঘটেছে, যেখানে Threat Actor একটি পরিচিত Apache Vulnerability (CVE-2026-90436) ব্যবহার করে গ্রাহকদের সংবেদনশীল ডেটা চুরি করেছে। এই Remo",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-90436"
+    ],
+    "vendors": [
+      "Citrix",
+      "Apache"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-26",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "source_url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "report_url": "2026-12-30/index.html#art-26",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "বর্তমানে AI-চালিত Agentic offensive frameworks ব্যবহার করে সাইবার আক্রমণকারীরা অত্যন্ত দ্রুতগতিতে এবং ব্যাপক পরিসরে সাইবার হামলা চালাচ্ছে। ARTEX, CyberStrikeAI, PentAGI এবং Cairn-এর মতো টুলগুলো ব্যবহার করে Threat Actor-র",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Orlando Health",
+      "Microsoft",
+      "CrowdStrike",
+      "CTM360"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-27",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "source_url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "report_url": "2026-12-30/index.html#art-27",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি সাইবার সিকিউরিটি অপারেশনে AI-এর ব্যবহারের বিবর্তন নিয়ে আলোচনা করেছে। বর্তমানে বেশিরভাগ সিকিউরিটি টিম AI-কে শুধুমাত্র নির্দিষ্ট Task-ভিত্তিক কাজের জন্য ব্যবহার করে, যা মানুষের গতির ওপর নির্ভরশীল। তবে, Threat A",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": []
+  },
+  {
+    "id": "2026-12-30_art-28",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "report_url": "2026-12-30/index.html#art-28",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Apple-এর iOS 27 ভার্সনে থাকা 'Connectivity Assist' ফিচারের কারণে Microsoft Defender for Endpoint-এর Web Protection পলিসি বাইপাস হচ্ছে। এই ফিচারের ফলে দুর্বল Wi-Fi সংযোগের সময় ডিভাইসটি স্বয়ংক্রিয়ভাবে সেলুলার ডেটাতে সুইচ ক",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft",
+      "Apple"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-29",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "source_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "report_url": "2026-12-30/index.html#art-29",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "Lantern VPN-এর একটি ডিসেম্বর মাসের Breach-এর ফলে তাদের Android অ্যাপের Signing Key উন্মুক্ত হয়ে গেছে। ডেভেলপাররা এখনো সরাসরি ডাউনলোড চ্যানেলে (যেমন- lantern.io বা GitHub) এই Compromised Key ব্যবহার করছেন, কারণ নতুন Key-ত",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Lantern"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-30",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "report_url": "2026-12-30/index.html#art-30",
+    "source_name": "SecurityWeek",
+    "category": "Ransomware",
+    "summary_bn": "জার্মান ইন্ডাস্ট্রিয়াল অটোমেশন কোম্পানি Phoenix Contact একটি সাইবার আক্রমণের শিকার হয়েছে, যার ফলে তাদের IT সিস্টেমে বিঘ্ন ঘটেছে এবং ডেটা চুরির ঘটনা ঘটেছে। কোম্পানিটি জানিয়েছে যে, আক্রমণের ধরন দেখে মনে হচ্ছে এটি একটি Rans",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Phoenix Contact"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-31",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "report_url": "2026-12-30/index.html#art-31",
+    "source_name": "BleepingComputer",
+    "category": "Privacy",
+    "summary_bn": "Anthropic তাদের Claude Desktop অ্যাপে 'Umber Finch' নামক একটি গোপন device-fingerprinting মেকানিজম যুক্ত করেছিল, যা ব্যবহারকারীদের ডিভাইসের হার্ডওয়্যার স্পেসিফিকেশন, নেটওয়ার্ক কনফিগারেশন এবং অন্যান্য সংবেদনশীল তথ্য সংগ্রহ",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-32",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "source_url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "report_url": "2026-12-30/index.html#art-32",
+    "source_name": "The Hacker News",
+    "category": "Privacy",
+    "summary_bn": "Anthropic তাদের Claude Desktop অ্যাপে একটি অননুমোদিত 'Umber Finch' নামক Device Fingerprinting মডিউল যুক্ত করার বিষয়টি স্বীকার করেছে। কোম্পানিটি দাবি করেছে যে, এটি মূলত Fraud Prevention-এর উদ্দেশ্যে একটি পরীক্ষা ছিল, যা ব",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-30_art-33",
+    "date": "2026-12-30",
+    "date_pretty": "30 Dec 2026",
+    "title": "CISO Conversations: James Blake, CISO of CISOs",
+    "source_url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+    "report_url": "2026-12-30/index.html#art-33",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "এই নিবন্ধটি Cohesity-এর VP এবং 'CISO of CISOs' হিসেবে পরিচিত James Blake-এর কর্মজীবন এবং তার অভিজ্ঞতার ওপর আলোকপাত করে। তিনি মূলত বিভিন্ন প্রতিষ্ঠানের CISO-দের সাইবার রেজিলিয়েন্স, Ransomware ডিফেন্স এবং ডেটা ম্যানেজমেন্ট",
+    "severity": "low",
+    "score": 73,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Cohesity"
+    ]
+  },
+  {
     "id": "2026-12-29_art-1",
     "date": "2026-12-29",
     "date_pretty": "29 Dec 2026",
