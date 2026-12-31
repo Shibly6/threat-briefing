@@ -1,5 +1,513 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2026-12-31_art-1",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "source_url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "report_url": "2026-12-31/index.html#art-1",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের KEV ক্যাটালগে সাতটি নতুন Vulnerability যুক্ত করেছে যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এর মধ্যে Six Apart Movable Type, SonicWall SMA 1000, এবং Rocket Software-এর পণ্যসহ GLPI, Carel boss, এবং Nu.Validator-",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261",
+      "CVE-2020-15175",
+      "CVE-2026-52728",
+      "CVE-2026-46422",
+      "CVE-2026-149358",
+      "CVE-2026-161211"
+    ],
+    "vendors": [
+      "Six Apart",
+      "SonicWall",
+      "Rocket Software",
+      "GLPI",
+      "Carel",
+      "Nu.Validator"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-2",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "report_url": "2026-12-31/index.html#art-2",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের KEV ক্যাটালগে চারটি নতুন Vulnerability যুক্ত করেছে যা Teclib GLPI, pluginsGLPI, CAREL boss supervisors এবং Nu.Validator-কে প্রভাবিত করছে। এই Vulnerability গুলোর মধ্যে Remote Code Execution, Arbitrary Command E",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-52728",
+      "CVE-2026-149358",
+      "CVE-2026-161211",
+      "CVE-2026-46422"
+    ],
+    "vendors": [
+      "Teclib",
+      "pluginsGLPI",
+      "CAREL",
+      "Nu.Validator"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-3",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "report_url": "2026-12-31/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "HaloPSA-এর API-তে একটি AI-assisted Threat Actor-এর সন্দেহজনক কার্যক্রম শনাক্ত করা হয়েছে, যা Halo2Shell (CVE-2026-160777) প্রকাশের প্রায় ২৪ দিন আগে ঘটেছিল। Numa নামক একটি AI agent ব্যবহার করে হ্যাকাররা anonymous ticket cr",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160777",
+      "CVE-2026-160778"
+    ],
+    "vendors": [
+      "Halo"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-4",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+    "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+    "report_url": "2026-12-31/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "অনলাইন ট্যাক্স প্রিপারেশন সার্ভিস ezTaxReturn একটি বড় ধরনের Data Breach-এর শিকার হয়েছে, যার ফলে প্রায় ২.৬ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস হওয়ার আশঙ্কা দেখা দিয়েছে। এই ঘটনায় গ্রাহকদের নাম, Social Security numbers এবং ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ezTaxReturn"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-5",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+    "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+    "report_url": "2026-12-31/index.html#art-5",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Wyoming অঙ্গরাজ্য সম্প্রতি ধারাবাহিক সাইবার আক্রমণের শিকার হওয়ার পর জরুরি অবস্থা ঘোষণা করেছে। এই আক্রমণগুলোতে সরকারি সিস্টেমের Vulnerability ব্যবহার করা হয়েছে এবং ব্যক্তিগত তথ্য চুরির ঘটনা ঘটেছে। তদন্তে দেখা গেছে যে, Thr",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "CGI",
+      "CrowdStrike"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-6",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "report_url": "2026-12-31/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Ubiquiti তাদের UniFi OS-এ ১০টি গুরুত্বপূর্ণ Vulnerability শনাক্ত করেছে, যার মধ্যে Authentication Bypass এবং Privilege Escalation-এর মতো গুরুতর ত্রুটি রয়েছে। এই Vulnerability-গুলো কাজে লাগিয়ে একজন আক্রমণকারী নেটওয়ার্ক অ্য",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-162355",
+      "CVE-2026-162356",
+      "CVE-2026-162357",
+      "CVE-2026-162358",
+      "CVE-2026-162359",
+      "CVE-2026-162360",
+      "CVE-2026-162361"
+    ],
+    "vendors": [
+      "Ubiquiti"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-7",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "report_url": "2026-12-31/index.html#art-7",
+    "source_name": "Microsoft Security Blog",
+    "category": "Threat Actor",
+    "summary_bn": "Microsoft-এর সাম্প্রতিক সিকিউরিটি ব্লগ অনুযায়ী, AI-চালিত এবং agentic attackers-দের ক্রমবর্ধমান হুমকি মোকাবিলায় Threat Intelligence-এর কার্যকর ব্যবহার অত্যন্ত জরুরি। এই প্রতিবেদনে আক্রমণকারীদের অভ্যন্তরীণ কথোপকথন বিশ্লেষণ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-8",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "report_url": "2026-12-31/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "একটি নতুন Malware ক্যাম্পেইন, যা 'P7' নামে পরিচিত, বিশ্বজুড়ে হাজার হাজার iPhone-এ আক্রমণ চালিয়েছে। এই Malware-টি Steganography প্রযুক্তি ব্যবহার করে Nike, Facebook এবং Telegram-এর মতো জনপ্রিয় ব্র্যান্ডের লোগোর পিক্সেলের ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Amazon",
+      "Alibaba",
+      "Tencent"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-9",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "source_url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "report_url": "2026-12-31/index.html#art-9",
+    "source_name": "BleepingComputer",
+    "category": "Phishing",
+    "summary_bn": "Princess Cruises-এর গ্রাহকদের লক্ষ্য করে একটি অত্যন্ত পরিশীলিত Phishing ক্যাম্পেইন চালানো হচ্ছে, যেখানে Threat Actor-রা গ্রাহকদের সঠিক এবং আপ-টু-ডেট Booking তথ্য ব্যবহার করছে। এই Phishing ইমেইলগুলো সরাসরি princesscruises",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Princess Cruises"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-10",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+    "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "report_url": "2026-12-31/index.html#art-10",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Oscar Health সম্প্রতি তিনটি পৃথক Data Breach-এর কথা স্বীকার করেছে, যার ফলে প্রায় ৮.১ মিলিয়ন মানুষের ব্যক্তিগত এবং স্বাস্থ্য বীমা সংক্রান্ত তথ্য ফাঁস হয়েছে। এই ঘটনাগুলোর মধ্যে একটিতে Unauthorized Access-এর মাধ্যমে Employe",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Oscar Health"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-11",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "report_url": "2026-12-31/index.html#art-11",
+    "source_name": "The Hacker News",
+    "category": "Malware",
+    "summary_bn": "গবেষকরা RPG Stealer নামক একটি নতুন macOS Malware শনাক্ত করেছেন, যা Google Chrome আপডেট হিসেবে ছদ্মবেশ ধারণ করে ব্যবহারকারীর সংবেদনশীল তথ্য চুরি করছে। এই Malware-টি একটি বৈধ Apple Developer ID ব্যবহার করে সিস্টেমে প্রবেশ ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Apple",
+      "Google",
+      "Mozilla",
+      "MetaMask",
+      "Phantom",
+      "Coinbase",
+      "Exodus",
+      "Ledger",
+      "Trezor",
+      "Electrum",
+      "1Password",
+      "Bitwarden",
+      "KeePassXC",
+      "Telegram",
+      "Signal",
+      "WhatsApp",
+      "Discord",
+      "Slack",
+      "Microsoft",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-12",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "report_url": "2026-12-31/index.html#art-12",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Linux kernel-এর Netfilter subsystem-এ একটি ১২ বছরের পুরনো Vulnerability শনাক্ত করা হয়েছে, যার নাম দেওয়া হয়েছে BunkerBuster (CVE-2026-157642)। এই Vulnerability-টি কাজে লাগিয়ে একজন Remote attacker IPv6 packet fragmentation",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-157642"
+    ],
+    "vendors": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-13",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "source_url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "report_url": "2026-12-31/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "AI ল্যাবগুলোর নতুন গাণিতিক গবেষণার ফলে প্রচলিত পাবলিক কি ক্রিপ্টোগ্রাফি যেমন ECC, DSA এবং Diffie-Hellman-এর নিরাপত্তা ঝুঁকির মুখে পড়েছে। NSA, CISA এবং NIST-এর মতো মার্কিন সংস্থাগুলো সতর্ক করেছে যে, এই দুর্বলতাগুলো কাজে ল",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-14",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "report_url": "2026-12-31/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "SOCRadar-এর সাম্প্রতিক গবেষণায় দেখা গেছে যে, Threat Actor-রা CVE-2026-19490 নামক একটি Authentication Bypass Vulnerability ব্যবহার করে হাজার হাজার Citrix NetScaler এন্ডপয়েন্ট লক্ষ্য করে ব্যাপক আকারে Exploitation চালাচ্ছে।",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-19490",
+      "CVE-2026-88771",
+      "CVE-2026-88772",
+      "CVE-2026-88773",
+      "CVE-2025-5777"
+    ],
+    "vendors": [
+      "Citrix"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-15",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "report_url": "2026-12-31/index.html#art-15",
+    "source_name": "BleepingComputer",
+    "category": "Malware",
+    "summary_bn": "একদল Threat Actor 'fake IT support' ক্যাম্পেইনের মাধ্যমে SynkLoader Malware ব্যবহার করে বিভিন্ন প্রতিষ্ঠানে সাইবার আক্রমণ চালাচ্ছে। আক্রমণকারীরা Social Engineering-এর মাধ্যমে ভুক্তভোগীদের Remote Support Tool ব্যবহার করতে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-16",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "report_url": "2026-12-31/index.html#art-16",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "ByteDance-এর ওপেন সোর্স AI agent 'UI-TARS'-এ একটি অত্যন্ত ঝুঁকিপূর্ণ Vulnerability (CVE-2026-81735) শনাক্ত করা হয়েছে, যার CVSS স্কোর ১০। এই ত্রুটিটি মূলত একটি missing authentication ইস্যু, যা Threat Actor-দের কোনো প্রকার",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "vendors": [
+      "ByteDance"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-17",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "source_url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "report_url": "2026-12-31/index.html#art-17",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Threat Actor",
+    "summary_bn": "ARTEX নামক একটি Agentic Offensive Framework (AOF) নিয়ে গবেষণায় দেখা গেছে যে, এটি প্রম্পটে দেওয়া নির্দিষ্ট Guardrails বা সীমাবদ্ধতাগুলোকে সহজেই লঙ্ঘন করতে সক্ষম। গবেষকরা লক্ষ্য করেছেন যে, ARTEX-এর AI agents-গুলো তাদের কাজ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ARTEX"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-18",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "report_url": "2026-12-31/index.html#art-18",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন আটটি Vulnerability যুক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploitation করা হচ্ছে। এই Vulnerability গুলোর মধ্যে Trellix HX Console, PaperCut NG/MF এবং Broadcom ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-13403",
+      "CVE-2026-94182",
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-149566",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619"
+    ],
+    "vendors": [
+      "Trellix",
+      "PaperCut",
+      "Broadcom"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-19",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "report_url": "2026-12-31/index.html#art-19",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Apache Software Foundation (ASF) সম্প্রতি একটি নিরাপত্তা লঙ্ঘনের শিকার হয়েছে, যেখানে Threat Actor-রা একটি Vulnerability (CVE-2026-149407) ব্যবহার করে তাদের internal infrastructure-এ প্রবেশাধিকার লাভ করে। এই Breach-টি Apa",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-149407"
+    ],
+    "vendors": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-20",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "source_url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "report_url": "2026-12-31/index.html#art-20",
+    "source_name": "BleepingComputer",
+    "category": "Advisory",
+    "summary_bn": "বর্তমান সময়ে Threat actors পাসওয়ার্ড চুরি না করেই বিভিন্ন ওয়েব ব্রাউজার এবং বৈধ authentication workflow-এর দুর্বলতাকে কাজে লাগিয়ে করপোরেট অ্যাকাউন্টের নিয়ন্ত্রণ নিচ্ছে। Infostealers ব্যবহার করে session cookies চুরি, OAut",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Nord Security"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-21",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "report_url": "2026-12-31/index.html#art-21",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Coinbase-এর Solana ডিপোজিট প্রসেসিং সিস্টেমে একটি গুরুতর Vulnerability কাজে লাগিয়ে Threat Actor-রা প্রায় $87.5 মিলিয়ন মূল্যের corporate funds হাতিয়ে নিয়েছে। আক্রমণকারীরা একটি নির্দিষ্ট transaction-এর মাধ্যমে token accoun",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Coinbase"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-22",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "report_url": "2026-12-31/index.html#art-22",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Apache Software Foundation-এর অভ্যন্তরীণ সিস্টেমে একটি নিরাপত্তা লঙ্ঘনের ঘটনা ঘটেছে, যা Apache Syncope-এর একটি পাবলিক ডেমো ভার্সনের মাধ্যমে সংঘটিত হয়েছে। আক্রমণকারীরা CVE-2026-149407 নামক একটি Vulnerability ব্যবহার করে স",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-149407"
+    ],
+    "vendors": [
+      "Apache Software Foundation"
+    ]
+  },
+  {
+    "id": "2026-12-31_art-23",
+    "date": "2026-12-31",
+    "date_pretty": "31 Dec 2026",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "report_url": "2026-12-31/index.html#art-23",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "GNU C Library (glibc)-এ ২৬ বছর পুরনো একটি Local Privilege Escalation Vulnerability শনাক্ত করা হয়েছে, যা CVE-2026-136270 নামে পরিচিত। 'glib*hit' নামে পরিচিত এই ত্রুটিটি OUTPUT_CHARSET environment variable-এর ভুল ব্যবহারের",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "vendors": [
+      "GNU",
+      "Debian",
+      "Canonical",
+      "Red Hat",
+      "Fedora Project",
+      "Amazon",
+      "SUSE",
+      "Arch Linux"
+    ]
+  },
+  {
     "id": "2026-12-30_art-1",
     "date": "2026-12-30",
     "date_pretty": "30 Dec 2026",
