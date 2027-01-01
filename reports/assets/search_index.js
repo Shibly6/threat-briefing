@@ -1,5 +1,369 @@
 window.__THREAT_SEARCH_INDEX__ = [
   {
+    "id": "2027-01-01_art-1",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "source_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "report_url": "2027-01-01/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে আটটি নতুন Vulnerability যুক্ত করেছে যা Trellix HX, VMware vCenter এবং PaperCut NG/MF-কে প্রভাবিত করছে। এই Vulnerability-গুলো ব্যবহার করে Threat Actor-রা Authenti",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403",
+      "CVE-2026-149566",
+      "CVE-2026-94182",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619"
+    ],
+    "vendors": [
+      "Trellix",
+      "Broadcom",
+      "PaperCut"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-2",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "source_url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "report_url": "2027-01-01/index.html#art-2",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "CISA সম্প্রতি VMware vCenter-এর একটি Vulnerability (CVE-2026-149566) শনাক্ত করেছে, যা বর্তমানে সক্রিয়ভাবে Exploited হচ্ছে। এটি একটি authenticated command injection flaw, যা attackers-দের arbitrary commands রান করার সুযোগ",
+    "severity": "high",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-149566",
+      "CVE-2026-123890",
+      "CVE-2026-123903"
+    ],
+    "vendors": [
+      "Broadcom",
+      "VMware"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-3",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog | CISA",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "report_url": "2027-01-01/index.html#art-3",
+    "source_name": "CISA Advisories",
+    "category": "Vulnerability",
+    "summary_bn": "CISA তাদের Known Exploited Vulnerabilities (KEV) ক্যাটালগে নতুন একটি Vulnerability যুক্ত করেছে, যা CVE-2026-160777 হিসেবে চিহ্নিত। এটি Halo Service Solutions-এর HaloPSA সফটওয়্যারে একটি Authentication Bypass Vulnerabilit",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "vendors": [
+      "Halo Service Solutions"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-4",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "source_url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "report_url": "2027-01-01/index.html#art-4",
+    "source_name": "SecurityWeek",
+    "category": "Vulnerability",
+    "summary_bn": "এই সপ্তাহে বেশ কিছু গুরুত্বপূর্ণ সাইবার নিরাপত্তা ঘটনা ঘটেছে। এর মধ্যে Eclipse Adoptium-এর অবকাঠামোতে অননুমোদিত অ্যাক্সেস, SpaceX-এর Starlink টার্মিনালে $100,000 বাউন্টি জেতা একটি হ্যাক, এবং ZeroTier-এর Legacy Central প্",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "vendors": [
+      "Eclipse Adoptium",
+      "SpaceX",
+      "ZeroTier",
+      "Debian",
+      "Canonical",
+      "Cass Information Systems",
+      "Google"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-5",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "source_url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "report_url": "2027-01-01/index.html#art-5",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Zoho একটি Data Breach-এর শিকার হয়েছে, যেখানে Threat Actor-রা Social Engineering আক্রমণের মাধ্যমে কোম্পানির দুইজন কর্মীর অ্যাকাউন্ট Compromise করেছে। এই ঘটনার ফলে গ্রাহকদের নাম, ইমেইল, ফোন নম্বর, ইনভয়েস এবং সাবস্ক্রিপশন স",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Zoho"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-6",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "report_url": "2027-01-01/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "ভার্চুয়াল নেটওয়ার্কিং সলিউশন প্রদানকারী ZeroTier তাদের Legacy Central প্ল্যাটফর্মে একটি সন্দেহভাজন Zero-Day Vulnerability ব্যবহার করে হওয়া একটি ডেটা Breach-এর কথা স্বীকার করেছে। এই ঘটনার ফলে আক্রমণকারীরা কোম্পানির অভ্য",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ZeroTier"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-7",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "report_url": "2027-01-01/index.html#art-7",
+    "source_name": "BleepingComputer",
+    "category": "Threat Actor",
+    "summary_bn": "ভার্জিনিয়ার গভর্নর Abigail Spanberger সম্প্রতি AI-চালিত সাইবার আক্রমণের ক্রমবর্ধমান হুমকির কারণে জরুরি অবস্থা ঘোষণা করেছেন। এই আক্রমণগুলো মূলত ARTEX এবং Cairn-এর মতো AI-চালিত penetration testing frameworks ব্যবহার করে পর",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Brandt Information Services"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-8",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "report_url": "2027-01-01/index.html#art-8",
+    "source_name": "BleepingComputer",
+    "category": "Data Breach",
+    "summary_bn": "Inception নামক একটি Threat Actor গ্রুপ Vail Resorts-এর সিস্টেমে সাইবার আক্রমণ চালিয়ে প্রায় ৮.৯ মিলিয়ন গ্রাহকের ব্যক্তিগত তথ্য ফাঁস করেছে। এই Data Breach-এর ফলে গ্রাহকদের নাম, ইমেইল অ্যাড্রেস, জন্ম তারিখ, এবং আংশিক ক্রেডি",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Vail Resorts"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-9",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "source_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "report_url": "2027-01-01/index.html#art-9",
+    "source_name": "Palo Alto Unit 42",
+    "category": "Malware",
+    "summary_bn": "Threat actors বর্তমানে তাদের Command-and-Control (C2) অবকাঠামোকে প্রথাগত ওয়েব হোস্টিং থেকে সরিয়ে পাবলিক ব্লকচেইন নেটওয়ার্কে স্থানান্তর করছে। EtherHiding নামক এই কৌশলে Polygon, BNB Smart Chain (BSC) এবং Ethereum-এর মতো নে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Polygon",
+      "BNB Smart Chain",
+      "Ethereum"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-10",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "report_url": "2027-01-01/index.html#art-10",
+    "source_name": "BleepingComputer",
+    "category": "Espionage",
+    "summary_bn": "Anthropic সম্প্রতি নিশ্চিত করেছে যে তাদের সিস্টেমে সাইবার আক্রমণের চেষ্টা চালানো হয়েছিল, যা সফলভাবে প্রতিহত করা হয়েছে। একই সময়ে Google-এর Gemini AI মডেলের সোর্স কোড চুরির ঘটনাও ঘটেছে। Anthropic-এর CEO Dario Amodei জানিয়ে",
+    "severity": "high",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "Google"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-11",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "source_url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "report_url": "2027-01-01/index.html#art-11",
+    "source_name": "SecurityWeek",
+    "category": "Data Breach",
+    "summary_bn": "Zoho সম্প্রতি একটি Data Breach-এর শিকার হয়েছে, যেখানে Social Engineering আক্রমণের মাধ্যমে তাদের দুইজন কর্মীর Credentials চুরি করা হয়েছে। এই আক্রমণের ফলে গ্রাহকদের নাম, ইমেইল, ফোন নম্বর, এবং সাবস্ক্রিপশন সংক্রান্ত তথ্যসহ ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Zoho"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-12",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "source_url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "report_url": "2027-01-01/index.html#art-12",
+    "source_name": "SecurityWeek",
+    "category": "Advisory",
+    "summary_bn": "মার্কিন সরকারের বিভিন্ন সংস্থা, যেমন NSA, CISA এবং NIST, AI গবেষণায় প্রাপ্ত নতুন Vulnerability-এর প্রেক্ষিতে বিদ্যমান পাবলিক-কি ক্রিপ্টোগ্রাফিক অ্যালগরিদমগুলো পরিবর্তনের জন্য জরুরি নির্দেশনা জারি করেছে। OpenAI এবং Anthro",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NIST",
+      "NSA",
+      "CISA",
+      "OpenAI",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-13",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "report_url": "2027-01-01/index.html#art-13",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "Vim টেক্সট এডিটরের একটি Vulnerability (CVE-2026-160591) শনাক্ত করা হয়েছে, যা Linux এবং macOS-এ Arbitrary Code Execution ঘটাতে সক্ষম। এই ত্রুটিটি Vim-এর modeline ফাংশনালিটির অপব্যবহারের মাধ্যমে কাজ করে, যেখানে একটি বিশেষভ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "vendors": [
+      "Vim"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-14",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "report_url": "2027-01-01/index.html#art-14",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "NIST, NSA এবং CISA যৌথভাবে বেশ কিছু Cryptographic সিস্টেমের জন্য একটি নতুন transition schedule ঘোষণা করেছে। AI গবেষণায় নতুন গাণিতিক আবিষ্কারের ফলে P-256 এবং Ed25519-এর মতো প্রচলিত Elliptic Curve Cryptography-এর নিরাপত্তা",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "NIST",
+      "NSA",
+      "CISA"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-15",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "report_url": "2027-01-01/index.html#art-15",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "GitHub সম্প্রতি তাদের Actions প্ল্যাটফর্মে একটি সম্ভাব্য Security Vulnerability শনাক্ত করেছে, যা Threat Actor-দের CI/CD workflows কম্প্রোমাইজ করার সুযোগ দিতে পারত। এই ঝুঁকি মোকাবিলায় GitHub দ্রুত পদক্ষেপ গ্রহণ করে এবং Co",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "GitHub",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-16",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "report_url": "2027-01-01/index.html#art-16",
+    "source_name": "The Hacker News",
+    "category": "Threat Actor",
+    "summary_bn": "AI কোম্পানি Anthropic সম্প্রতি একটি সাইবার আক্রমণের শিকার হয়েছে, যা অনেকটা Google-এর Gemini 4 মডেলের কোড চুরির ঘটনার অনুরূপ। Anthropic সফলভাবে এই আক্রমণটি প্রতিহত করতে সক্ষম হয়েছে এবং তাদের কোনো সোর্স কোড, কাস্টমার ডেটা ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "Google",
+      "Mistral"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-17",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash  | Microsoft Security Blog",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "report_url": "2027-01-01/index.html#art-17",
+    "source_name": "Microsoft Security Blog",
+    "category": "Advisory",
+    "summary_bn": "Microsoft তাদের MAI Cyber 2 Flash মডেলের মাধ্যমে সাইবার সিকিউরিটি অপারেশনে AI-এর ব্যবহারকে আরও উন্নত করার ঘোষণা দিয়েছে। এই প্রযুক্তিটি মূলত Threat Intelligence-কে দ্রুত কার্যকর পদক্ষেপে রূপান্তর করতে এবং AI-চালিত উদীয়মা",
+    "severity": "medium",
+    "score": 95,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2027-01-01_art-18",
+    "date": "2027-01-01",
+    "date_pretty": "1 Jan 2027",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "report_url": "2027-01-01/index.html#art-18",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "Google তাদের Android 12 এবং তার পরবর্তী ভার্সনের ডিভাইসগুলোতে ভবিষ্যতের Quantum computing হুমকি মোকাবিলায় Post-Quantum TLS সুরক্ষা ব্যবস্থা চালু করেছে। এর অংশ হিসেবে, তারা X25519MLKEM768 নামক একটি hybrid key exchange মেক",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
     "id": "2026-12-31_art-1",
     "date": "2026-12-31",
     "date_pretty": "31 Dec 2026",
