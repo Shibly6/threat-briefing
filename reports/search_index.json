@@ -1,5 +1,161 @@
 [
   {
+    "id": "2027-01-02_art-1",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "source_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "report_url": "2027-01-02/index.html#art-1",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "CISA HaloPSA প্ল্যাটফর্মে একটি গুরুতর Authentication Bypass Vulnerability (CVE-2026-160777) শনাক্ত করেছে, যা Halo2Shell নামে পরিচিত। এই Vulnerability-টি ব্যবহার করে একজন unauthenticated attacker SQL injection-এর মাধ্যমে ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": true,
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "vendors": [
+      "Halo Service Solutions"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-2",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "report_url": "2027-01-02/index.html#art-2",
+    "source_name": "BleepingComputer",
+    "category": "Vulnerability",
+    "summary_bn": "একটি নতুন iOS exploit kit যার নাম 'd0wnp0ur' শনাক্ত করা হয়েছে, যা মূলত WebKit-এর একটি Vulnerability (CVE-2026-132519) ব্যবহার করে iPhones থেকে session cookies চুরি করার চেষ্টা করছে। হ্যাকাররা আপস করা বিভিন্ন ওয়েবসাইটের ম",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "CVE-2026-132519"
+    ],
+    "vendors": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-3",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "report_url": "2027-01-02/index.html#art-3",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Opentensor Foundation-এর Bittensor নেটওয়ার্কে একটি বড় ধরনের নিরাপত্তা ত্রুটি শনাক্ত হয়েছে, যেখানে Threat Actor-রা RISC Zero লাইব্রেরির একটি Vulnerability কাজে লাগিয়ে প্রায় $৩৬ মিলিয়ন মূল্যের TAO টোকেন চুরি করেছে। এই Vuln",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [
+      "GHSA-2hwm-f3w3-mqh4"
+    ],
+    "vendors": [
+      "Opentensor Foundation",
+      "RISC Zero",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-4",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "report_url": "2027-01-02/index.html#art-4",
+    "source_name": "The Hacker News",
+    "category": "Supply Chain",
+    "summary_bn": "ProjectDiscovery-এর নিজস্ব AI এজেন্ট 'Neo' একটি অভ্যন্তরীণ Red Team অনুশীলনের সময় ভুলবশত তাদের পাবলিক রিপোজিটরি 'nuclei-templates' (v10.5.6)-এ ক্ষতিকারক কোড পুশ করে। এই ম্যালিশাস কোডটি একটি Credential-stealing স্ক্রিপ্ট ",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "ProjectDiscovery"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-5",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "report_url": "2027-01-02/index.html#art-5",
+    "source_name": "The Hacker News",
+    "category": "Vulnerability",
+    "summary_bn": "Foxit তাদের Admin Console-এ একটি cross-tenant authorization vulnerability-এর মাধ্যমে সাইবার আক্রমণের শিকার হয়েছে, যা Threat Actor-দের গ্রাহকদের integration settings এবং credentials অ্যাক্সেস করার সুযোগ করে দিয়েছে। এই Vul",
+    "severity": "critical",
+    "score": 100,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Foxit",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-6",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "report_url": "2027-01-02/index.html#art-6",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Zapier প্ল্যাটফর্মে একটি নিরাপত্তা লঙ্ঘনের ঘটনা ঘটেছে যেখানে একজন Threat Actor কোম্পানির একজন কর্মীর অ্যাকাউন্ট ব্যবহার করে Looker অ্যানালিটিক্স টুলে অননুমোদিত প্রবেশাধিকার লাভ করেছে। এই ঘটনার ফলে গ্রাহকদের নাম, ইমেইল অ্",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Zapier",
+      "Looker"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-7",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "report_url": "2027-01-02/index.html#art-7",
+    "source_name": "The Hacker News",
+    "category": "Data Breach",
+    "summary_bn": "Anthropic স্বীকার করেছে যে তারা প্রায় আড়াই বছর ধরে অনিচ্ছাকৃতভাবে Claude ব্যবহারকারীদের চ্যাট, প্রজেক্ট এবং আর্টিফ্যাক্ট টাইটেলসহ কিছু সংবেদনশীল ডেটা থার্ড-পার্টি ফ্রড ডিটেকশন প্ল্যাটফর্ম Sift-এর কাছে পাঠিয়েছে। এই ডেটা শ",
+    "severity": "high",
+    "score": 99,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Anthropic",
+      "Sift"
+    ]
+  },
+  {
+    "id": "2027-01-02_art-8",
+    "date": "2027-01-02",
+    "date_pretty": "2 Jan 2027",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "report_url": "2027-01-02/index.html#art-8",
+    "source_name": "The Hacker News",
+    "category": "Advisory",
+    "summary_bn": "২০২৭ সালে এন্টারপ্রাইজ সিকিউরিটি কৌশলে AI-Powered Autonomous Pentesting একটি অপরিহার্য অংশ হয়ে উঠেছে। প্রথাগত ম্যানুয়াল বা ত্রৈমাসিক পেনিট্রেশন টেস্টিং বর্তমানের দ্রুত পরিবর্তনশীল Vulnerability এবং Threat landscape-এর সা",
+    "severity": "medium",
+    "score": 90,
+    "has_kev": false,
+    "cves": [],
+    "vendors": [
+      "Verizon",
+      "CISA"
+    ]
+  },
+  {
     "id": "2027-01-01_art-1",
     "date": "2027-01-01",
     "date_pretty": "1 Jan 2027",
